@@ -1,7 +1,7 @@
 ---
 title: "GTA 6 PC Port Leonida Taken Down: Take-Two Hits 3,007 GitHub Repos"
 description: "Take-Two had GitHub disable Leonida, a fan project to run the leaked Xbox build of GTA 6 on PC, along with every fork, for 3,007 repositories in total."
-pubDate: 2026-11-29T23:18:00+01:00
+pubDate: 2026-11-29T22:18:00+01:00
 game: gta-6
 tags: ["GTA 6", "PC", "Take-Two", "GitHub", "Leak", "DMCA"]
 sources:

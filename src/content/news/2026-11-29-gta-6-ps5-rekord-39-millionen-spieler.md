@@ -1,7 +1,7 @@
 ---
 title: "GTA 6 auf PS5: Sony meldet 39 Millionen Spieler in vier Tagen"
 description: "Laut Sony ist GTA 6 der größte Launch der PlayStation-Geschichte: mehr als 39 Millionen PS5-Spieler und 683 Millionen Stunden vom 19. bis 22. November."
-pubDate: 2026-11-29T23:15:00+01:00
+pubDate: 2026-11-29T22:15:00+01:00
 game: gta-6
 tags: ["GTA 6", "PS5", "PlayStation", "Rekord", "Spielerzahlen", "Sony"]
 sources:

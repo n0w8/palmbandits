@@ -1,7 +1,7 @@
 ---
 title: "GTA 6 Is the Biggest PlayStation Launch Ever: 39 Million PS5 Players"
 description: "Sony says GTA 6 is the biggest launch in PlayStation history, with more than 39 million PS5 players and 683 million hours played from November 19 to 22."
-pubDate: 2026-11-29T23:15:00+01:00
+pubDate: 2026-11-29T22:15:00+01:00
 game: gta-6
 tags: ["GTA 6", "PS5", "PlayStation", "Record", "Player Count", "Sony"]
 sources:
