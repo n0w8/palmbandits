@@ -1,7 +1,7 @@
 ---
 title: "GTA 6 Update 1.002.002 Patch Notes: Autosave, Weather and Crash Fixes"
 description: "GTA 6 has its first post-launch update, and Rockstar finally posted patch notes: fixes for crashes, autosave, stuck weather, missing calls and more."
-pubDate: 2026-11-29T22:12:00+01:00
+pubDate: 2026-11-29T23:12:00+01:00
 game: gta-6
 tags: ["GTA 6", "Update", "Patch Notes", "PS5", "Xbox Series X|S", "Bug Fixes"]
 sources:

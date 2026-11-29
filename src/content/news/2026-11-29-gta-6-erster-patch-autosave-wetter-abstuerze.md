@@ -1,7 +1,7 @@
 ---
 title: "GTA 6 Update 1.002.002: Erster Patch repariert Autosave und Wetter"
 description: "Rockstar hat das erste GTA-6-Update nach dem Release verteilt und erstmals Patchnotes veröffentlicht: Fixes für Abstürze, Autosave, Wetter und Anrufe."
-pubDate: 2026-11-29T22:12:00+01:00
+pubDate: 2026-11-29T23:12:00+01:00
 game: gta-6
 tags: ["GTA 6", "Update", "Patch", "PS5", "Xbox Series X|S", "Bugfixes"]
 sources:

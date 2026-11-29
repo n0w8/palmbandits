@@ -1,7 +1,7 @@
 ---
 title: "GTA 6: Take-Two lässt inoffiziellen PC-Port auf GitHub sperren"
 description: "Take-Two hat das Projekt Leonida, das die geleakte Xbox-Fassung von GTA 6 auf den PC bringen sollte, samt 3.007 Repositories bei GitHub sperren lassen."
-pubDate: 2026-11-29T22:18:00+01:00
+pubDate: 2026-11-29T23:18:00+01:00
 game: gta-6
 tags: ["GTA 6", "PC", "Take-Two", "GitHub", "Leak", "DMCA"]
 sources:
