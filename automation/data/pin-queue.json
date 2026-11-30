@@ -1,6 +1,116 @@
 {
-  "updated": "2026-11-29T22:08:07.812Z",
+  "updated": "2026-11-30T16:49:16.310Z",
   "pins": [
+    {
+      "id": "news-2026-11-30-gta-6-update-1-003-000-patchnotes",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Update 1.003.000: Die Patchnotes zu Wetter und Fahndung",
+      "description": "GTA 6 Update 1.003.000 ist da: Rockstar behebt Fehler bei Wetter, Fahndung, Missionen und Grafik. Hier findest du Größe, Verteilung und die wichtigsten Fixes. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-11-30-gta-6-update-1-003-000-patchnotes/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-11-30-gta-6-update-1-003-000-patchnotes",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Update 1.003.000: Die Patchnotes zu Wetter und Fahndung\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Update 1.003.000: Die Patchnotes zu Wetter und Fahndung",
+        "text": "GTA 6 Update 1.003.000 ist da: Rockstar behebt Fehler bei Wetter, Fahndung, Missionen und Grafik. Hier findest du Größe, Verteilung und die wichtigsten Fixes.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "30.11.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-11-30-gta-6-update-1-003-000-patchnotes.png",
+      "createdAt": "2026-11-30T16:49:16.310Z"
+    },
+    {
+      "id": "news-2026-11-30-gta-6-soundtrack-platz-1-billboard-200",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Soundtrack: Erstes Spiele-Album auf Platz 1 der Billboard 200",
+      "description": "Der GTA 6 Soundtrack steht auf Platz 1 der Billboard 200, als erstes Spiele-Album überhaupt. Hier sind Verkaufszahlen, Rekorde und was als Nächstes kommt. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-11-30-gta-6-soundtrack-platz-1-billboard-200/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-11-30-gta-6-soundtrack-platz-1-billboard-200",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Soundtrack: Erstes Spiele-Album auf Platz 1 der Billboard 200\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Soundtrack: Erstes Spiele-Album auf Platz 1 der Billboard 200",
+        "text": "Der GTA 6 Soundtrack steht auf Platz 1 der Billboard 200, als erstes Spiele-Album überhaupt. Hier sind Verkaufszahlen, Rekorde und was als Nächstes kommt.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "30.11.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-11-30-gta-6-soundtrack-platz-1-billboard-200.png",
+      "createdAt": "2026-11-30T16:49:16.310Z"
+    },
+    {
+      "id": "news-2026-11-29-gta-6-take-two-sperrt-pc-port-github",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6: Take-Two lässt inoffiziellen PC-Port auf GitHub sperren",
+      "description": "Take-Two hat das Projekt Leonida, das die geleakte Xbox-Fassung von GTA 6 auf den PC bringen sollte, samt 3.007 Repositories bei GitHub sperren lassen. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-11-29-gta-6-take-two-sperrt-pc-port-github/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-11-29-gta-6-take-two-sperrt-pc-port-github",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6: Take-Two lässt inoffiziellen PC-Port auf GitHub sperren\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6: Take-Two lässt inoffiziellen PC-Port auf GitHub sperren",
+        "text": "Take-Two hat das Projekt Leonida, das die geleakte Xbox-Fassung von GTA 6 auf den PC bringen sollte, samt 3.007 Repositories bei GitHub sperren lassen.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "29.11.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-11-29-gta-6-take-two-sperrt-pc-port-github.png",
+      "createdAt": "2026-11-30T16:49:16.310Z"
+    },
+    {
+      "id": "news-2026-11-29-gta-6-ps5-rekord-39-millionen-spieler",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 auf PS5: Sony meldet 39 Millionen Spieler in vier Tagen",
+      "description": "Laut Sony ist GTA 6 der größte Launch der PlayStation-Geschichte: mehr als 39 Millionen PS5-Spieler und 683 Millionen Stunden vom 19. bis 22. November. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-11-29-gta-6-ps5-rekord-39-millionen-spieler/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-11-29-gta-6-ps5-rekord-39-millionen-spieler",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 auf PS5: Sony meldet 39 Millionen Spieler in vier Tagen\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 auf PS5: Sony meldet 39 Millionen Spieler in vier Tagen",
+        "text": "Laut Sony ist GTA 6 der größte Launch der PlayStation-Geschichte: mehr als 39 Millionen PS5-Spieler und 683 Millionen Stunden vom 19. bis 22. November.",
+        "hype": 4,
+        "breaking": false,
+        "rumor": false,
+        "date": "29.11.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-11-29-gta-6-ps5-rekord-39-millionen-spieler.png",
+      "createdAt": "2026-11-30T16:49:16.310Z"
+    },
+    {
+      "id": "news-2026-11-29-gta-6-erster-patch-autosave-wetter-abstuerze",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Update 1.002.002: Erster Patch repariert Autosave und Wetter",
+      "description": "Rockstar hat das erste GTA-6-Update nach dem Release verteilt und erstmals Patchnotes veröffentlicht: Fixes für Abstürze, Autosave, Wetter und Anrufe. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-11-29-gta-6-erster-patch-autosave-wetter-abstuerze/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-11-29-gta-6-erster-patch-autosave-wetter-abstuerze",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Update 1.002.002: Erster Patch repariert Autosave und Wetter\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Update 1.002.002: Erster Patch repariert Autosave und Wetter",
+        "text": "Rockstar hat das erste GTA-6-Update nach dem Release verteilt und erstmals Patchnotes veröffentlicht: Fixes für Abstürze, Autosave, Wetter und Anrufe.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "29.11.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-11-29-gta-6-erster-patch-autosave-wetter-abstuerze.png",
+      "createdAt": "2026-11-30T16:49:16.310Z"
+    },
     {
       "id": "guide-gta-online-geld-verdienen",
       "type": "guide",
