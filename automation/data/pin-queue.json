@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-01T07:41:25.757Z",
+  "updated": "2026-12-02T05:42:22.096Z",
   "pins": [
+    {
+      "id": "news-2026-12-01-gta-6-xbox-60-fps-trick-patch-geschlossen",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Xbox 60 FPS Trick: Patch 1.003.000 schließt die Lücke",
+      "description": "Der GTA 6 Xbox 60 FPS Trick über Quick Resume wurde wohl mit Update 1.003.000 geschlossen. Was Rockstar schreibt und was Medien daraus ableiten. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-01-gta-6-xbox-60-fps-trick-patch-geschlossen/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-01-gta-6-xbox-60-fps-trick-patch-geschlossen",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Xbox 60 FPS Trick: Patch 1.003.000 schließt die Lücke\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Xbox 60 FPS Trick: Patch 1.003.000 schließt die Lücke",
+        "text": "Der GTA 6 Xbox 60 FPS Trick über Quick Resume wurde wohl mit Update 1.003.000 geschlossen. Was Rockstar schreibt und was Medien daraus ableiten.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "01.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-01-gta-6-xbox-60-fps-trick-patch-geschlossen.png",
+      "createdAt": "2026-12-02T05:42:22.096Z"
+    },
+    {
+      "id": "news-2026-12-01-gta-6-verkaufszahlen-53-millionen-schaetzung",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Verkaufszahlen: Analysten schätzen 53 Millionen Kopien",
+      "description": "GTA 6 Verkaufszahlen: Alinea Analytics schätzt 53 Millionen verkaufte Kopien in Woche eins. Was Take-Two bestätigt hat und was nur geschätzt ist. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-01-gta-6-verkaufszahlen-53-millionen-schaetzung/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-01-gta-6-verkaufszahlen-53-millionen-schaetzung",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Verkaufszahlen: Analysten schätzen 53 Millionen Kopien\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Verkaufszahlen: Analysten schätzen 53 Millionen Kopien",
+        "text": "GTA 6 Verkaufszahlen: Alinea Analytics schätzt 53 Millionen verkaufte Kopien in Woche eins. Was Take-Two bestätigt hat und was nur geschätzt ist.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "01.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-01-gta-6-verkaufszahlen-53-millionen-schaetzung.png",
+      "createdAt": "2026-12-02T05:42:22.096Z"
+    },
     {
       "id": "news-2026-11-30-gta-6-update-1-003-000-patchnotes",
       "type": "news",
