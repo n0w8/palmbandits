@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-02T05:42:22.096Z",
+  "updated": "2026-12-03T07:00:43.510Z",
   "pins": [
+    {
+      "id": "news-2026-12-03-gta-online-wochenupdate-3-12-dreifache-belohnung",
+      "type": "news",
+      "board": "news",
+      "title": "GTA Online Wochenupdate: Dreifache Belohnung bis 9. Dezember",
+      "description": "Das GTA Online Wochenupdate bringt bis 9. Dezember dreifaches GTA$ und RP für Operation Paper Trail und Geldwäsche-Missionen. Alle Boni im Überblick. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gtaonline #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-03-gta-online-wochenupdate-3-12-dreifache-belohnung/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-03-gta-online-wochenupdate-3-12-dreifache-belohnung",
+      "altText": "News-Grafik zu GTA Online: \"GTA Online Wochenupdate: Dreifache Belohnung bis 9. Dezember\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA Online Wochenupdate: Dreifache Belohnung bis 9. Dezember",
+        "text": "Das GTA Online Wochenupdate bringt bis 9. Dezember dreifaches GTA$ und RP für Operation Paper Trail und Geldwäsche-Missionen. Alle Boni im Überblick.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "03.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-03-gta-online-wochenupdate-3-12-dreifache-belohnung.png",
+      "createdAt": "2026-12-03T07:00:43.510Z"
+    },
+    {
+      "id": "news-2026-12-02-gta-6-update-1-003-versteckte-aenderungen-raub-fotomodus",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Update 1.003: Versteckte Änderungen bei Raub und Fotomodus",
+      "description": "GTA 6 Update 1.003 enthält Änderungen, die nicht in den Patchnotes stehen: Raub ohne Wartezeit und mehr Zoom im Fotomodus. Das berichten Spieler. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-02-gta-6-update-1-003-versteckte-aenderungen-raub-fotomodus/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-02-gta-6-update-1-003-versteckte-aenderungen-raub-fotomodus",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Update 1.003: Versteckte Änderungen bei Raub und Fotomodus\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Update 1.003: Versteckte Änderungen bei Raub und Fotomodus",
+        "text": "GTA 6 Update 1.003 enthält Änderungen, die nicht in den Patchnotes stehen: Raub ohne Wartezeit und mehr Zoom im Fotomodus. Das berichten Spieler.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "02.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-02-gta-6-update-1-003-versteckte-aenderungen-raub-fotomodus.png",
+      "createdAt": "2026-12-03T07:00:43.510Z"
+    },
+    {
+      "id": "news-2026-12-02-gta-6-ego-perspektive-glitch-garage-nach-patch",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Ego-Perspektive: Neuer Glitch trotz Patch 1.003.000",
+      "description": "GTA 6 Ego-Perspektive per Glitch: Spieler finden nach Update 1.003.000 einen neuen Weg über die Garage. Was bekannt ist und was Rockstar dazu sagt. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-02-gta-6-ego-perspektive-glitch-garage-nach-patch/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-02-gta-6-ego-perspektive-glitch-garage-nach-patch",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Ego-Perspektive: Neuer Glitch trotz Patch 1.003.000\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Ego-Perspektive: Neuer Glitch trotz Patch 1.003.000",
+        "text": "GTA 6 Ego-Perspektive per Glitch: Spieler finden nach Update 1.003.000 einen neuen Weg über die Garage. Was bekannt ist und was Rockstar dazu sagt.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "02.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-02-gta-6-ego-perspektive-glitch-garage-nach-patch.png",
+      "createdAt": "2026-12-03T07:00:43.510Z"
+    },
     {
       "id": "news-2026-12-01-gta-6-xbox-60-fps-trick-patch-geschlossen",
       "type": "news",
@@ -87,72 +153,6 @@
         "domain": "palmbandits.com"
       },
       "imagePath": "automation/pinterest/out/news-2026-11-30-gta-6-soundtrack-platz-1-billboard-200.png",
-      "createdAt": "2026-11-30T16:49:16.310Z"
-    },
-    {
-      "id": "news-2026-11-29-gta-6-take-two-sperrt-pc-port-github",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6: Take-Two lässt inoffiziellen PC-Port auf GitHub sperren",
-      "description": "Take-Two hat das Projekt Leonida, das die geleakte Xbox-Fassung von GTA 6 auf den PC bringen sollte, samt 3.007 Repositories bei GitHub sperren lassen. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-11-29-gta-6-take-two-sperrt-pc-port-github/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-11-29-gta-6-take-two-sperrt-pc-port-github",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6: Take-Two lässt inoffiziellen PC-Port auf GitHub sperren\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6: Take-Two lässt inoffiziellen PC-Port auf GitHub sperren",
-        "text": "Take-Two hat das Projekt Leonida, das die geleakte Xbox-Fassung von GTA 6 auf den PC bringen sollte, samt 3.007 Repositories bei GitHub sperren lassen.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "29.11.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-11-29-gta-6-take-two-sperrt-pc-port-github.png",
-      "createdAt": "2026-11-30T16:49:16.310Z"
-    },
-    {
-      "id": "news-2026-11-29-gta-6-ps5-rekord-39-millionen-spieler",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 auf PS5: Sony meldet 39 Millionen Spieler in vier Tagen",
-      "description": "Laut Sony ist GTA 6 der größte Launch der PlayStation-Geschichte: mehr als 39 Millionen PS5-Spieler und 683 Millionen Stunden vom 19. bis 22. November. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-11-29-gta-6-ps5-rekord-39-millionen-spieler/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-11-29-gta-6-ps5-rekord-39-millionen-spieler",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 auf PS5: Sony meldet 39 Millionen Spieler in vier Tagen\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 auf PS5: Sony meldet 39 Millionen Spieler in vier Tagen",
-        "text": "Laut Sony ist GTA 6 der größte Launch der PlayStation-Geschichte: mehr als 39 Millionen PS5-Spieler und 683 Millionen Stunden vom 19. bis 22. November.",
-        "hype": 4,
-        "breaking": false,
-        "rumor": false,
-        "date": "29.11.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-11-29-gta-6-ps5-rekord-39-millionen-spieler.png",
-      "createdAt": "2026-11-30T16:49:16.310Z"
-    },
-    {
-      "id": "news-2026-11-29-gta-6-erster-patch-autosave-wetter-abstuerze",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 Update 1.002.002: Erster Patch repariert Autosave und Wetter",
-      "description": "Rockstar hat das erste GTA-6-Update nach dem Release verteilt und erstmals Patchnotes veröffentlicht: Fixes für Abstürze, Autosave, Wetter und Anrufe. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-11-29-gta-6-erster-patch-autosave-wetter-abstuerze/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-11-29-gta-6-erster-patch-autosave-wetter-abstuerze",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 Update 1.002.002: Erster Patch repariert Autosave und Wetter\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 Update 1.002.002: Erster Patch repariert Autosave und Wetter",
-        "text": "Rockstar hat das erste GTA-6-Update nach dem Release verteilt und erstmals Patchnotes veröffentlicht: Fixes für Abstürze, Autosave, Wetter und Anrufe.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "29.11.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-11-29-gta-6-erster-patch-autosave-wetter-abstuerze.png",
       "createdAt": "2026-11-30T16:49:16.310Z"
     },
     {
