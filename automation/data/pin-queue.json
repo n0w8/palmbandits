@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-03T07:00:43.510Z",
+  "updated": "2026-12-04T06:46:37.090Z",
   "pins": [
+    {
+      "id": "news-2026-12-04-gta-6-grafik-downgrade-update-1-003-000",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Grafik Downgrade? Was Update 1.003.000 wirklich ändert",
+      "description": "Wurde GTA 6 nach den Patches schlechter? Update 1.003.000 listet Grafik-Fixes, Rockstar schweigt zu den Vorwürfen. Das ist bisher belegt und das offen. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-04-gta-6-grafik-downgrade-update-1-003-000/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-04-gta-6-grafik-downgrade-update-1-003-000",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Grafik Downgrade? Was Update 1.003.000 wirklich ändert\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Grafik Downgrade? Was Update 1.003.000 wirklich ändert",
+        "text": "Wurde GTA 6 nach den Patches schlechter? Update 1.003.000 listet Grafik-Fixes, Rockstar schweigt zu den Vorwürfen. Das ist bisher belegt und das offen.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "04.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-04-gta-6-grafik-downgrade-update-1-003-000.png",
+      "createdAt": "2026-12-04T06:46:37.090Z"
+    },
+    {
+      "id": "news-2026-12-03-gta-6-pc-port-dmca-7800-github-repos",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 PC-Port: Take-Two lässt 7.800 GitHub-Repos sperren",
+      "description": "Take-Two hat am 1. Dezember rund 7.800 GitHub-Repositories mit inoffiziellen GTA-6-PC-Ports sperren lassen. Was bekannt ist und was das für dich heißt. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-03-gta-6-pc-port-dmca-7800-github-repos/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-03-gta-6-pc-port-dmca-7800-github-repos",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 PC-Port: Take-Two lässt 7.800 GitHub-Repos sperren\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 PC-Port: Take-Two lässt 7.800 GitHub-Repos sperren",
+        "text": "Take-Two hat am 1. Dezember rund 7.800 GitHub-Repositories mit inoffiziellen GTA-6-PC-Ports sperren lassen. Was bekannt ist und was das für dich heißt.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "03.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-03-gta-6-pc-port-dmca-7800-github-repos.png",
+      "createdAt": "2026-12-04T06:46:37.090Z"
+    },
+    {
+      "id": "news-2026-12-03-gta-6-physische-verkaeufe-usa-circana-code-in-der-box",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Physische Verkäufe USA: Circana nennt Rekordstart",
+      "description": "GTA 6 ist laut Circana das meistverkaufte physische Spiel 2026 in den USA und der größte Retail-Start seit Zelda. Das steckt hinter der Meldung. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-03-gta-6-physische-verkaeufe-usa-circana-code-in-der-box/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-03-gta-6-physische-verkaeufe-usa-circana-code-in-der-box",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Physische Verkäufe USA: Circana nennt Rekordstart\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Physische Verkäufe USA: Circana nennt Rekordstart",
+        "text": "GTA 6 ist laut Circana das meistverkaufte physische Spiel 2026 in den USA und der größte Retail-Start seit Zelda. Das steckt hinter der Meldung.",
+        "hype": 4,
+        "breaking": false,
+        "rumor": false,
+        "date": "03.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-03-gta-6-physische-verkaeufe-usa-circana-code-in-der-box.png",
+      "createdAt": "2026-12-04T06:46:37.090Z"
+    },
     {
       "id": "news-2026-12-03-gta-online-wochenupdate-3-12-dreifache-belohnung",
       "type": "news",
@@ -110,50 +176,6 @@
       },
       "imagePath": "automation/pinterest/out/news-2026-12-01-gta-6-verkaufszahlen-53-millionen-schaetzung.png",
       "createdAt": "2026-12-02T05:42:22.096Z"
-    },
-    {
-      "id": "news-2026-11-30-gta-6-update-1-003-000-patchnotes",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 Update 1.003.000: Die Patchnotes zu Wetter und Fahndung",
-      "description": "GTA 6 Update 1.003.000 ist da: Rockstar behebt Fehler bei Wetter, Fahndung, Missionen und Grafik. Hier findest du Größe, Verteilung und die wichtigsten Fixes. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-11-30-gta-6-update-1-003-000-patchnotes/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-11-30-gta-6-update-1-003-000-patchnotes",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 Update 1.003.000: Die Patchnotes zu Wetter und Fahndung\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 Update 1.003.000: Die Patchnotes zu Wetter und Fahndung",
-        "text": "GTA 6 Update 1.003.000 ist da: Rockstar behebt Fehler bei Wetter, Fahndung, Missionen und Grafik. Hier findest du Größe, Verteilung und die wichtigsten Fixes.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "30.11.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-11-30-gta-6-update-1-003-000-patchnotes.png",
-      "createdAt": "2026-11-30T16:49:16.310Z"
-    },
-    {
-      "id": "news-2026-11-30-gta-6-soundtrack-platz-1-billboard-200",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 Soundtrack: Erstes Spiele-Album auf Platz 1 der Billboard 200",
-      "description": "Der GTA 6 Soundtrack steht auf Platz 1 der Billboard 200, als erstes Spiele-Album überhaupt. Hier sind Verkaufszahlen, Rekorde und was als Nächstes kommt. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-11-30-gta-6-soundtrack-platz-1-billboard-200/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-11-30-gta-6-soundtrack-platz-1-billboard-200",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 Soundtrack: Erstes Spiele-Album auf Platz 1 der Billboard 200\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 Soundtrack: Erstes Spiele-Album auf Platz 1 der Billboard 200",
-        "text": "Der GTA 6 Soundtrack steht auf Platz 1 der Billboard 200, als erstes Spiele-Album überhaupt. Hier sind Verkaufszahlen, Rekorde und was als Nächstes kommt.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "30.11.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-11-30-gta-6-soundtrack-platz-1-billboard-200.png",
-      "createdAt": "2026-11-30T16:49:16.310Z"
     },
     {
       "id": "guide-gta-online-geld-verdienen",
