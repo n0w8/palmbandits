@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-04T15:51:24.830Z",
+  "updated": "2026-12-04T23:10:38.751Z",
   "pins": [
+    {
+      "id": "news-2026-12-04-gta-online-weihnachten-2026-gratis-monstrociti",
+      "type": "news",
+      "board": "news",
+      "title": "GTA Online Weihnachten 2026: Gratis MonstroCiti ab 17. Dezember",
+      "description": "GTA Online Weihnachten 2026: Vom 17. Dezember bis 6. Januar gibt es den Maibatsu MonstroCiti gratis, dazu Schnee, Yeti Hunt und Boni. Alle Infos im Überblick. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gtaonline #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-04-gta-online-weihnachten-2026-gratis-monstrociti/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-04-gta-online-weihnachten-2026-gratis-monstrociti",
+      "altText": "News-Grafik zu GTA Online: \"GTA Online Weihnachten 2026: Gratis MonstroCiti ab 17. Dezember\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA Online Weihnachten 2026: Gratis MonstroCiti ab 17. Dezember",
+        "text": "GTA Online Weihnachten 2026: Vom 17. Dezember bis 6. Januar gibt es den Maibatsu MonstroCiti gratis, dazu Schnee, Yeti Hunt und Boni. Alle Infos im Überblick.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "04.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-04-gta-online-weihnachten-2026-gratis-monstrociti.png",
+      "createdAt": "2026-12-04T23:10:38.751Z"
+    },
     {
       "id": "news-2026-12-04-gta-6-grafik-downgrade-update-1-003-000",
       "type": "news",
@@ -132,28 +154,6 @@
       },
       "imagePath": "automation/pinterest/out/news-2026-12-02-gta-6-ego-perspektive-glitch-garage-nach-patch.png",
       "createdAt": "2026-12-03T07:00:43.510Z"
-    },
-    {
-      "id": "news-2026-12-01-gta-6-xbox-60-fps-trick-patch-geschlossen",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 Xbox 60 FPS Trick: Patch 1.003.000 schließt die Lücke",
-      "description": "Der GTA 6 Xbox 60 FPS Trick über Quick Resume wurde wohl mit Update 1.003.000 geschlossen. Was Rockstar schreibt und was Medien daraus ableiten. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-01-gta-6-xbox-60-fps-trick-patch-geschlossen/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-01-gta-6-xbox-60-fps-trick-patch-geschlossen",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 Xbox 60 FPS Trick: Patch 1.003.000 schließt die Lücke\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 Xbox 60 FPS Trick: Patch 1.003.000 schließt die Lücke",
-        "text": "Der GTA 6 Xbox 60 FPS Trick über Quick Resume wurde wohl mit Update 1.003.000 geschlossen. Was Rockstar schreibt und was Medien daraus ableiten.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "01.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-01-gta-6-xbox-60-fps-trick-patch-geschlossen.png",
-      "createdAt": "2026-12-02T05:42:22.096Z"
     },
     {
       "id": "guide-gta-online-geld-verdienen",
