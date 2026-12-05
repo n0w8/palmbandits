@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-05T14:14:19.549Z",
+  "updated": "2026-12-05T22:16:24.083Z",
   "pins": [
+    {
+      "id": "news-2026-12-05-gta-6-pc-port-14000-github-repos-gesperrt",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 PC-Port: Take-Two lässt fast 14.000 GitHub-Repos sperren",
+      "description": "Fast 14.000 GitHub-Repositories zu inoffiziellen GTA 6 PC-Ports sind laut Berichten gesperrt. Das ist der Stand der DMCA-Welle und was es für dich heißt. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-05-gta-6-pc-port-14000-github-repos-gesperrt/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-05-gta-6-pc-port-14000-github-repos-gesperrt",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 PC-Port: Take-Two lässt fast 14.000 GitHub-Repos sperren\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 PC-Port: Take-Two lässt fast 14.000 GitHub-Repos sperren",
+        "text": "Fast 14.000 GitHub-Repositories zu inoffiziellen GTA 6 PC-Ports sind laut Berichten gesperrt. Das ist der Stand der DMCA-Welle und was es für dich heißt.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "05.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-05-gta-6-pc-port-14000-github-repos-gesperrt.png",
+      "createdAt": "2026-12-05T22:16:24.083Z"
+    },
     {
       "id": "news-2026-12-05-gta-6-xbox-abstuerze-abschaltungen-loesungen",
       "type": "news",
@@ -153,28 +175,6 @@
         "domain": "palmbandits.com"
       },
       "imagePath": "automation/pinterest/out/news-2026-12-03-gta-online-wochenupdate-3-12-dreifache-belohnung.png",
-      "createdAt": "2026-12-03T07:00:43.510Z"
-    },
-    {
-      "id": "news-2026-12-02-gta-6-update-1-003-versteckte-aenderungen-raub-fotomodus",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 Update 1.003: Versteckte Änderungen bei Raub und Fotomodus",
-      "description": "GTA 6 Update 1.003 enthält Änderungen, die nicht in den Patchnotes stehen: Raub ohne Wartezeit und mehr Zoom im Fotomodus. Das berichten Spieler. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-02-gta-6-update-1-003-versteckte-aenderungen-raub-fotomodus/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-02-gta-6-update-1-003-versteckte-aenderungen-raub-fotomodus",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 Update 1.003: Versteckte Änderungen bei Raub und Fotomodus\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 Update 1.003: Versteckte Änderungen bei Raub und Fotomodus",
-        "text": "GTA 6 Update 1.003 enthält Änderungen, die nicht in den Patchnotes stehen: Raub ohne Wartezeit und mehr Zoom im Fotomodus. Das berichten Spieler.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "02.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-02-gta-6-update-1-003-versteckte-aenderungen-raub-fotomodus.png",
       "createdAt": "2026-12-03T07:00:43.510Z"
     },
     {
