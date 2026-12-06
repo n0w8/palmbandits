@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-06T14:19:23.638Z",
+  "updated": "2026-12-06T22:21:03.266Z",
   "pins": [
+    {
+      "id": "news-2026-12-06-gta-6-ps5-fehler-ce-108255-1-rueckerstattung",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 PS5 Fehler CE-108255-1: Sony rät zur Rückerstattung",
+      "description": "GTA 6 stürzt auf der PS5 mit CE-108255-1 ab: Laut Berichten rät Sony einem Spieler zur Rückerstattung. Was bekannt ist und was du jetzt tun kannst. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-06-gta-6-ps5-fehler-ce-108255-1-rueckerstattung/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-06-gta-6-ps5-fehler-ce-108255-1-rueckerstattung",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 PS5 Fehler CE-108255-1: Sony rät zur Rückerstattung\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 PS5 Fehler CE-108255-1: Sony rät zur Rückerstattung",
+        "text": "GTA 6 stürzt auf der PS5 mit CE-108255-1 ab: Laut Berichten rät Sony einem Spieler zur Rückerstattung. Was bekannt ist und was du jetzt tun kannst.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "06.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-06-gta-6-ps5-fehler-ce-108255-1-rueckerstattung.png",
+      "createdAt": "2026-12-06T22:21:03.266Z"
+    },
     {
       "id": "news-2026-12-06-gta-6-40-prozent-spielzeit-konsolen-circana",
       "type": "news",
@@ -131,28 +153,6 @@
         "domain": "palmbandits.com"
       },
       "imagePath": "automation/pinterest/out/news-2026-12-04-gta-6-grafik-downgrade-update-1-003-000.png",
-      "createdAt": "2026-12-04T06:46:37.090Z"
-    },
-    {
-      "id": "news-2026-12-03-gta-6-pc-port-dmca-7800-github-repos",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 PC-Port: Take-Two lässt 7.800 GitHub-Repos sperren",
-      "description": "Take-Two hat am 1. Dezember rund 7.800 GitHub-Repositories mit inoffiziellen GTA-6-PC-Ports sperren lassen. Was bekannt ist und was das für dich heißt. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-03-gta-6-pc-port-dmca-7800-github-repos/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-03-gta-6-pc-port-dmca-7800-github-repos",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 PC-Port: Take-Two lässt 7.800 GitHub-Repos sperren\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 PC-Port: Take-Two lässt 7.800 GitHub-Repos sperren",
-        "text": "Take-Two hat am 1. Dezember rund 7.800 GitHub-Repositories mit inoffiziellen GTA-6-PC-Ports sperren lassen. Was bekannt ist und was das für dich heißt.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "03.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-03-gta-6-pc-port-dmca-7800-github-repos.png",
       "createdAt": "2026-12-04T06:46:37.090Z"
     },
     {
