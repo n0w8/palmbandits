@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-05T22:16:24.083Z",
+  "updated": "2026-12-06T14:19:23.638Z",
   "pins": [
+    {
+      "id": "news-2026-12-06-gta-6-40-prozent-spielzeit-konsolen-circana",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Spielzeit: Über 40 Prozent aller Konsolen-Stunden",
+      "description": "GTA 6 Spielzeit im Launch-Fenster: Circana meldet über 40 Prozent der Konsolen-Spielzeit, im Schnitt 21 bis 23 Stunden pro Spieler. Das steckt dahinter. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-06-gta-6-40-prozent-spielzeit-konsolen-circana/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-06-gta-6-40-prozent-spielzeit-konsolen-circana",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Spielzeit: Über 40 Prozent aller Konsolen-Stunden\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Spielzeit: Über 40 Prozent aller Konsolen-Stunden",
+        "text": "GTA 6 Spielzeit im Launch-Fenster: Circana meldet über 40 Prozent der Konsolen-Spielzeit, im Schnitt 21 bis 23 Stunden pro Spieler. Das steckt dahinter.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "06.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-06-gta-6-40-prozent-spielzeit-konsolen-circana.png",
+      "createdAt": "2026-12-06T14:19:23.638Z"
+    },
     {
       "id": "news-2026-12-05-gta-6-pc-port-14000-github-repos-gesperrt",
       "type": "news",
@@ -132,50 +154,6 @@
       },
       "imagePath": "automation/pinterest/out/news-2026-12-03-gta-6-pc-port-dmca-7800-github-repos.png",
       "createdAt": "2026-12-04T06:46:37.090Z"
-    },
-    {
-      "id": "news-2026-12-03-gta-6-physische-verkaeufe-usa-circana-code-in-der-box",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 Physische Verkäufe USA: Circana nennt Rekordstart",
-      "description": "GTA 6 ist laut Circana das meistverkaufte physische Spiel 2026 in den USA und der größte Retail-Start seit Zelda. Das steckt hinter der Meldung. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-03-gta-6-physische-verkaeufe-usa-circana-code-in-der-box/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-03-gta-6-physische-verkaeufe-usa-circana-code-in-der-box",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 Physische Verkäufe USA: Circana nennt Rekordstart\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 Physische Verkäufe USA: Circana nennt Rekordstart",
-        "text": "GTA 6 ist laut Circana das meistverkaufte physische Spiel 2026 in den USA und der größte Retail-Start seit Zelda. Das steckt hinter der Meldung.",
-        "hype": 4,
-        "breaking": false,
-        "rumor": false,
-        "date": "03.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-03-gta-6-physische-verkaeufe-usa-circana-code-in-der-box.png",
-      "createdAt": "2026-12-04T06:46:37.090Z"
-    },
-    {
-      "id": "news-2026-12-03-gta-online-wochenupdate-3-12-dreifache-belohnung",
-      "type": "news",
-      "board": "news",
-      "title": "GTA Online Wochenupdate: Dreifache Belohnung bis 9. Dezember",
-      "description": "Das GTA Online Wochenupdate bringt bis 9. Dezember dreifaches GTA$ und RP für Operation Paper Trail und Geldwäsche-Missionen. Alle Boni im Überblick. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gtaonline #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-03-gta-online-wochenupdate-3-12-dreifache-belohnung/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-03-gta-online-wochenupdate-3-12-dreifache-belohnung",
-      "altText": "News-Grafik zu GTA Online: \"GTA Online Wochenupdate: Dreifache Belohnung bis 9. Dezember\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA Online Wochenupdate: Dreifache Belohnung bis 9. Dezember",
-        "text": "Das GTA Online Wochenupdate bringt bis 9. Dezember dreifaches GTA$ und RP für Operation Paper Trail und Geldwäsche-Missionen. Alle Boni im Überblick.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "03.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-03-gta-online-wochenupdate-3-12-dreifache-belohnung.png",
-      "createdAt": "2026-12-03T07:00:43.510Z"
     },
     {
       "id": "guide-gta-online-geld-verdienen",
