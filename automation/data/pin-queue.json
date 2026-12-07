@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T22:21:03.266Z",
+  "updated": "2026-12-07T16:52:54.801Z",
   "pins": [
     {
       "id": "news-2026-12-06-gta-6-ps5-fehler-ce-108255-1-rueckerstattung",
@@ -132,28 +132,6 @@
       },
       "imagePath": "automation/pinterest/out/news-2026-12-04-gta-online-weihnachten-2026-gratis-monstrociti.png",
       "createdAt": "2026-12-04T23:10:38.751Z"
-    },
-    {
-      "id": "news-2026-12-04-gta-6-grafik-downgrade-update-1-003-000",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 Grafik Downgrade? Was Update 1.003.000 wirklich ändert",
-      "description": "Wurde GTA 6 nach den Patches schlechter? Update 1.003.000 listet Grafik-Fixes, Rockstar schweigt zu den Vorwürfen. Das ist bisher belegt und das offen. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-04-gta-6-grafik-downgrade-update-1-003-000/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-04-gta-6-grafik-downgrade-update-1-003-000",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 Grafik Downgrade? Was Update 1.003.000 wirklich ändert\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 Grafik Downgrade? Was Update 1.003.000 wirklich ändert",
-        "text": "Wurde GTA 6 nach den Patches schlechter? Update 1.003.000 listet Grafik-Fixes, Rockstar schweigt zu den Vorwürfen. Das ist bisher belegt und das offen.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "04.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-04-gta-6-grafik-downgrade-update-1-003-000.png",
-      "createdAt": "2026-12-04T06:46:37.090Z"
     },
     {
       "id": "guide-gta-online-geld-verdienen",
