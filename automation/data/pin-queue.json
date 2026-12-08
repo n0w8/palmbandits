@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-08T05:38:55.237Z",
+  "updated": "2026-12-08T18:08:18.351Z",
   "pins": [
+    {
+      "id": "news-2026-12-08-gta-6-npcs-wuetend-rockstar-erklaerung",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 NPCs so wütend: Rockstar erklärt den Grund",
+      "description": "Warum sind die NPCs in GTA 6 so aggressiv? Rockstars Rob Nelson nennt Satire als Grund und verweist auf die Technik aus Red Dead Redemption 2. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-08-gta-6-npcs-wuetend-rockstar-erklaerung/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-08-gta-6-npcs-wuetend-rockstar-erklaerung",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 NPCs so wütend: Rockstar erklärt den Grund\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 NPCs so wütend: Rockstar erklärt den Grund",
+        "text": "Warum sind die NPCs in GTA 6 so aggressiv? Rockstars Rob Nelson nennt Satire als Grund und verweist auf die Technik aus Red Dead Redemption 2.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "08.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-08-gta-6-npcs-wuetend-rockstar-erklaerung.png",
+      "createdAt": "2026-12-08T18:08:18.351Z"
+    },
+    {
+      "id": "news-2026-12-08-gta-6-update-1-003-001-patchnotes",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Update 1.003.001: Patchnotes zu Missionen und Autosave",
+      "description": "GTA 6 Update 1.003.001 ist da: Der Patch vom 8. Dezember behebt Missionsfehler, Autosave und Fahndung. Alle Fixes und Downloadgrößen für PS5 und Xbox. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-08-gta-6-update-1-003-001-patchnotes/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-08-gta-6-update-1-003-001-patchnotes",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Update 1.003.001: Patchnotes zu Missionen und Autosave\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Update 1.003.001: Patchnotes zu Missionen und Autosave",
+        "text": "GTA 6 Update 1.003.001 ist da: Der Patch vom 8. Dezember behebt Missionsfehler, Autosave und Fahndung. Alle Fixes und Downloadgrößen für PS5 und Xbox.",
+        "hype": 4,
+        "breaking": false,
+        "rumor": false,
+        "date": "08.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-08-gta-6-update-1-003-001-patchnotes.png",
+      "createdAt": "2026-12-08T18:08:18.351Z"
+    },
     {
       "id": "news-2026-12-07-gta-6-verkaufszahlen-58-5-millionen-5-milliarden-dollar",
       "type": "news",
@@ -66,72 +110,6 @@
       },
       "imagePath": "automation/pinterest/out/news-2026-12-06-gta-6-40-prozent-spielzeit-konsolen-circana.png",
       "createdAt": "2026-12-06T14:19:23.638Z"
-    },
-    {
-      "id": "news-2026-12-05-gta-6-pc-port-14000-github-repos-gesperrt",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 PC-Port: Take-Two lässt fast 14.000 GitHub-Repos sperren",
-      "description": "Fast 14.000 GitHub-Repositories zu inoffiziellen GTA 6 PC-Ports sind laut Berichten gesperrt. Das ist der Stand der DMCA-Welle und was es für dich heißt. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-05-gta-6-pc-port-14000-github-repos-gesperrt/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-05-gta-6-pc-port-14000-github-repos-gesperrt",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 PC-Port: Take-Two lässt fast 14.000 GitHub-Repos sperren\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 PC-Port: Take-Two lässt fast 14.000 GitHub-Repos sperren",
-        "text": "Fast 14.000 GitHub-Repositories zu inoffiziellen GTA 6 PC-Ports sind laut Berichten gesperrt. Das ist der Stand der DMCA-Welle und was es für dich heißt.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "05.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-05-gta-6-pc-port-14000-github-repos-gesperrt.png",
-      "createdAt": "2026-12-05T22:16:24.083Z"
-    },
-    {
-      "id": "news-2026-12-05-gta-6-xbox-abstuerze-abschaltungen-loesungen",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 Xbox Abstürze: Diese Lösungen empfehlen Guides jetzt",
-      "description": "GTA 6 stürzt auf der Xbox Series X|S ab oder schaltet die Konsole aus? Das raten Guides: Updates, Quick Resume aus, 60 Hz testen. Ohne offizielle Garantie. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-05-gta-6-xbox-abstuerze-abschaltungen-loesungen/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-05-gta-6-xbox-abstuerze-abschaltungen-loesungen",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 Xbox Abstürze: Diese Lösungen empfehlen Guides jetzt\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 Xbox Abstürze: Diese Lösungen empfehlen Guides jetzt",
-        "text": "GTA 6 stürzt auf der Xbox Series X|S ab oder schaltet die Konsole aus? Das raten Guides: Updates, Quick Resume aus, 60 Hz testen. Ohne offizielle Garantie.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "05.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-05-gta-6-xbox-abstuerze-abschaltungen-loesungen.png",
-      "createdAt": "2026-12-05T14:14:19.549Z"
-    },
-    {
-      "id": "news-2026-12-05-gta-6-33000-npcs-1000-begehbare-gebaeude",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 NPCs: Über 33.000 Figuren und 1.000 begehbare Gebäude",
-      "description": "Wie viele NPCs hat GTA 6? Rockstar nennt über 33.000 einzigartige Figuren, über 1.000 begehbare Gebäude und mehr als 100 Bars. Das ist bisher bekannt. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-05-gta-6-33000-npcs-1000-begehbare-gebaeude/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-05-gta-6-33000-npcs-1000-begehbare-gebaeude",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 NPCs: Über 33.000 Figuren und 1.000 begehbare Gebäude\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 NPCs: Über 33.000 Figuren und 1.000 begehbare Gebäude",
-        "text": "Wie viele NPCs hat GTA 6? Rockstar nennt über 33.000 einzigartige Figuren, über 1.000 begehbare Gebäude und mehr als 100 Bars. Das ist bisher bekannt.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "05.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-05-gta-6-33000-npcs-1000-begehbare-gebaeude.png",
-      "createdAt": "2026-12-05T14:14:19.549Z"
     },
     {
       "id": "guide-gta-online-geld-verdienen",
