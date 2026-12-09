@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-09T04:04:45.857Z",
+  "updated": "2026-12-09T18:51:30.346Z",
   "pins": [
+    {
+      "id": "news-2026-12-09-gta-6-samsung-tv-cloud-ohne-konsole-spielen",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Samsung TV: Ohne Konsole per Xbox Cloud spielen",
+      "description": "GTA 6 läuft seit dem 8. Dezember auf ausgewählten Samsung-TVs per Xbox Cloud Gaming. Was du brauchst, wie die Grafik ausfällt und was offen bleibt. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-09-gta-6-samsung-tv-cloud-ohne-konsole-spielen/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-09-gta-6-samsung-tv-cloud-ohne-konsole-spielen",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Samsung TV: Ohne Konsole per Xbox Cloud spielen\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Samsung TV: Ohne Konsole per Xbox Cloud spielen",
+        "text": "GTA 6 läuft seit dem 8. Dezember auf ausgewählten Samsung-TVs per Xbox Cloud Gaming. Was du brauchst, wie die Grafik ausfällt und was offen bleibt.",
+        "hype": 4,
+        "breaking": false,
+        "rumor": false,
+        "date": "09.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-09-gta-6-samsung-tv-cloud-ohne-konsole-spielen.png",
+      "createdAt": "2026-12-09T18:51:30.346Z"
+    },
+    {
+      "id": "news-2026-12-09-gta-6-archiv-nationalbibliothek-frankreich",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Archiv: Rockstar übergibt Entwicklungsdateien an Frankreich",
+      "description": "GTA 6 Archiv in Paris: Rockstar hat Entwurfsdateien und den Justice-Score an die Nationalbibliothek übergeben. Wer sie sehen darf und was das bedeutet. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-09-gta-6-archiv-nationalbibliothek-frankreich/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-09-gta-6-archiv-nationalbibliothek-frankreich",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Archiv: Rockstar übergibt Entwicklungsdateien an Frankreich\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Archiv: Rockstar übergibt Entwicklungsdateien an Frankreich",
+        "text": "GTA 6 Archiv in Paris: Rockstar hat Entwurfsdateien und den Justice-Score an die Nationalbibliothek übergeben. Wer sie sehen darf und was das bedeutet.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "09.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-09-gta-6-archiv-nationalbibliothek-frankreich.png",
+      "createdAt": "2026-12-09T18:51:30.346Z"
+    },
+    {
+      "id": "news-2026-12-09-gta-6-wetter-regen-bug-gewitter-patch",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Wetter: Warum es kaum regnet und was Rockstar sagt",
+      "description": "GTA 6 Wetter: Viele Spieler sehen kaum Regen. Kotaku und PC Gamer widersprechen sich, und Patch 1.003.001 nennt das Thema nicht. Der Stand im Überblick. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-09-gta-6-wetter-regen-bug-gewitter-patch/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-09-gta-6-wetter-regen-bug-gewitter-patch",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Wetter: Warum es kaum regnet und was Rockstar sagt\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Wetter: Warum es kaum regnet und was Rockstar sagt",
+        "text": "GTA 6 Wetter: Viele Spieler sehen kaum Regen. Kotaku und PC Gamer widersprechen sich, und Patch 1.003.001 nennt das Thema nicht. Der Stand im Überblick.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "09.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-09-gta-6-wetter-regen-bug-gewitter-patch.png",
+      "createdAt": "2026-12-09T18:51:30.346Z"
+    },
     {
       "id": "news-2026-12-08-gta-6-npcs-wuetend-rockstar-erklaerung",
       "type": "news",
@@ -66,50 +132,6 @@
       },
       "imagePath": "automation/pinterest/out/news-2026-12-07-gta-6-verkaufszahlen-58-5-millionen-5-milliarden-dollar.png",
       "createdAt": "2026-12-08T05:38:55.237Z"
-    },
-    {
-      "id": "news-2026-12-06-gta-6-ps5-fehler-ce-108255-1-rueckerstattung",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 PS5 Fehler CE-108255-1: Sony rät zur Rückerstattung",
-      "description": "GTA 6 stürzt auf der PS5 mit CE-108255-1 ab: Laut Berichten rät Sony einem Spieler zur Rückerstattung. Was bekannt ist und was du jetzt tun kannst. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-06-gta-6-ps5-fehler-ce-108255-1-rueckerstattung/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-06-gta-6-ps5-fehler-ce-108255-1-rueckerstattung",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 PS5 Fehler CE-108255-1: Sony rät zur Rückerstattung\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 PS5 Fehler CE-108255-1: Sony rät zur Rückerstattung",
-        "text": "GTA 6 stürzt auf der PS5 mit CE-108255-1 ab: Laut Berichten rät Sony einem Spieler zur Rückerstattung. Was bekannt ist und was du jetzt tun kannst.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "06.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-06-gta-6-ps5-fehler-ce-108255-1-rueckerstattung.png",
-      "createdAt": "2026-12-06T22:21:03.266Z"
-    },
-    {
-      "id": "news-2026-12-06-gta-6-40-prozent-spielzeit-konsolen-circana",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 Spielzeit: Über 40 Prozent aller Konsolen-Stunden",
-      "description": "GTA 6 Spielzeit im Launch-Fenster: Circana meldet über 40 Prozent der Konsolen-Spielzeit, im Schnitt 21 bis 23 Stunden pro Spieler. Das steckt dahinter. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-06-gta-6-40-prozent-spielzeit-konsolen-circana/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-06-gta-6-40-prozent-spielzeit-konsolen-circana",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 Spielzeit: Über 40 Prozent aller Konsolen-Stunden\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 Spielzeit: Über 40 Prozent aller Konsolen-Stunden",
-        "text": "GTA 6 Spielzeit im Launch-Fenster: Circana meldet über 40 Prozent der Konsolen-Spielzeit, im Schnitt 21 bis 23 Stunden pro Spieler. Das steckt dahinter.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "06.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-06-gta-6-40-prozent-spielzeit-konsolen-circana.png",
-      "createdAt": "2026-12-06T14:19:23.638Z"
     },
     {
       "id": "guide-gta-online-geld-verdienen",
