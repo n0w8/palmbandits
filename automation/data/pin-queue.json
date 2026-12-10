@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-09T18:51:30.346Z",
+  "updated": "2026-12-10T08:14:35.349Z",
   "pins": [
+    {
+      "id": "news-2026-12-10-gta-online-wochenupdate-10-12-avenger-rabatt",
+      "type": "news",
+      "board": "news",
+      "title": "GTA Online Wochenupdate 10.12.: Avenger 40 % billiger, 4x Skydives",
+      "description": "Das GTA Online Wochenupdate vom 10. bis 16. Dezember setzt auf Flugaktivitäten: vierfache Belohnung bei Skydives und 40 Prozent Rabatt auf den Avenger. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gtaonline #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-10-gta-online-wochenupdate-10-12-avenger-rabatt/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-10-gta-online-wochenupdate-10-12-avenger-rabatt",
+      "altText": "News-Grafik zu GTA Online: \"GTA Online Wochenupdate 10.12.: Avenger 40 % billiger, 4x Skydives\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA Online Wochenupdate 10.12.: Avenger 40 % billiger, 4x Skydives",
+        "text": "Das GTA Online Wochenupdate vom 10. bis 16. Dezember setzt auf Flugaktivitäten: vierfache Belohnung bei Skydives und 40 Prozent Rabatt auf den Avenger.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "10.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-10-gta-online-wochenupdate-10-12-avenger-rabatt.png",
+      "createdAt": "2026-12-10T08:14:35.349Z"
+    },
+    {
+      "id": "news-2026-12-10-game-awards-2026-uhrzeit-stream-gta-6",
+      "type": "news",
+      "board": "news",
+      "title": "Game Awards 2026 Uhrzeit: Start in Deutschland, Stream und GTA 6",
+      "description": "Game Awards 2026 Uhrzeit: Die Show startet in der Nacht auf Freitag um 2 Uhr deutscher Zeit. Hier siehst du Stream, Vorshow und alle GTA 6 Nominierungen. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-10-game-awards-2026-uhrzeit-stream-gta-6/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-10-game-awards-2026-uhrzeit-stream-gta-6",
+      "altText": "News-Grafik zu GTA 6: \"Game Awards 2026 Uhrzeit: Start in Deutschland, Stream und GTA 6\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "Game Awards 2026 Uhrzeit: Start in Deutschland, Stream und GTA 6",
+        "text": "Game Awards 2026 Uhrzeit: Die Show startet in der Nacht auf Freitag um 2 Uhr deutscher Zeit. Hier siehst du Stream, Vorshow und alle GTA 6 Nominierungen.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "10.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-10-game-awards-2026-uhrzeit-stream-gta-6.png",
+      "createdAt": "2026-12-10T08:14:35.349Z"
+    },
     {
       "id": "news-2026-12-09-gta-6-samsung-tv-cloud-ohne-konsole-spielen",
       "type": "news",
