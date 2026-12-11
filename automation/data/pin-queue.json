@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T08:14:35.349Z",
+  "updated": "2026-12-11T02:32:24.734Z",
   "pins": [
     {
       "id": "news-2026-12-10-gta-online-wochenupdate-10-12-avenger-rabatt",
@@ -154,28 +154,6 @@
       },
       "imagePath": "automation/pinterest/out/news-2026-12-08-gta-6-update-1-003-001-patchnotes.png",
       "createdAt": "2026-12-08T18:08:18.351Z"
-    },
-    {
-      "id": "news-2026-12-07-gta-6-verkaufszahlen-58-5-millionen-5-milliarden-dollar",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 Verkaufszahlen: 58,5 Millionen Kopien, 5 Mrd. Dollar",
-      "description": "GTA 6 Verkaufszahlen: GameDiscoverCo schätzt 58,5 Millionen verkaufte Kopien und rund 5 Milliarden Dollar Umsatz bis Ende November. Was bestätigt ist, was nicht. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-07-gta-6-verkaufszahlen-58-5-millionen-5-milliarden-dollar/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-07-gta-6-verkaufszahlen-58-5-millionen-5-milliarden-dollar",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 Verkaufszahlen: 58,5 Millionen Kopien, 5 Mrd. Dollar\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 Verkaufszahlen: 58,5 Millionen Kopien, 5 Mrd. Dollar",
-        "text": "GTA 6 Verkaufszahlen: GameDiscoverCo schätzt 58,5 Millionen verkaufte Kopien und rund 5 Milliarden Dollar Umsatz bis Ende November. Was bestätigt ist, was nicht.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "07.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-07-gta-6-verkaufszahlen-58-5-millionen-5-milliarden-dollar.png",
-      "createdAt": "2026-12-08T05:38:55.237Z"
     },
     {
       "id": "guide-gta-online-geld-verdienen",
