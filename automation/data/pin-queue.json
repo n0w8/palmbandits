@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-11T02:32:24.734Z",
+  "updated": "2026-12-11T21:53:19.411Z",
   "pins": [
+    {
+      "id": "news-2026-12-11-gta-6-original-score-justice-erschienen",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Original Score von Justice: Jetzt erhältlich, alle Infos",
+      "description": "Der GTA 6 Original Score von Justice ist seit dem 11. Dezember 2026 draußen: Streaming, CD, Vinyl, Songs mit The Weeknd und Djo. Alle Infos im Überblick. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-11-gta-6-original-score-justice-erschienen/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-11-gta-6-original-score-justice-erschienen",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Original Score von Justice: Jetzt erhältlich, alle Infos\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Original Score von Justice: Jetzt erhältlich, alle Infos",
+        "text": "Der GTA 6 Original Score von Justice ist seit dem 11. Dezember 2026 draußen: Streaming, CD, Vinyl, Songs mit The Weeknd und Djo. Alle Infos im Überblick.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "11.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-11-gta-6-original-score-justice-erschienen.png",
+      "createdAt": "2026-12-11T21:53:19.411Z"
+    },
+    {
+      "id": "news-2026-12-11-gta-6-irak-verbot-strafe-verkaeufer",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Irak Verbot: Strafe bis 20.000 Dollar für Verkäufer",
+      "description": "Der Irak hat GTA 6 am 9. Dezember 2026 verboten. Verkäufern drohen 30 Millionen Dinar Strafe pro Verstoß. Was gilt, was offen ist und was das für Spieler heißt. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-11-gta-6-irak-verbot-strafe-verkaeufer/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-11-gta-6-irak-verbot-strafe-verkaeufer",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Irak Verbot: Strafe bis 20.000 Dollar für Verkäufer\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Irak Verbot: Strafe bis 20.000 Dollar für Verkäufer",
+        "text": "Der Irak hat GTA 6 am 9. Dezember 2026 verboten. Verkäufern drohen 30 Millionen Dinar Strafe pro Verstoß. Was gilt, was offen ist und was das für Spieler heißt.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "11.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-11-gta-6-irak-verbot-strafe-verkaeufer.png",
+      "createdAt": "2026-12-11T21:53:19.411Z"
+    },
+    {
+      "id": "news-2026-12-11-gta-6-game-of-the-year-game-awards-2026",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Game of the Year: Acht Game Awards 2026 für Rockstar",
+      "description": "GTA 6 gewinnt bei den Game Awards 2026 das Game of the Year und insgesamt acht Preise. Hier siehst du alle Kategorien, Nominierten und was das bedeutet. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-11-gta-6-game-of-the-year-game-awards-2026/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-11-gta-6-game-of-the-year-game-awards-2026",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Game of the Year: Acht Game Awards 2026 für Rockstar\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Game of the Year: Acht Game Awards 2026 für Rockstar",
+        "text": "GTA 6 gewinnt bei den Game Awards 2026 das Game of the Year und insgesamt acht Preise. Hier siehst du alle Kategorien, Nominierten und was das bedeutet.",
+        "hype": 4,
+        "breaking": false,
+        "rumor": false,
+        "date": "11.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-11-gta-6-game-of-the-year-game-awards-2026.png",
+      "createdAt": "2026-12-11T21:53:19.411Z"
+    },
     {
       "id": "news-2026-12-10-gta-online-wochenupdate-10-12-avenger-rabatt",
       "type": "news",
@@ -110,50 +176,6 @@
       },
       "imagePath": "automation/pinterest/out/news-2026-12-09-gta-6-wetter-regen-bug-gewitter-patch.png",
       "createdAt": "2026-12-09T18:51:30.346Z"
-    },
-    {
-      "id": "news-2026-12-08-gta-6-npcs-wuetend-rockstar-erklaerung",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 NPCs so wütend: Rockstar erklärt den Grund",
-      "description": "Warum sind die NPCs in GTA 6 so aggressiv? Rockstars Rob Nelson nennt Satire als Grund und verweist auf die Technik aus Red Dead Redemption 2. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-08-gta-6-npcs-wuetend-rockstar-erklaerung/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-08-gta-6-npcs-wuetend-rockstar-erklaerung",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 NPCs so wütend: Rockstar erklärt den Grund\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 NPCs so wütend: Rockstar erklärt den Grund",
-        "text": "Warum sind die NPCs in GTA 6 so aggressiv? Rockstars Rob Nelson nennt Satire als Grund und verweist auf die Technik aus Red Dead Redemption 2.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "08.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-08-gta-6-npcs-wuetend-rockstar-erklaerung.png",
-      "createdAt": "2026-12-08T18:08:18.351Z"
-    },
-    {
-      "id": "news-2026-12-08-gta-6-update-1-003-001-patchnotes",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 Update 1.003.001: Patchnotes zu Missionen und Autosave",
-      "description": "GTA 6 Update 1.003.001 ist da: Der Patch vom 8. Dezember behebt Missionsfehler, Autosave und Fahndung. Alle Fixes und Downloadgrößen für PS5 und Xbox. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-08-gta-6-update-1-003-001-patchnotes/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-08-gta-6-update-1-003-001-patchnotes",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 Update 1.003.001: Patchnotes zu Missionen und Autosave\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 Update 1.003.001: Patchnotes zu Missionen und Autosave",
-        "text": "GTA 6 Update 1.003.001 ist da: Der Patch vom 8. Dezember behebt Missionsfehler, Autosave und Fahndung. Alle Fixes und Downloadgrößen für PS5 und Xbox.",
-        "hype": 4,
-        "breaking": false,
-        "rumor": false,
-        "date": "08.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-08-gta-6-update-1-003-001-patchnotes.png",
-      "createdAt": "2026-12-08T18:08:18.351Z"
     },
     {
       "id": "guide-gta-online-geld-verdienen",
