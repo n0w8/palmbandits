@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T21:53:19.411Z",
+  "updated": "2026-12-12T11:49:32.474Z",
   "pins": [
     {
       "id": "news-2026-12-11-gta-6-original-score-justice-erschienen",
@@ -153,28 +153,6 @@
         "domain": "palmbandits.com"
       },
       "imagePath": "automation/pinterest/out/news-2026-12-09-gta-6-archiv-nationalbibliothek-frankreich.png",
-      "createdAt": "2026-12-09T18:51:30.346Z"
-    },
-    {
-      "id": "news-2026-12-09-gta-6-wetter-regen-bug-gewitter-patch",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 Wetter: Warum es kaum regnet und was Rockstar sagt",
-      "description": "GTA 6 Wetter: Viele Spieler sehen kaum Regen. Kotaku und PC Gamer widersprechen sich, und Patch 1.003.001 nennt das Thema nicht. Der Stand im Überblick. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-09-gta-6-wetter-regen-bug-gewitter-patch/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-09-gta-6-wetter-regen-bug-gewitter-patch",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 Wetter: Warum es kaum regnet und was Rockstar sagt\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 Wetter: Warum es kaum regnet und was Rockstar sagt",
-        "text": "GTA 6 Wetter: Viele Spieler sehen kaum Regen. Kotaku und PC Gamer widersprechen sich, und Patch 1.003.001 nennt das Thema nicht. Der Stand im Überblick.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "09.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-09-gta-6-wetter-regen-bug-gewitter-patch.png",
       "createdAt": "2026-12-09T18:51:30.346Z"
     },
     {
