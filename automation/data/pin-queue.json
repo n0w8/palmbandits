@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-12T11:49:32.474Z",
+  "updated": "2026-12-13T04:18:37.391Z",
   "pins": [
+    {
+      "id": "news-2026-12-12-gta-6-vice-city-dreamin-album-circoloco-maerz-2027",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Vice City Dreamin' Album: Release im März 2027",
+      "description": "Das Album Vice City Dreamin' bündelt die Musik des GTA 6 Radiosenders CircoLoco Records Radio und erscheint im März 2027. Single Addicted ist schon da. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-12-gta-6-vice-city-dreamin-album-circoloco-maerz-2027/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-12-gta-6-vice-city-dreamin-album-circoloco-maerz-2027",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Vice City Dreamin' Album: Release im März 2027\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Vice City Dreamin' Album: Release im März 2027",
+        "text": "Das Album Vice City Dreamin' bündelt die Musik des GTA 6 Radiosenders CircoLoco Records Radio und erscheint im März 2027. Single Addicted ist schon da.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "12.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-12-gta-6-vice-city-dreamin-album-circoloco-maerz-2027.png",
+      "createdAt": "2026-12-13T04:18:37.391Z"
+    },
     {
       "id": "news-2026-12-11-gta-6-original-score-justice-erschienen",
       "type": "news",
@@ -110,50 +132,6 @@
       },
       "imagePath": "automation/pinterest/out/news-2026-12-10-game-awards-2026-uhrzeit-stream-gta-6.png",
       "createdAt": "2026-12-10T08:14:35.349Z"
-    },
-    {
-      "id": "news-2026-12-09-gta-6-samsung-tv-cloud-ohne-konsole-spielen",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 Samsung TV: Ohne Konsole per Xbox Cloud spielen",
-      "description": "GTA 6 läuft seit dem 8. Dezember auf ausgewählten Samsung-TVs per Xbox Cloud Gaming. Was du brauchst, wie die Grafik ausfällt und was offen bleibt. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-09-gta-6-samsung-tv-cloud-ohne-konsole-spielen/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-09-gta-6-samsung-tv-cloud-ohne-konsole-spielen",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 Samsung TV: Ohne Konsole per Xbox Cloud spielen\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 Samsung TV: Ohne Konsole per Xbox Cloud spielen",
-        "text": "GTA 6 läuft seit dem 8. Dezember auf ausgewählten Samsung-TVs per Xbox Cloud Gaming. Was du brauchst, wie die Grafik ausfällt und was offen bleibt.",
-        "hype": 4,
-        "breaking": false,
-        "rumor": false,
-        "date": "09.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-09-gta-6-samsung-tv-cloud-ohne-konsole-spielen.png",
-      "createdAt": "2026-12-09T18:51:30.346Z"
-    },
-    {
-      "id": "news-2026-12-09-gta-6-archiv-nationalbibliothek-frankreich",
-      "type": "news",
-      "board": "news",
-      "title": "GTA 6 Archiv: Rockstar übergibt Entwicklungsdateien an Frankreich",
-      "description": "GTA 6 Archiv in Paris: Rockstar hat Entwurfsdateien und den Justice-Score an die Nationalbibliothek übergeben. Wer sie sehen darf und was das bedeutet. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-09-gta-6-archiv-nationalbibliothek-frankreich/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-09-gta-6-archiv-nationalbibliothek-frankreich",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 Archiv: Rockstar übergibt Entwicklungsdateien an Frankreich\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA 6 Archiv: Rockstar übergibt Entwicklungsdateien an Frankreich",
-        "text": "GTA 6 Archiv in Paris: Rockstar hat Entwurfsdateien und den Justice-Score an die Nationalbibliothek übergeben. Wer sie sehen darf und was das bedeutet.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "09.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-09-gta-6-archiv-nationalbibliothek-frankreich.png",
-      "createdAt": "2026-12-09T18:51:30.346Z"
     },
     {
       "id": "guide-gta-online-geld-verdienen",
