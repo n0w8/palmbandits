@@ -1,0 +1,23 @@
+---
+// Crew aus dem Musikvideo als Chips, mit Link auf die eigene Website, wo es eine gibt (VIDEO.cast in src/config.ts).
+import Icon from './Icon.astro';
+import { VIDEO } from '../config';
+import { langFromUrl, useT } from '../i18n';
+
+const t = useT(langFromUrl(Astro.url)).video;
+---
+<ul class="vc">{VIDEO.cast.map((c) => (
+  <li class="cond">{c.url
+    ? <a href={c.url} target="_blank" rel="noopener" aria-label={`${c.name}: ${t.site}`}>{c.name}<Icon name="arrow" size={12} /></a>
+    : <span>{c.name}</span>}</li>
+))}</ul>
+
+<style>
+  .vc { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+  .vc li { font-size: 0.85rem; letter-spacing: 0.04em; }
+  .vc li > span, .vc li > a { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border: 1px solid var(--line2); border-radius: 999px; }
+  .vc li > a { color: var(--text); transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease; }
+  .vc li > a :global(svg) { opacity: 0.55; transition: transform 0.2s ease, opacity 0.2s ease; }
+  .vc li > a:hover, .vc li > a:focus-visible { border-color: var(--pink); color: var(--pink); background: rgba(255, 42, 140, 0.08); }
+  .vc li > a:hover :global(svg), .vc li > a:focus-visible :global(svg) { opacity: 1; transform: translateX(2px); }
+</style>

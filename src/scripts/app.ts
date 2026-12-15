@@ -127,6 +127,12 @@ function initRadio() {
     else toggleStream();
   });
 
+  // Startet das eingebettete Musikvideo (VideoPlayer.astro), pausiert das Radio, damit nicht zwei Tonspuren laufen
+  document.addEventListener('pb:video-start', () => {
+    if (audio && !audio.paused) audio.pause();
+    if (player && playing) provider === 'youtube' ? player.pauseVideo() : player.togglePlay();
+  });
+
   const reveal = () => {
     if (scrollY > 700 && matchMedia('(min-width: 861px)').matches) {
       show();

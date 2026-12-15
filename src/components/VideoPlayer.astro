@@ -1,0 +1,79 @@
+---
+// Musikvideo mit Klick-Laden (Startseite und Video-Seite).
+// Vor dem Klick: nur das eigene Vorschaubild vom eigenen Webspace, kein Kontakt zu Google.
+// Nach dem Klick: youtube-nocookie mit Autoplay. Buttons mit data-video-start starten das Video ebenfalls.
+import Icon from './Icon.astro';
+import { VIDEO } from '../config';
+import { videoId } from '../lib/video';
+import { langFromUrl, useT } from '../i18n';
+
+interface Props { badge?: boolean; sizes?: string }
+const { badge = true, sizes = '(max-width: 960px) 92vw, 760px' } = Astro.props;
+const lang = langFromUrl(Astro.url);
+const t = useT(lang).video;
+const title = VIDEO.title[lang];
+---
+{videoId && (
+  <div class="vp" data-video={videoId}>
+    <button type="button" class="vp__play" data-video-play aria-label={`${t.play}: ${title}`}>
+      <img class="vp__poster" src={VIDEO.poster} srcset={`${VIDEO.posterSmall} 640w, ${VIDEO.poster} 1280w`}
+        sizes={sizes} width="1280" height="720" alt={`${title}, ${t.thumb}`} loading="eager" decoding="async" />
+      <span class="vp__shade" aria-hidden="true"></span>
+      <span class="vp__btn" aria-hidden="true"><Icon name="play" size={38} /></span>
+      <span class="vp__dur cond" aria-hidden="true">{VIDEO.duration}</span>
+      {badge && <span class="vp__badge chip chip--live" aria-hidden="true">{t.now}</span>}
+    </button>
+  </div>
+)}
+
+<style>
+  .vp {
+    position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 6px; background: #000;
+    box-shadow: 0 0 0 1px var(--line2), 0 30px 80px -20px rgba(255, 42, 140, 0.45), 0 20px 60px -30px rgba(0, 200, 255, 0.35);
+  }
+  .vp :global(iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .vp__play { position: absolute; inset: 0; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; color: #fff; }
+  .vp__poster { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease, filter 0.3s ease; }
+  .vp__shade { position: absolute; inset: 0; background: radial-gradient(circle at 50% 50%, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.45) 75%); }
+  .vp__btn {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    display: grid; place-items: center; width: 96px; height: 96px; border-radius: 50%;
+    background: linear-gradient(135deg, #ffb31f, #ff2a8c 55%, #8b3dff); box-shadow: 0 10px 40px rgba(255, 42, 140, 0.6);
+    transition: transform 0.2s ease;
+  }
+  .vp__btn::after { content: ''; position: absolute; inset: -10px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, 0.55); animation: vp-pulse 2.2s ease-out infinite; }
+  @keyframes vp-pulse { from { transform: scale(0.9); opacity: 0.9; } to { transform: scale(1.35); opacity: 0; } }
+  .vp__play:hover .vp__poster, .vp__play:focus-visible .vp__poster { transform: scale(1.03); filter: saturate(1.15); }
+  .vp__play:hover .vp__btn, .vp__play:focus-visible .vp__btn { transform: translate(-50%, -50%) scale(1.08); }
+  .vp__dur { position: absolute; right: 12px; bottom: 12px; padding: 3px 9px; border-radius: 4px; background: rgba(0, 0, 0, 0.75); font-size: 0.85rem; letter-spacing: 0.04em; }
+  .vp__badge { position: absolute; left: 14px; top: 14px; }
+  @media (max-width: 960px) { .vp__btn { width: 76px; height: 76px; } }
+  @media (prefers-reduced-motion: reduce) { .vp__btn::after { animation: none; } }
+</style>
+
+<script>
+  function start(box: HTMLElement) {
+    if (box.querySelector('iframe')) return;
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(box.dataset.video ?? '')}?autoplay=1&rel=0&playsinline=1`;
+    f.title = 'YouTube';
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    box.replaceChildren(f);
+    // Radio "Bandits FM" pausiert, damit nicht zwei Tonspuren gleichzeitig laufen (src/scripts/app.ts)
+    document.dispatchEvent(new CustomEvent('pb:video-start'));
+  }
+  function init() {
+    const box = document.querySelector<HTMLElement>('[data-video]');
+    if (!box) return;
+    box.querySelector('[data-video-play]')?.addEventListener('click', () => start(box));
+    document.querySelectorAll('[data-video-start]').forEach((b) =>
+      b.addEventListener('click', () => {
+        start(box);
+        box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }),
+    );
+  }
+  document.addEventListener('astro:page-load', init);
+</script>

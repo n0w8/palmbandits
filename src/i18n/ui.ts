@@ -84,6 +84,14 @@ const de = {
     teaser: 'Verkäufe, Vorbestell-Rekorde, Trailer-Aufrufe, Preise und Release-Uhrzeit: alle Zahlen zu GTA 6 mit Quelle und Stand.',
     cta: 'Alle Zahlen ansehen',
   },
+  // Musikvideo (Startseite, Video-Seite /musikvideo/, Karte unter Artikeln). Seitentexte stehen im L-Block von musikvideo.astro.
+  video: {
+    nav: 'Musikvideo', play: 'Musikvideo abspielen', watch: 'Auf YouTube ansehen', sub: 'Kanal abonnieren', shop: 'Merch der Crew',
+    cast: 'Die Crew im Video', note: 'Mit dem Klick lädt YouTube (Google), dabei wird deine IP-Adresse übertragen.', more: 'Datenschutz',
+    now: 'Jetzt neu', site: 'Website öffnen (neuer Tab)', thumb: 'Vorschaubild', toPage: 'Alles zum Video',
+    merch: 'Das Merch aus dem Video', merchText: 'Die Crew als Shirt und Hoodie, hinten PALM BANDITS am Kragen.', allMerch: 'Alle Designs', buy: 'kaufen',
+    cardKicker: 'Der Song zum Spiel', cardMeta: 'Offizielles Musikvideo', cardCta: 'Video ansehen',
+  },
 };
 
 type Dict = typeof de;
@@ -169,6 +177,13 @@ const en: Dict = {
     nav: 'GTA 6 by the numbers', kicker: 'Stats',
     teaser: 'Sales, pre-order records, trailer views, prices and launch times: every GTA 6 number with source and date.',
     cta: 'See all the numbers',
+  },
+  video: {
+    nav: 'Music video', play: 'Play the music video', watch: 'Watch on YouTube', sub: 'Subscribe to the channel', shop: 'Crew merch',
+    cast: 'The crew in the video', note: 'Clicking loads YouTube (Google), which receives your IP address.', more: 'Privacy',
+    now: 'Out now', site: 'open website (new tab)', thumb: 'video thumbnail', toPage: 'All about the video',
+    merch: 'Merch from the video', merchText: 'The crew on tees and hoodies, PALM BANDITS on the back below the collar.', allMerch: 'All designs', buy: 'buy',
+    cardKicker: 'The song for the game', cardMeta: 'Official music video', cardCta: 'Watch the video',
   },
 };
 

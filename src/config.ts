@@ -79,15 +79,17 @@ export const VIDEO = {
 // Sobald youtubeId oder spotifyUri gesetzt ist, spielt der Player ueber den Dienst (zaehlt als Aufruf/Stream).
 // youtubeId = die 11 Zeichen nach "watch?v=". spotifyUri = z. B. "spotify:track:XXXX" (Teilen -> Song-Link kopieren, ID nehmen).
 // Ohne beides: lokale Vorschau-Datei aus public/audio/.
+// Seit 15.12.2026 spielt das Radio das Musikvideo (VIDEO oben), damit jede Wiedergabe als YouTube-Aufruf zaehlt.
+// YouTube laedt erst nach Klick auf Play und Zustimmung (src/scripts/app.ts, initRadio).
 export const RADIO = {
   station: 'Bandits FM',
-  title: 'GTA (Snippet)',
-  artist: 'Eldruna',
-  youtubeId: '',
+  title: VIDEO.song,
+  artist: VIDEO.artist,
+  youtubeId: VIDEO.youtubeId,
   spotifyUri: '',
   src: '/audio/song.mp3',
   links: {
     spotify: '',
-    youtube: '',
+    youtube: VIDEO.youtubeId ? `https://www.youtube.com/watch?v=${VIDEO.youtubeId}` : '',
   },
 };

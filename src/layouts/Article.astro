@@ -7,6 +7,7 @@ import Icon from '../components/Icon.astro';
 import Stars from '../components/Stars.astro';
 import NewsCard from '../components/NewsCard.astro';
 import GuideCard from '../components/GuideCard.astro';
+import SongCard from '../components/SongCard.astro';
 import { getGame } from '../data/games';
 import { catL } from '../data/categories';
 import { readingTime, altArticlePath, type News, type Guide } from '../lib/utils';
@@ -183,6 +184,8 @@ const shareUrl = encodeURIComponent(url);
           <span><b class="display">{t.article.discordTitle}</b><small>{t.article.discordText}</small></span>
           <Icon name="arrow" />
         </a>
+
+        <SongCard />
       </div>
     </div>
   </article>

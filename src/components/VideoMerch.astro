@@ -1,0 +1,64 @@
+---
+// Reihe "Das Merch aus dem Video" (Startseite und Video-Seite).
+// Mike 22.11.2026: "zum gta video genau dieses merch anbieten unter dem video".
+// Die Crew aus dem Video in der Reihenfolge der Chips, je das Shirt (id "<name>-tee" in src/data/merch.ts).
+// Wer (noch) kein Produkt hat, fehlt einfach (z. B. Domsgard, solange der Hase nicht freigegeben ist).
+import Icon from './Icon.astro';
+import { VIDEO } from '../config';
+import { MERCH_ITEMS, merchImage, merchPrice, merchRoute } from '../data/merch';
+import { langFromUrl, useT, href } from '../i18n';
+
+interface Props { heading?: boolean }
+const { heading = false } = Astro.props;
+const lang = langFromUrl(Astro.url);
+const t = useT(lang).video;
+const shop = href(lang, '/shop/');
+const crewMerch = VIDEO.cast
+  .map((c) => MERCH_ITEMS.find((m) => m.id === `${c.name.toLowerCase()}-tee` && !m.soon))
+  .filter((m): m is (typeof MERCH_ITEMS)[number] => Boolean(m));
+---
+{crewMerch.length > 0 && (
+  <div class="vm" id="video-merch">
+    <div class="vm__head">
+      <div>
+        {heading
+          ? <h2 id="video-merch-h" class="vm__title display">{t.merch}</h2>
+          : <p class="sec-head__kicker cond"><b>Merch</b> / {t.merch}</p>}
+        <p class="vm__text">{t.merchText}</p>
+      </div>
+      <a class="vm__all cond" href={`${shop}#produkte`}>{t.allMerch} <Icon name="arrow" size={14} /></a>
+    </div>
+    <ul class="vm__row">
+      {crewMerch.map((m) => (
+        <li>
+          <a class="vm__card" href={`${shop}${merchRoute(m)}`} data-astro-reload data-merch-buy aria-label={`${m.name[lang]} ${t.buy}`}>
+            <span class="vm__img">
+              <img src={merchImage(m, 400)} srcset={`${merchImage(m, 300)} 300w, ${merchImage(m, 400)} 400w`} sizes="180px"
+                alt={`${m.name[lang]}, ${m.type[lang]}`} width="400" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+            </span>
+            <span class="vm__name cond">{m.name[lang]}</span>
+            <span class="vm__price">{merchPrice(m.price, lang)}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+)}
+
+<style>
+  .vm__head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+  .vm__head .sec-head__kicker { margin: 0; }
+  .vm__title { margin: 0; font-size: clamp(1.8rem, 3.4vw, 2.6rem); }
+  .vm__text { margin: 4px 0 0; font-size: 0.9rem; color: var(--muted); }
+  .vm__all { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; font-size: 0.9rem; letter-spacing: 0.06em; text-transform: uppercase; }
+  .vm__all:hover { color: var(--pink); }
+  .vm__row { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(150px, 1fr); gap: 12px; list-style: none; margin: 0; padding: 0 0 6px; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .vm__row li { scroll-snap-align: start; }
+  .vm__card { display: flex; flex-direction: column; gap: 4px; padding: 0 0 10px; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: var(--panel); transition: border-color 0.2s ease, transform 0.2s ease; }
+  .vm__card:hover, .vm__card:focus-visible { border-color: var(--pink); transform: translateY(-2px); }
+  .vm__img { display: block; aspect-ratio: 1; background: radial-gradient(circle at 50% 35%, rgba(255, 138, 31, 0.2), rgba(139, 61, 255, 0.1) 55%, transparent 75%); }
+  .vm__img img { width: 100%; height: 100%; object-fit: contain; }
+  .vm__name { padding: 0 10px; font-size: 0.95rem; letter-spacing: 0.04em; }
+  .vm__price { padding: 0 10px; font-size: 0.85rem; color: var(--muted); }
+  @media (max-width: 960px) { .vm__row { grid-auto-columns: 150px; } }
+</style>

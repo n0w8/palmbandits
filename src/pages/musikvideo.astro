@@ -1,0 +1,178 @@
+---
+// Video-Seite zum Musikvideo "Eldruna: GRAND THEFT AUTO". Deutsch: /musikvideo/, Englisch: /en/music-video/ (importiert diese Datei).
+// Ziel (Mike 15.12.2026): das Video dauerhaft pushen. Jeder Besucher soll leicht hierher finden
+// (Startseite, Karte unter jedem Artikel, Radio, Footer). Daten zum Video: VIDEO in src/config.ts.
+// Bausteine wie auf der Startseite: VideoPlayer (YouTube erst nach Klick), VideoCast, VideoMerch.
+// Texte nur mit Fakten aus config.ts und STAND.md, nichts dazu erfinden.
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import VideoPlayer from '../components/VideoPlayer.astro';
+import VideoCast from '../components/VideoCast.astro';
+import VideoMerch from '../components/VideoMerch.astro';
+import { VIDEO, RADIO, SITE, discordFor } from '../config';
+import { videoWatchUrl, videoJsonLd } from '../lib/video';
+import { langFromUrl, useT, href, LOCALE } from '../i18n';
+
+const lang = langFromUrl(Astro.url);
+const t = useT(lang);
+const v = t.video;
+const h = (p: string) => href(lang, p);
+const en = lang === 'en';
+const premiere = new Intl.DateTimeFormat(LOCALE[lang], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Berlin' }).format(new Date(VIDEO.uploadDate));
+const premiereShort = new Intl.DateTimeFormat(LOCALE[lang], { day: '2-digit', month: en ? 'short' : '2-digit', year: 'numeric', timeZone: 'Europe/Berlin' }).format(new Date(VIDEO.uploadDate));
+const names = VIDEO.cast.map((c) => c.name);
+const crewList = `${names.slice(0, -1).join(', ')} ${en ? 'and' : 'und'} ${names.at(-1)}`;
+const channelHandle = VIDEO.channel.replace(/^.*\/(@[^/]+).*$/, '$1');
+
+const L = en
+  ? {
+      title: `GTA Music Video: ${VIDEO.song} by ${VIDEO.artist}`,
+      desc: `Official music video for the Grand Theft Auto song by ${VIDEO.artist}: a GTA-style heist through Vice City and Leonida, with the crew and the merch from the video.`,
+      lead: `The official GTA music video by ${VIDEO.artist}: the song for the game, told as a heist through Vice City and Leonida.`,
+      kicker: 'Official music video',
+      about: 'About the song and the video',
+      p1: `${VIDEO.song} is ${VIDEO.artist}'s song for the launch of GTA VI. The music video is a GTA-style heist through Vice City and Leonida: one crew, five stars, no safe place left to go.`,
+      p2: `It premiered on YouTube on ${premiere}, one day before GTA VI came out. The all-star crew has ${names.length} members: ${crewList}. The video is presented by PALM BANDITS, the GTA community behind this site.`,
+      p3a: 'The crew is available on', p3b: 'tees and hoodies', p3c: ', with PALM BANDITS on the back below the collar. And the song plays on our radio', p3d: 'while you browse the site.',
+      facts: 'Facts', fArtist: 'Artist', fSong: 'Song', fLength: 'Length', fPremiere: 'Premiere', fCrew: 'Crew', fBy: 'Presented by', fChannel: 'Channel',
+      crew: 'The crew in the video', crewText: 'Names with an arrow link to their own website.',
+      next: 'More from PALM BANDITS', radioText: 'The song keeps playing while you browse.', guides: 'GTA 6 guides', guidesText: 'Money, secret locations, tips.',
+      discord: 'Join the Discord', discordText: 'Talk about the video with the crew.',
+    }
+  : {
+      title: `GTA Musikvideo: ${VIDEO.song} von ${VIDEO.artist}`,
+      desc: `Offizielles Musikvideo zum Grand Theft Auto Song von ${VIDEO.artist}: ein Raubzug im GTA-Stil durch Vice City und Leonida, mit Crew und Merch aus dem Video.`,
+      lead: `Das offizielle GTA Musikvideo von ${VIDEO.artist}: der Song zum Spiel, als Raubzug quer durch Vice City und Leonida.`,
+      kicker: 'Offizielles Musikvideo',
+      about: 'Über Song und Video',
+      p1: `${VIDEO.song} ist der Song von ${VIDEO.artist} zum Start von GTA VI. Das Musikvideo ist ein Raubzug im GTA-Stil quer durch Vice City und Leonida: eine Crew, fünf Sterne, kein sicherer Ort mehr.`,
+      p2: `Premiere auf YouTube war am ${premiere}, einen Tag bevor GTA VI erschien. Die All-Star-Crew hat ${names.length} Mitglieder: ${crewList}. Präsentiert wird das Video von PALM BANDITS, der GTA-Community hinter dieser Seite.`,
+      p3a: 'Die Crew gibt es als', p3b: 'Shirt und Hoodie', p3c: ', hinten mit PALM BANDITS am Kragen. Und in unserem Radio', p3d: 'läuft der Song, während du durch die Seite surfst.',
+      facts: 'Fakten', fArtist: 'Artist', fSong: 'Song', fLength: 'Länge', fPremiere: 'Premiere', fCrew: 'Crew', fBy: 'Präsentiert von', fChannel: 'Kanal',
+      crew: 'Die Crew im Video', crewText: 'Namen mit Pfeil führen zur eigenen Website.',
+      next: 'Mehr von PALM BANDITS', radioText: 'Der Song läuft beim Surfen weiter.', guides: 'GTA 6 Guides', guidesText: 'Geld, versteckte Orte, Tipps.',
+      discord: 'Discord beitreten', discordText: 'Red mit der Crew über das Video.',
+    };
+
+const url = new URL(Astro.url.pathname, Astro.site ?? SITE.url).toString();
+const jsonLd = [
+  videoJsonLd(lang, url),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t.article.home, item: `${SITE.url}${h('/')}` },
+      { '@type': 'ListItem', position: 2, name: v.nav, item: url },
+    ],
+  },
+].filter((x): x is Record<string, unknown> => Boolean(x));
+---
+<Base title={L.title} description={L.desc} image={VIDEO.poster} jsonLd={jsonLd}>
+  <section class="page-hero wrap mv-hero">
+    <span class="page-hero__bg" aria-hidden="true">PLAY</span>
+    <nav class="crumbs" aria-label={t.nav.crumbs}><a href={h('/')}>{t.article.home}</a><span aria-hidden="true">/</span><span>{v.nav}</span></nav>
+    <p class="sec-head__kicker cond"><b>Video</b> / {L.kicker} · {VIDEO.duration}</p>
+    <h1 class="display mv-hero__title">
+      <span class="mv-hero__artist">{VIDEO.artist}</span>
+      <span class="grad-text">{VIDEO.song}</span>
+    </h1>
+    <p class="page-hero__lead">{L.lead}</p>
+  </section>
+
+  <section class="wrap mv-player" aria-label={VIDEO.title[lang]}>
+    <VideoPlayer badge={false} sizes="(max-width: 1140px) 92vw, 1100px" />
+    <div class="mv-actions">
+      <button type="button" class="btn btn--sun" data-video-start><Icon name="play" /> {v.play}</button>
+      <a class="btn btn--ghost" href={videoWatchUrl} target="_blank" rel="noopener">{v.watch} <Icon name="arrow" /></a>
+      <a class="btn btn--ghost" href={VIDEO.channel} target="_blank" rel="noopener">{v.sub} <Icon name="arrow" /></a>
+      <a class="btn btn--discord" {...discordFor(lang)}><Icon name="discord" /> Discord</a>
+    </div>
+    <p class="mv-note">{v.note} <a href="/datenschutz/">{v.more}</a></p>
+  </section>
+
+  <section class="section--tight wrap mv-about" aria-labelledby="mv-about-h">
+    <div class="mv-about__text">
+      <h2 id="mv-about-h" class="display">{L.about}</h2>
+      <p>{L.p1}</p>
+      <p>{L.p2}</p>
+      <p>{L.p3a} <a href="#video-merch">{L.p3b}</a>{L.p3c} <a href={h('/radio/')}>{RADIO.station}</a> {L.p3d}</p>
+    </div>
+    <aside class="card mv-facts" aria-labelledby="mv-facts-h">
+      <p id="mv-facts-h" class="cond mv-facts__h">{L.facts}</p>
+      <dl>
+        <div><dt>{L.fArtist}</dt><dd>{VIDEO.artist}</dd></div>
+        <div><dt>{L.fSong}</dt><dd>{VIDEO.song}</dd></div>
+        <div><dt>{L.fLength}</dt><dd>{VIDEO.duration} {en ? 'min' : 'Min.'}</dd></div>
+        <div><dt>{L.fPremiere}</dt><dd><time datetime={VIDEO.uploadDate}>{premiereShort}</time></dd></div>
+        <div><dt>{L.fCrew}</dt><dd>{names.length}</dd></div>
+        <div><dt>{L.fBy}</dt><dd>PALM BANDITS</dd></div>
+        <div><dt>{L.fChannel}</dt><dd><a href={VIDEO.channel} target="_blank" rel="noopener">{channelHandle}</a></dd></div>
+      </dl>
+    </aside>
+  </section>
+
+  <section class="section--tight wrap mv-crew" aria-labelledby="mv-crew-h">
+    <h2 id="mv-crew-h" class="display">{L.crew}</h2>
+    <p class="mv-crew__text">{L.crewText}</p>
+    <VideoCast />
+  </section>
+
+  <section class="section--tight wrap" aria-labelledby="video-merch-h">
+    <VideoMerch heading />
+  </section>
+
+  <section class="section--tight wrap" aria-labelledby="mv-next-h">
+    <h2 id="mv-next-h" class="display mv-next__h">{L.next}</h2>
+    <div class="mv-next">
+      <a class="card mv-next__card" href={h('/radio/')}>
+        <Icon name="radio" size={26} />
+        <span><b class="display">{RADIO.station}</b><small>{L.radioText}</small></span>
+      </a>
+      <a class="card mv-next__card" href={h('/guides/')}>
+        <Icon name="guide" size={26} />
+        <span><b class="display">{L.guides}</b><small>{L.guidesText}</small></span>
+      </a>
+      <a class="card mv-next__card" {...discordFor(lang)}>
+        <Icon name="discord" size={26} />
+        <span><b class="display">{L.discord}</b><small>{L.discordText}</small></span>
+      </a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .mv-hero { padding-bottom: clamp(18px, 3vw, 30px); }
+  .mv-hero .sec-head__kicker { margin: 10px 0 8px; }
+  .mv-hero__title { margin: 0; line-height: 0.92; display: flex; flex-direction: column; gap: 6px; }
+  .mv-hero__artist { font-size: clamp(1.4rem, 2.6vw, 2.2rem); letter-spacing: 0.08em; color: var(--muted); }
+  .mv-hero__title .grad-text { font-size: clamp(2.8rem, 8vw, 6.4rem); }
+  .mv-player { max-width: 1100px; }
+  .mv-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  .mv-note { margin: 12px 0 0; font-size: 0.8rem; opacity: 0.6; }
+  .mv-note a { text-decoration: underline; }
+  .mv-about { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+  .mv-about h2, .mv-crew h2, .mv-next__h { font-size: clamp(1.8rem, 3.4vw, 2.6rem); margin: 0 0 14px; }
+  .mv-about__text p { color: #ddd6e8; line-height: 1.65; max-width: 62ch; }
+  .mv-about__text a { text-decoration: underline; text-underline-offset: 3px; }
+  .mv-about__text a:hover { color: var(--pink); }
+  .mv-facts { --cut: 14px; padding: 22px 24px; }
+  .mv-facts__h { margin: 0 0 10px; color: var(--pink); font-size: 0.85rem; }
+  .mv-facts dl { margin: 0; display: grid; gap: 0; }
+  .mv-facts dl > div { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+  .mv-facts dl > div:last-child { border-bottom: 0; }
+  .mv-facts dt { color: var(--muted); font-size: 0.92rem; }
+  .mv-facts dd { margin: 0; text-align: right; font-weight: 600; }
+  .mv-facts dd a { text-decoration: underline; text-underline-offset: 3px; }
+  .mv-facts dd a:hover { color: var(--pink); }
+  .mv-crew__text { margin: -6px 0 14px; color: var(--muted); font-size: 0.9rem; }
+  .mv-next { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .mv-next__card { --cut: 12px; display: flex; align-items: center; gap: 14px; padding: 18px 20px; }
+  .mv-next__card > :global(svg) { flex: none; color: var(--pink); }
+  .mv-next__card span { display: flex; flex-direction: column; }
+  .mv-next__card b { font-weight: 400; font-size: 1.35rem; }
+  .mv-next__card small { color: var(--muted); }
+  @media (max-width: 860px) {
+    .mv-about { grid-template-columns: 1fr; }
+    .mv-next { grid-template-columns: 1fr; }
+  }
+</style>

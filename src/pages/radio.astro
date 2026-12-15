@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import RadioBand from '../components/RadioBand.astro';
 import Icon from '../components/Icon.astro';
-import { RADIO, SITE, discordFor } from '../config';
+import { RADIO, SITE, VIDEO, discordFor } from '../config';
 import { langFromUrl, useT, href } from '../i18n';
 const lang = langFromUrl(Astro.url);
 const t = useT(lang);
@@ -28,6 +28,7 @@ const L = lang === 'en'
       <h2 class="display">{RADIO.title}</h2>
       <p class="muted">{L.by} {RADIO.artist}</p>
       <div class="rinfo__links">
+        {VIDEO.youtubeId && RADIO.youtubeId === VIDEO.youtubeId && <a class="btn btn--sun" href={href(lang, '/musikvideo/')}><Icon name="play" /> {t.video.toPage}</a>}
         {RADIO.links.spotify && <a class="btn btn--ghost" href={RADIO.links.spotify} target="_blank" rel="noopener"><Icon name="play" /> Spotify</a>}
         {RADIO.links.youtube && <a class="btn btn--ghost" href={RADIO.links.youtube} target="_blank" rel="noopener"><Icon name="play" /> YouTube</a>}
         <a class="btn btn--discord" {...discordFor(lang)}><Icon name="discord" /> {L.wish}</a>

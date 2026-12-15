@@ -20,6 +20,7 @@ export const CAT_DE = Object.fromEntries(Object.entries(CAT_EN).map(([k, v]) => 
 // Neue Seite mit anderem englischen Slug? Paar hier eintragen, dann passen Sprachumschalter und hreflang.
 export const PAGE_EN: Record<string, string> = {
   '/gta-6-zahlen/': '/gta-6-stats/',
+  '/musikvideo/': '/music-video/',
 };
 export const PAGE_DE: Record<string, string> = Object.fromEntries(Object.entries(PAGE_EN).map(([k, v]) => [v, k]));
 /** Ersetzt den Pfadteil (vor # oder ?) laut Tabelle, auch ohne abschliessenden Slash. */
