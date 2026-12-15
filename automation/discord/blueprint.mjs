@@ -1,5 +1,8 @@
 // BAUPLAN des Discord-Servers. Alles hier aendern, dann `npm run discord:setup` erneut ausfuehren.
 // Das Setup ist wiederholbar: bestehende Rollen/Kanaele (gleicher Schluessel) werden aktualisiert, nicht doppelt angelegt.
+// Seit 15.12.2026 ist der Server englischsprachig (Mike: Besucher kommen ueberwiegend aus dem Ausland, USA vorn).
+// Die deutsche Community hat den Kanal #deutsch (Schluessel deChat). Umbenennen geht ueber die IDs in state.json,
+// Nachrichten, Follows und Webhooks bleiben dabei erhalten.
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { ROOT_DIR } from '../lib/util.mjs';
@@ -13,8 +16,8 @@ const u = (p, src = 'discord') => `${SITE}${p}${p.includes('?') ? '&' : '?'}utm_
 
 export const GUILD = {
   name: `${BRAND} · GTA Community`,
-  description: 'Die deutsche GTA-Community: GTA 6 News in Minuten, Guides, GTA-Wissen, Crew-Suche und GTA RP.',
-  locale: 'de',
+  description: 'GTA 6 news within minutes, guides, crew finder and GTA RP. English server with a German channel.',
+  locale: 'en-US',
 };
 
 // ---------- ROLLEN (oben = maechtiger) ----------
@@ -25,31 +28,32 @@ export const ROLES = [
     perms: bits(P.KICK, P.BAN, P.MANAGE_MESSAGES, P.MANAGE_THREADS, P.TIMEOUT, P.MANAGE_NICKS, P.VIEW_AUDIT_LOG, P.MOVE, P.MUTE, P.MANAGE_EVENTS) },
   { key: 'bot', name: '🤖 Bots', color: 0x6f6880, hoist: false },
   // Sonder-Badges (werden automatisch oder von Hand vergeben)
-  { key: 'og', name: '⭐ OG', color: 0xffd23f, hoist: true, note: 'Die ersten 1.000 Mitglieder. Automatisch, nie wieder erhaeltlich.' },
-  { key: 'dayone', name: '🌴 Day One', color: 0xff8a1f, hoist: false, note: 'Beim GTA-VI-Launch dabei. Automatisch bis Ende Launch-Wochenende.' },
-  { key: 'creator', name: '🎬 Creator', color: 0x8b3dff, hoist: true, note: 'Streamer, YouTuber, TikToker. Auf Anfrage.' },
-  { key: 'helper', name: '🧭 Guide-Helfer', color: 0x2bd96b, hoist: false, note: 'Hat Tipps geliefert, die auf der Website gelandet sind. Automatisch, sobald der Artikel mit deinem Namen online ist.' },
-  { key: 'buyer', name: '🧰 Script-Kunde', color: 0x33e6ff, hoist: false, note: 'Fuer spaeter: Kaeufer von RP-Scripts.' },
-  // Fahndungslevel: vergibt der stuendliche Job (discord/levels.mjs) nach Aktivitaet.
+  { key: 'og', name: '⭐ OG', color: 0xffd23f, hoist: true, note: 'The first 1,000 members. Automatic, never available again.' },
+  { key: 'dayone', name: '🌴 Day One', color: 0xff8a1f, hoist: false, note: 'Here for the GTA VI launch. Automatic until the end of launch weekend.' },
+  { key: 'creator', name: '🎬 Creator', color: 0x8b3dff, hoist: true, note: 'Streamers, YouTubers, TikTokers. On request.' },
+  { key: 'helper', name: '🧭 Guide Helper', color: 0x2bd96b, hoist: false, note: 'Your tips made it onto the website. Automatic as soon as the article with your name is online.' },
+  { key: 'buyer', name: '🧰 Script Customer', color: 0x33e6ff, hoist: false, note: 'Coming later: buyers of RP scripts.' },
+  // Fahndungslevel (Wanted level): vergibt der stuendliche Job (discord/levels.mjs) nach Aktivitaet.
   // xp = gezaehlte Nachrichten (hoechstens 1 pro Minute zaehlt). Schwellen hier aendern, Setup erneut laufen lassen.
-  { key: 'lvl6', name: '★★★★★★ Legende', color: 0xff2d87, hoist: true, xp: 1500 },
-  { key: 'lvl5', name: '★★★★★ Staatsfeind', color: 0xff5a5f, hoist: false, xp: 600 },
-  { key: 'lvl4', name: '★★★★ Heist-Profi', color: 0xff8a1f, hoist: false, xp: 250 },
+  { key: 'lvl6', name: '★★★★★★ Legend', color: 0xff2d87, hoist: true, xp: 1500 },
+  { key: 'lvl5', name: '★★★★★ Public Enemy', color: 0xff5a5f, hoist: false, xp: 600 },
+  { key: 'lvl4', name: '★★★★ Heist Pro', color: 0xff8a1f, hoist: false, xp: 250 },
   { key: 'lvl3', name: '★★★ Gangster', color: 0xffb13b, hoist: false, xp: 100 },
-  { key: 'lvl2', name: '★★ Autoknacker', color: 0xffd23f, hoist: false, xp: 25 },
-  { key: 'lvl1', name: '★ Taschendieb', color: 0xd9cfa3, hoist: false, xp: 1 },
+  { key: 'lvl2', name: '★★ Car Thief', color: 0xffd23f, hoist: false, xp: 25 },
+  { key: 'lvl1', name: '★ Pickpocket', color: 0xd9cfa3, hoist: false, xp: 1 },
   // Selbst gewaehlt im Onboarding
   { key: 'g6', name: 'GTA VI', color: 0, selfRole: true },
   { key: 'gon', name: 'GTA Online', color: 0, selfRole: true },
   { key: 'grp', name: 'GTA RP', color: 0, selfRole: true },
-  { key: 'gold', name: 'Klassiker', color: 0, selfRole: true },
+  { key: 'gold', name: 'Classics', color: 0, selfRole: true },
   { key: 'ps', name: 'PlayStation', color: 0, selfRole: true },
   { key: 'xbox', name: 'Xbox', color: 0, selfRole: true },
   { key: 'pc', name: 'PC', color: 0, selfRole: true },
-  { key: 'pingNews', name: '🔔 News-Alarm', color: 0, selfRole: true, mentionable: false },
-  { key: 'pingWeekly', name: '🔔 Weekly-Update', color: 0, selfRole: true },
+  { key: 'pingNews', name: '🔔 News Alert', color: 0, selfRole: true, mentionable: false },
+  { key: 'pingWeekly', name: '🔔 Weekly Update', color: 0, selfRole: true },
   { key: 'pingEvents', name: '🔔 Events', color: 0, selfRole: true },
   { key: 'en', name: '🇬🇧 English', color: 0, selfRole: true },
+  { key: 'de', name: '🇩🇪 Deutsch', color: 0, selfRole: true },
 ];
 
 // ---------- KANAELE ----------
@@ -60,151 +64,165 @@ export const CATEGORIES = [
   {
     key: 'start', name: '📌 START',
     channels: [
-      T({ key: 'welcome', name: '👋・willkommen', mode: 'readonly', topic: `Willkommen in der ${BRAND} Crew. Hier geht es los.` }),
-      T({ key: 'rules', name: '📜・regeln', mode: 'readonly', topic: 'Fünf Sterne, fünf Regeln.' }),
-      { key: 'announce', name: '📢・ankündigungen', type: 'news', mode: 'readonly', topic: 'Wichtiges zum Server und zur Website.' },
-      T({ key: 'roles', name: '🏅・badges-und-rollen', mode: 'readonly', topic: 'So bekommst du Sterne und Badges.' }),
+      T({ key: 'welcome', name: '👋・welcome', mode: 'readonly', topic: `Welcome to the ${BRAND} crew. This is where it starts.` }),
+      T({ key: 'rules', name: '📜・rules', mode: 'readonly', topic: 'Five stars, five rules.' }),
+      { key: 'announce', name: '📢・announcements', type: 'news', mode: 'readonly', topic: 'Important news about the server and the website.' },
+      T({ key: 'roles', name: '🏅・badges-and-roles', mode: 'readonly', topic: 'How to earn stars and badges.' }),
     ],
   },
   {
     key: 'news', name: '📰 NEWSROOM',
     channels: [
-      { key: 'news6', name: '🌴・gta6-news', type: 'news', mode: 'readonly', topic: `Bestätigte GTA-6-News in Minuten, automatisch von ${SITE.replace(/^https?:\/\//, '')}. Folgen = in deinen Server holen.`, webhook: true },
-      { key: 'newsOnline', name: '💸・online-news', type: 'news', mode: 'readonly', topic: 'GTA Online: Weekly Updates, Boni, Rabatte.', webhook: true },
-      { key: 'newsAll', name: '🗞️・gta-news', type: 'news', mode: 'readonly', topic: 'Alle anderen GTA-News: GTA 5, Klassiker, Rockstar, Take-Two.', webhook: true },
-      T({ key: 'newsTalk', name: '💬・news-talk', topic: 'Diskutier die neuesten Meldungen. Quellen bitte immer mit Link.', slowmode: 5 }),
-      T({ key: 'leaks', name: '🕵️・leaks-und-gerüchte', topic: 'Gerüchte nur mit Quelle und als Gerücht markieren. Keine illegal beschafften Dateien.', slowmode: 10 }),
+      { key: 'news6', name: '🌴・gta6-news', type: 'news', mode: 'readonly', topic: `Confirmed GTA 6 news within minutes, posted automatically from ${SITE.replace(/^https?:\/\//, '')}. Follow to get it in your own server.`, webhook: true },
+      { key: 'newsOnline', name: '💸・online-news', type: 'news', mode: 'readonly', topic: 'GTA Online: weekly updates, bonuses, discounts.', webhook: true },
+      { key: 'newsAll', name: '🗞️・gta-news', type: 'news', mode: 'readonly', topic: 'All other GTA news: GTA 5, the classics, Rockstar, Take-Two.', webhook: true },
+      T({ key: 'newsTalk', name: '💬・news-talk', topic: 'Discuss the latest stories. Always add a link to your source.', slowmode: 5 }),
+      T({ key: 'leaks', name: '🕵️・leaks-and-rumors', topic: 'Rumors only with a source and marked as rumor. No illegally obtained files.', slowmode: 10 }),
     ],
   },
   {
     key: 'g6', name: '🌴 GTA VI',
     channels: [
-      T({ key: 'chat6', name: '💬・gta6-chat', topic: 'Alles zu GTA VI. Spoiler nur in #gta6-spoiler!' }),
-      { key: 'help6', name: '🆘・gta6-hilfe', type: 'forum', topic: 'Frage stellen, Tag wählen, Lösung markieren. Gute Lösungen landen (mit Credit) auf der Website.',
-        tags: ['Story', 'Missionen', 'Geld', 'Fundorte', 'Glitches', 'Fahrzeuge', 'Technik', 'Gelöst ✅'], requireTag: true },
-      T({ key: 'spoiler6', name: '⚠️・gta6-spoiler', topic: 'Hier wird gespoilert. Du wurdest gewarnt.' }),
-      { key: 'shots', name: '📸・screenshots', type: 'forum', topic: 'Deine besten Shots. Jede Woche kommt der Gewinner auf die Website und auf Pinterest (mit deinem Namen).',
-        tags: ['GTA VI', 'GTA Online', 'GTA 5', 'Klassiker', 'Foto-Modus'] },
+      T({ key: 'chat6', name: '💬・gta6-chat', topic: 'Everything about GTA VI. Spoilers only in #gta6-spoilers!' }),
+      { key: 'help6', name: '🆘・gta6-help', type: 'forum', topic: 'Ask a question, pick a tag, mark the solution. Good answers end up on the website (with credit).',
+        tags: ['Story', 'Missions', 'Money', 'Locations', 'Glitches', 'Vehicles', 'Tech', 'Solved ✅'], requireTag: true },
+      T({ key: 'spoiler6', name: '⚠️・gta6-spoilers', topic: 'Spoilers ahead. You have been warned.' }),
+      { key: 'shots', name: '📸・screenshots', type: 'forum', topic: 'Your best shots. Every week the winner is featured on the website and on Pinterest (with your name).',
+        tags: ['GTA VI', 'GTA Online', 'GTA 5', 'Classics', 'Photo Mode'] },
     ],
   },
   {
     key: 'online', name: '💰 GTA ONLINE',
     channels: [
-      T({ key: 'chatOnline', name: '💬・online-chat', topic: 'GTA Online quatschen. Keine Mod-Menüs, kein Account-Handel.' }),
-      { key: 'crew', name: '🤝・crew-suche', type: 'forum', topic: 'Crew oder Mitspieler finden: Plattform-Tag wählen, Zeiten angeben, los gehts.',
-        tags: ['PS5', 'Xbox', 'PC', 'Heists', 'Rennen', 'Grinden', 'Chill', 'RP'], requireTag: true },
-      T({ key: 'money', name: '💵・geld-und-heists', topic: 'Methoden, Boni der Woche, Heist-Setups.' }),
+      T({ key: 'chatOnline', name: '💬・online-chat', topic: 'Talk GTA Online. No mod menus, no account trading.' }),
+      { key: 'crew', name: '🤝・crew-finder', type: 'forum', topic: 'Find a crew or teammates: pick your platform tag, add your play times, go.',
+        tags: ['PS5', 'Xbox', 'PC', 'Heists', 'Races', 'Grinding', 'Chill', 'RP'], requireTag: true },
+      T({ key: 'money', name: '💵・money-and-heists', topic: 'Money methods, bonuses of the week, heist setups.' }),
     ],
   },
   {
-    key: 'classic', name: '🕹️ KLASSIKER',
+    key: 'classic', name: '🕹️ CLASSICS',
     channels: [
-      T({ key: 'gta5', name: '💬・gta5-chat', topic: 'GTA V Story-Modus.' }),
-      T({ key: 'retro', name: '📼・iii-vc-sa-iv', topic: 'GTA III, Vice City, San Andreas, IV und die Definitive Editions.' }),
-      T({ key: 'cheats', name: '💡・tipps-und-tricks', topic: 'Tipps, Tricks und Easter Eggs aus allen GTA-Teilen. Keine Mod-Menüs, keine Exploits für GTA Online.' }),
+      T({ key: 'gta5', name: '💬・gta5-chat', topic: 'GTA V story mode.' }),
+      T({ key: 'retro', name: '📼・iii-vc-sa-iv', topic: 'GTA III, Vice City, San Andreas, IV and the Definitive Editions.' }),
+      T({ key: 'cheats', name: '💡・tips-and-tricks', topic: 'Tips, tricks and Easter eggs from every GTA game. No mod menus, no GTA Online exploits.' }),
     ],
   },
   {
     key: 'rp', name: '🎭 GTA RP',
     channels: [
-      T({ key: 'rpChat', name: '💬・rp-chat', topic: 'Roleplay, Charaktere, Server-Erfahrungen.' }),
-      { key: 'rpServers', name: '🏙️・rp-server-vorstellung', type: 'forum', topic: 'Stell deinen RP-Server vor: Ein Beitrag pro Server, Infos und Einladung hier erlaubt.',
-        tags: ['FiveM', 'RedM', 'Whitelist', 'Offen', 'Deutsch', 'Englisch'] },
-      { key: 'rpWishes', name: '🧩・script-wünsche', type: 'forum', topic: 'Welches Script fehlt deinem Server? Die Wünsche mit den meisten Reaktionen bauen wir zuerst.',
-        tags: ['ESX', 'QBCore', 'Qbox', 'Standalone', 'Job', 'UI', 'Fahrzeuge'] },
+      T({ key: 'rpChat', name: '💬・rp-chat', topic: 'Roleplay, characters, server experiences.' }),
+      { key: 'rpServers', name: '🏙️・rp-server-showcase', type: 'forum', topic: 'Present your RP server: one post per server, info and invite link allowed here.',
+        tags: ['FiveM', 'RedM', 'Whitelist', 'Open', 'German', 'English'] },
+      { key: 'rpWishes', name: '🧩・script-requests', type: 'forum', topic: 'Which script is your server missing? We build the requests with the most reactions first.',
+        tags: ['ESX', 'QBCore', 'Qbox', 'Standalone', 'Job', 'UI', 'Vehicles'] },
     ],
   },
   {
     key: 'community', name: '🎨 COMMUNITY',
     channels: [
-      T({ key: 'general', name: '💬・allgemein', topic: 'Für alles, was sonst nirgends passt.' }),
-      { key: 'clips', name: '🎬・clips-und-highlights', type: 'forum', topic: 'Deine besten Clips. Creator: eigene Inhalte gern verlinken.', tags: ['Stunt', 'Fail', 'Heist', 'RP', 'Lustig'] },
-      T({ key: 'memes', name: '😂・memes', topic: 'GTA-Memes. Keine Hetze, kein NSFW.' }),
-      T({ key: 'music', name: '🎧・bandits-fm', topic: 'Musik, Playlists, Radiosender-Favoriten. Der Sound der Community.' }),
-      { key: 'ideas', name: '💡・vorschläge', type: 'forum', topic: 'Ideen für Server und Website. Mit Reaktionen abstimmen.', tags: ['Server', 'Website', 'Events', 'Bot'] },
-      T({ key: 'botcmd', name: '🤖・bot-befehle', topic: 'Hier meldet der Bot neue Sterne. Wie du Sterne sammelst, steht in #badges-und-rollen.' }),
+      T({ key: 'general', name: '💬・general', topic: 'For everything that does not fit anywhere else.' }),
+      { key: 'clips', name: '🎬・clips-and-highlights', type: 'forum', topic: 'Your best clips. Creators: feel free to link your own content.', tags: ['Stunt', 'Fail', 'Heist', 'RP', 'Funny'] },
+      T({ key: 'memes', name: '😂・memes', topic: 'GTA memes. No hate, no NSFW.' }),
+      T({ key: 'music', name: '🎧・bandits-fm', topic: 'Music, playlists, favorite radio stations. The sound of the community.' }),
+      { key: 'ideas', name: '💡・suggestions', type: 'forum', topic: 'Ideas for the server and the website. Vote with reactions.', tags: ['Server', 'Website', 'Events', 'Bot'] },
+      T({ key: 'botcmd', name: '🤖・bot-commands', topic: 'The bot announces new stars here. How to earn stars: see #badges-and-roles.' }),
     ],
   },
   {
     key: 'voice', name: '🔊 VOICE',
     channels: [
       { key: 'vLobby', name: '🔊 Lobby', type: 'voice' },
-      { key: 'vHeist1', name: '🔊 Heist-Crew 1', type: 'voice', userLimit: 4 },
-      { key: 'vHeist2', name: '🔊 Heist-Crew 2', type: 'voice', userLimit: 4 },
+      { key: 'vHeist1', name: '🔊 Heist Crew 1', type: 'voice', userLimit: 4 },
+      { key: 'vHeist2', name: '🔊 Heist Crew 2', type: 'voice', userLimit: 4 },
       { key: 'vChill', name: '🔊 Chill', type: 'voice' },
       { key: 'vEvent', name: '🎙️ Events', type: 'voice' },
     ],
   },
   {
+    // Bis 14.12.2026 die englische Ecke (english-chat, english-help). Gleiche Kanaele, nur umbenannt.
     key: 'intl', name: '🌍 INTERNATIONAL',
     channels: [
-      T({ key: 'enChat', name: '🇬🇧・english-chat', topic: 'English speakers welcome! GTA VI, Online, RP, everything.' }),
-      T({ key: 'enHelp', name: '🇬🇧・english-help', topic: 'Questions in English. Answers in English.' }),
+      T({ key: 'deChat', name: '🇩🇪・deutsch', topic: 'Die Ecke für die deutsche Community: quatschen, Fragen stellen, Crew finden. Auf Deutsch.' }),
+      T({ key: 'otherLang', name: '🌐・other-languages', topic: 'Español, Português, Français, Italiano, Polski, Türkçe and more: chat in your own language. The rules apply here too.' }),
     ],
   },
   {
     key: 'team', name: '🛡️ TEAM', mode: 'staff',
     channels: [
       T({ key: 'modChat', name: '🛡️・team-chat', mode: 'staff' }),
-      T({ key: 'modLog', name: '📋・mod-log', mode: 'staff', topic: 'AutoMod-Meldungen landen hier.' }),
-      T({ key: 'approvals', name: '🚦・freigaben', mode: 'staff', topic: 'Gelbe News warten hier auf Freigabe (GitHub-Link).', webhook: true }),
-      T({ key: 'updates', name: '📮・discord-updates', mode: 'staff', topic: 'Pflichtkanal für Community-Server: Hinweise von Discord.' }),
-      T({ key: 'botData', name: '🗄️・bot-daten', mode: 'staff', topic: 'Speicher des Bots: Aktivitätspunkte für die Sterne. Bitte nichts löschen.' }),
+      T({ key: 'modLog', name: '📋・mod-log', mode: 'staff', topic: 'AutoMod alerts land here.' }),
+      T({ key: 'approvals', name: '🚦・approvals', mode: 'staff', topic: 'Yellow news wait here for approval (GitHub link).', webhook: true }),
+      T({ key: 'updates', name: '📮・discord-updates', mode: 'staff', topic: 'Required channel for community servers: notices from Discord.' }),
+      T({ key: 'botData', name: '🗄️・bot-data', mode: 'staff', topic: 'Bot storage: activity points for the stars. Please do not delete anything.' }),
     ],
   },
 ];
+
+// Forum-Tags umbenennen statt neu anlegen: Das Setup behaelt die Tag-IDs, damit Beitraege ihre Tags behalten.
+// alter Name -> neuer Name (Tags, die hier nicht stehen und im Bauplan fehlen, bleiben unveraendert erhalten)
+export const TAG_RENAMES = {
+  'Missionen': 'Missions', 'Geld': 'Money', 'Fundorte': 'Locations', 'Fahrzeuge': 'Vehicles', 'Technik': 'Tech', 'Gelöst ✅': 'Solved ✅',
+  'Klassiker': 'Classics', 'Foto-Modus': 'Photo Mode',
+  'Rennen': 'Races', 'Grinden': 'Grinding',
+  'Offen': 'Open', 'Deutsch': 'German', 'Englisch': 'English',
+  'Lustig': 'Funny',
+};
 
 // ---------- ONBOARDING (Fragen beim Beitritt) ----------
 export const ONBOARDING = {
   defaultChannels: ['welcome', 'rules', 'announce', 'news6', 'newsTalk', 'chat6', 'chatOnline', 'general', 'memes', 'cheats', 'gta5'],
   prompts: [
-    { title: 'Was zockst du?', single: false, required: true, options: [
+    { title: 'What do you play?', single: false, required: true, options: [
       { title: 'GTA VI', emoji: '🌴', roles: ['g6'], channels: ['chat6', 'help6'] },
       { title: 'GTA Online', emoji: '💸', roles: ['gon'], channels: ['chatOnline', 'crew'] },
       { title: 'GTA RP', emoji: '🎭', roles: ['grp'], channels: ['rpChat', 'rpServers'] },
-      { title: 'Klassiker (III bis V)', emoji: '📼', roles: ['gold'], channels: ['retro', 'gta5'] },
+      { title: 'Classics (III to V)', emoji: '📼', roles: ['gold'], channels: ['retro', 'gta5'] },
     ] },
-    { title: 'Auf welcher Plattform?', single: false, required: false, options: [
+    { title: 'Which platform?', single: false, required: false, options: [
       { title: 'PlayStation', emoji: '🎮', roles: ['ps'] },
       { title: 'Xbox', emoji: '🟩', roles: ['xbox'] },
       { title: 'PC', emoji: '🖥️', roles: ['pc'] },
     ] },
-    { title: 'Worüber sollen wir dich pingen?', single: false, required: false, options: [
-      { title: 'Breaking News', description: 'Nur wirklich Wichtiges, z. B. Release, Trailer, große Updates', emoji: '🚨', roles: ['pingNews'] },
-      { title: 'GTA Online Weekly', description: 'Jeden Donnerstag: Boni und Rabatte der Woche', emoji: '💸', roles: ['pingWeekly'] },
-      { title: 'Events', description: 'Crew-Abende, Screenshot-Contests, Giveaways', emoji: '🎉', roles: ['pingEvents'] },
+    { title: 'What should we ping you about?', single: false, required: false, options: [
+      { title: 'Breaking news', description: 'Only the big stuff: release, trailers, major updates', emoji: '🚨', roles: ['pingNews'] },
+      { title: 'GTA Online weekly', description: 'Every Thursday: bonuses and discounts of the week', emoji: '💸', roles: ['pingWeekly'] },
+      { title: 'Events', description: 'Crew nights, screenshot contests, giveaways', emoji: '🎉', roles: ['pingEvents'] },
     ] },
-    { title: 'Sprache / Language', single: true, required: false, options: [
-      { title: 'Deutsch', emoji: '🇩🇪', channels: ['general'] },
-      { title: 'English', description: 'Unlocks pings for the international corner', emoji: '🇬🇧', roles: ['en'], channels: ['enChat', 'enHelp'] },
+    { title: 'Language / Sprache', single: true, required: false, options: [
+      { title: 'English', emoji: '🇬🇧', roles: ['en'], channels: ['general'] },
+      { title: 'Deutsch', description: 'Schaltet den Kanal #deutsch für die deutsche Community frei', emoji: '🇩🇪', roles: ['de'], channels: ['deChat'] },
+      { title: 'Other language', description: 'Español, Português, Français and more', emoji: '🌐', channels: ['otherLang'] },
     ] },
   ],
 };
 
 // ---------- WILLKOMMENS-BILDSCHIRM ----------
 export const WELCOME_SCREEN = {
-  description: 'GTA 6 News in Minuten, Crew-Suche, Hilfe und Badges. Schneller als die Cops.',
+  description: 'GTA 6 news within minutes, crew finder, help and badges. Faster than the cops.',
   channels: [
-    { key: 'news6', emoji: '🌴', description: 'GTA-6-News in Minuten' },
-    { key: 'crew', emoji: '🤝', description: 'Crew oder Mitspieler finden' },
-    { key: 'help6', emoji: '🆘', description: 'Frage stellen, Hilfe bekommen' },
-    { key: 'roles', emoji: '🏅', description: 'Sterne und Badges sammeln' },
-    { key: 'general', emoji: '💬', description: 'Einfach quatschen' },
+    { key: 'news6', emoji: '🌴', description: 'GTA 6 news within minutes' },
+    { key: 'crew', emoji: '🤝', description: 'Find a crew or teammates' },
+    { key: 'help6', emoji: '🆘', description: 'Ask a question, get help' },
+    { key: 'general', emoji: '💬', description: 'Just hang out' },
+    { key: 'deChat', emoji: '🇩🇪', description: 'Deutsch? Hier ist die deutsche Ecke' },
   ],
 };
 
 // ---------- AUTOMOD (Schutz vor Spam, Scams, Hetze) ----------
+// block = Text, den Discord dem Mitglied anzeigt (hoechstens 150 Zeichen)
+export const AUTOMOD_BLOCK_MESSAGE = 'This message was blocked by our spam and scam filter. Questions? Message a 🚔 Sheriff.';
 export const AUTOMOD = [
-  { key: 'preset', name: 'Hetze und Sexuelles', trigger: 4, meta: { presets: [2, 3] }, actions: ['block', 'alert'] },
-  { key: 'spam', name: 'Spam-Erkennung', trigger: 3, meta: {}, actions: ['block', 'alert'] },
-  { key: 'mentions', name: 'Massen-Erwähnungen', trigger: 5, meta: { mention_total_limit: 5, mention_raid_protection_enabled: true }, actions: ['block', 'timeout', 'alert'] },
-  { key: 'scam', name: 'Scam-Links', trigger: 1, actions: ['block', 'timeout', 'alert'], meta: {
+  { key: 'preset', name: 'Hate and sexual content', trigger: 4, meta: { presets: [2, 3] }, actions: ['block', 'alert'] },
+  { key: 'spam', name: 'Spam detection', trigger: 3, meta: {}, actions: ['block', 'alert'] },
+  { key: 'mentions', name: 'Mass mentions', trigger: 5, meta: { mention_total_limit: 5, mention_raid_protection_enabled: true }, actions: ['block', 'timeout', 'alert'] },
+  { key: 'scam', name: 'Scam links', trigger: 1, actions: ['block', 'timeout', 'alert'], meta: {
     keyword_filter: ['*free nitro*', '*gratis nitro*', '*nitro gratis*', '*nitro for free*', '*steamcommunlty*', '*steamcomunity*', '*steamcommnunity*', '*discord-nitro*', '*discordgift*', '*shark card generator*', '*money generator*'],
   } },
-  { key: 'trade', name: 'Mod-Menüs und Account-Handel', trigger: 1, actions: ['block', 'alert'], meta: {
-    keyword_filter: ['*modded account*', '*modded acc*', '*verkaufe account*', '*verkaufe acc*', '*money drop service*', '*recovery service*', '*mod menu kaufen*', '*modmenu kaufen*', '*buy mod menu*'],
+  { key: 'trade', name: 'Mod menus and account trading', trigger: 1, actions: ['block', 'alert'], meta: {
+    keyword_filter: ['*modded account*', '*modded acc*', '*selling modded*', '*selling account*', '*verkaufe account*', '*verkaufe acc*', '*money drop service*', '*recovery service*', '*mod menu kaufen*', '*modmenu kaufen*', '*buy mod menu*'],
   } },
-  { key: 'invites', name: 'Fremde Einladungen', trigger: 1, actions: ['block'], exemptChannels: ['rpServers'], meta: {
+  { key: 'invites', name: 'Outside invites', trigger: 1, actions: ['block'], exemptChannels: ['rpServers'], meta: {
     regex_patterns: ['(?i)(discord\\.gg|discord(app)?\\.com/invite)/[a-z0-9-]+'],
   } },
 ];
@@ -218,35 +236,38 @@ export const MESSAGES = [
   {
     key: 'welcomeMsg', channel: 'welcome',
     embeds: [{
-      title: `Willkommen in der ${BRAND} Crew 🌴`,
+      title: `Welcome to the ${BRAND} crew 🌴`,
       description: [
-        `Du bist jetzt Teil der deutschen GTA-Community. **Schneller als die Cops.**`,
+        `You are now part of an international GTA community. **Faster than the cops.**`,
         '',
-        '**Was dich hier erwartet**',
-        '🌴 GTA-6-News in Minuten (automatisch, mit Quelle)',
-        '🤝 Crew-Suche für GTA Online und GTA VI',
-        '🆘 Hilfe-Forum, gute Lösungen landen mit deinem Namen auf der Website',
-        '📸 Screenshot der Woche auf Website und Pinterest',
-        '🎭 GTA RP und bald eigene RP-Scripts',
+        '**What you get here**',
+        '🌴 GTA 6 news within minutes (automatic, with sources)',
+        '🤝 Crew finder for GTA Online and GTA VI',
+        '🆘 Help forum: good answers end up on the website with your name',
+        '📸 Screenshot of the week on the website and on Pinterest',
+        '🎭 GTA RP and soon our own RP scripts',
         '',
-        '**Erst lesen:** <#rules> · **Badges holen:** <#roles>',
+        '**Read first:** <#rules> · **Get badges:** <#roles>',
+        '🇩🇪 Deutsch? Komm in <#deChat>.',
       ].join('\n'),
       color: 0xff2d87,
     }],
-    components: [{ type: 1, components: [BTN('Zur Website', u('/')), BTN('GTA 6 Hub', u('/spiele/gta-6/')), BTN('Alle Guides', u('/guides/'))] }],
+    components: [{ type: 1, components: [BTN('Website', u('/en/')), BTN('GTA 6 Hub', u('/en/games/gta-6/')), BTN('All guides', u('/en/guides/'))] }],
   },
   {
     key: 'rulesMsg', channel: 'rules',
     embeds: [{
-      title: '📜 Fünf Sterne, fünf Regeln',
+      title: '📜 Five stars, five rules',
       description: [
-        '**★ Respekt.** Kein Hate, kein Rassismus, keine Belästigung. Streit ja, Beleidigung nein.',
-        '**★★ Fair Play.** Keine Mod-Menüs, Cheats für GTA Online, Account- oder Geld-Handel.',
-        '**★★★ Spoiler-Schutz.** GTA-VI-Spoiler nur in #gta6-spoiler oder mit ||Spoiler-Tags||.',
-        '**★★★★ Keine Leaks aus illegalen Quellen.** Gerüchte nur mit Quelle.',
-        '**★★★★★ Keine Werbung.** Eigene Server nur in #rp-server-vorstellung, Clips in #clips-und-highlights.',
+        '**★ Respect.** No hate, no racism, no harassment. Arguing is fine, insults are not.',
+        '**★★ Fair play.** No mod menus, no GTA Online cheats, no account or money trading.',
+        '**★★★ Spoiler protection.** GTA VI spoilers only in <#spoiler6> or with ||spoiler tags||.',
+        '**★★★★ No leaks from illegal sources.** Rumors only with a source.',
+        '**★★★★★ No advertising.** Your own server only in <#rpServers>, clips in <#clips>.',
         '',
-        'Es gelten außerdem die Discord-Richtlinien. Verstöße: Verwarnung, Timeout, Bann. Meldungen bitte per Rechtsklick → App → Nachricht melden, oder an einen 🚔 Sheriff.',
+        '**Language:** English in all channels. German in <#deChat>, other languages in <#otherLang>.',
+        '',
+        'Discord\'s Community Guidelines apply as well. Breaking the rules: warning, timeout, ban. To report something: right click → Apps → Report message, or ping a 🚔 Sheriff.',
       ].join('\n'),
       color: 0x19e3c8,
     }],
@@ -255,34 +276,49 @@ export const MESSAGES = [
     key: 'rolesMsg', channel: 'roles',
     embeds: [
       {
-        title: '🏅 Fahndungslevel: sammel deine Sterne',
+        title: '🏅 Wanted level: collect your stars',
         description: [
-          'Wer aktiv ist, steigt im Fahndungslevel. Jede Nachricht zählt, aber höchstens eine pro Minute (Spam bringt nichts).',
+          'The more active you are, the higher your wanted level. Every message counts, but at most one per minute (spamming gets you nothing).',
           '',
-          ...ROLES.filter((r) => r.xp).sort((a, b) => a.xp - b.xp).map((r) => `**${r.name}** ab ${r.xp === 1 ? 'deiner ersten Nachricht' : `${r.xp} Nachrichten`}`),
+          ...ROLES.filter((r) => r.xp).sort((a, b) => a.xp - b.xp).map((r) => `**${r.name}** from ${r.xp === 1 ? 'your first message' : `${r.xp} messages`}`),
           '',
-          'Der Bot prüft jede Stunde. Neue Sterne ab ★★ meldet er in <#botcmd>.',
+          'The bot checks every hour. New stars from ★★ up are announced in <#botcmd>.',
         ].join('\n'),
         color: 0xffd23f,
       },
       {
-        title: '💎 Sonder-Badges',
-        description: ROLES.filter((r) => r.note && r.key !== 'buyer').map((r) => `**${r.name}**: ${r.note.replace('Automatisch, nie wieder erhaeltlich.', 'Automatisch, gibt es nie wieder.').replace('erhaeltlich', 'erhältlich')}`).join('\n'),
+        title: '💎 Special badges',
+        description: ROLES.filter((r) => r.note && r.key !== 'buyer').map((r) => `**${r.name}**: ${r.note}`).join('\n'),
         color: 0x8b3dff,
       },
       {
-        title: '🔔 Pings und Interessen',
-        description: 'Spiele, Plattform, Sprache und Pings wählst du oben im Kanal-Menü unter **Kanäle & Rollen**. Jederzeit änderbar.',
+        title: '🔔 Pings and interests',
+        description: 'Pick your games, platform, language and pings at the top of the channel list under **Channels & Roles**. You can change them any time.',
         color: 0xff8a1f,
       },
     ],
   },
   {
-    key: 'enMsg', channel: 'enChat',
+    // Gleiche Nachricht wie frueher im english-chat (Schluessel enMsg), jetzt der deutsche Gruss in #deutsch
+    key: 'deMsg', channel: 'deChat',
     embeds: [{
-      title: '🇬🇧 Welcome, international crew!',
-      description: 'This is the English corner of a German GTA community. Chat, ask for help, find a crew. News are posted in German, but feel free to discuss them here in English.',
+      title: '🇩🇪 Willkommen in der deutschen Ecke!',
+      description: [
+        'Der Server ist international und spricht Englisch. Hier in #deutsch quatschst du auf Deutsch: Fragen, Tipps, Crew-Suche, alles.',
+        '',
+        'Die News kommen auf Englisch in <#news6>, jeder Beitrag verlinkt die deutsche Fassung gleich mit.',
+        'Die Website gibt es komplett auf Deutsch.',
+      ].join('\n'),
       color: 0x33e6ff,
+    }],
+    components: [{ type: 1, components: [BTN('Zur deutschen Website', u('/')), BTN('Alle Guides', u('/guides/'))] }],
+  },
+  {
+    key: 'otherLangMsg', channel: 'otherLang',
+    embeds: [{
+      title: '🌐 Your language is welcome here',
+      description: 'Español, Português, Français, Italiano, Polski, Türkçe and more: chat in your own language in this channel. The rest of the server speaks English, the rules in <#rules> apply everywhere.',
+      color: 0x2bd96b,
     }],
   },
 ];

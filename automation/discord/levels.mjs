@@ -4,7 +4,7 @@
 // Sterne: Der Job liest alle neuen Nachrichten seit dem letzten Lauf (Text-, Ankuendigungs-Kanaele und aktive
 // Threads/Forum-Beitraege). Pro Mitglied zaehlt hoechstens 1 Nachricht pro Minute (Spam bringt nichts).
 // Ab den Schwellen in blueprint.mjs (Feld xp) gibt es den naechsten Stern. Es gibt nie einen Abstieg.
-// Der Punktestand liegt als Datei im privaten Team-Kanal #bot-daten (nicht im oeffentlichen Repo).
+// Der Punktestand liegt als Datei im privaten Team-Kanal #bot-data (frueher #bot-daten, nicht im oeffentlichen Repo).
 //
 // Guide-Helfer: Steht in einem Artikel (src/content/**.md) im Frontmatter
 //   helpers:
@@ -18,6 +18,7 @@ import { api, apiUpload } from './api.mjs';
 import { ROLES } from './blueprint.mjs';
 
 export const COOLDOWN_MS = 60_000;
+// Dateiname bleibt deutsch: der Job sucht den Punktestand im Kanal genau unter diesem Namen.
 export const DATA_FILE = 'aktivitaet.json';
 export const STAR_ROLES = ROLES.filter((r) => r.xp).sort((a, b) => a.xp - b.xp);
 const USER_MSG_TYPES = new Set([0, 19]); // normale Nachricht, Antwort
@@ -65,6 +66,9 @@ export function planStars(xp, currentKeys, stars = STAR_ROLES) {
   };
 }
 
+// Meldung im Kanal #bot-commands, wenn jemand einen neuen Stern (ab ★★) erreicht.
+export const levelUpLine = (userId, roleName) => `🚨 <@${userId}> is now **${roleName}**`;
+
 // Alle Discord-Namen/IDs aus helpers: in den Artikeln (klein geschrieben).
 export function helperHandles(contentDir) {
   const out = new Set();
@@ -103,7 +107,7 @@ export async function loadActivity(channelId, botId) {
 export async function saveActivity(channelId, data, stored, keep = 2) {
   const json = JSON.stringify(data);
   await apiUpload(`/channels/${channelId}/messages`, {
-    content: `Aktivitätspunkte für die Sterne, Stand ${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC. Bitte nicht löschen.`,
+    content: `Activity points for the stars, as of ${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC. Please do not delete.`,
     allowed_mentions: { parse: [] },
   }, [{ name: DATA_FILE, data: json, type: 'application/json' }]);
   // die neueste Datei plus `keep` aeltere als Sicherung behalten, den Rest aufraeumen

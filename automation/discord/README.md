@@ -68,3 +68,17 @@ Ersetzt den Hinweis oben zum Level-Bot (Arcane). Kein fremder Level-Bot nötig, 
   ```
 - **Script-Kunde:** später über Tebex (Shop für RP-Scripts), das die Discord-Rolle beim Kauf selbst vergibt.
 - **Prüfen:** `node discord/daily.mjs badges --dry-run` zeigt, was der Job tun würde, ohne etwas zu ändern. `node discord/roles.mjs` zeigt die Rollen-Reihenfolge.
+
+## Nachtrag 15.12.2026: Server auf Englisch, deutscher Kanal #deutsch
+
+Mike: Die meisten Besucher von palmbandits.com kommen aus dem Ausland (USA vorn), deshalb ist der Server jetzt englischsprachig.
+
+- **Umbenannt, nicht neu angelegt:** Das Setup findet Kanäle und Rollen über die IDs in `state.json` und benennt sie um. Nachrichten, Follows der News-Kanäle und Webhooks bleiben erhalten. Das Setup löscht nie etwas.
+- **Deutsche Ecke:** Kategorie 🌍 INTERNATIONAL mit 🇩🇪・deutsch (früher english-chat, Schlüssel `deChat`) und 🌐・other-languages (früher english-help, Schlüssel `otherLang`). Neue Rolle 🇩🇪 Deutsch, im Onboarding unter „Language / Sprache“. Der Willkommens-Bildschirm zeigt #deutsch.
+- **Neue Namen:** u. a. #welcome, #rules, #announcements, #badges-and-roles, #gta6-help, #crew-finder, #general, #suggestions, #bot-commands, #approvals, #bot-data. Sterne: ★ Pickpocket · ★★ Car Thief · ★★★ Gangster · ★★★★ Heist Pro · ★★★★★ Public Enemy · ★★★★★★ Legend.
+- **Forum-Tags:** werden jetzt mit ihrer ID umbenannt (`TAG_RENAMES` in `blueprint.mjs`, Logik in `tags.mjs`), Beiträge behalten ihre Tags. Fehlende Tags kommen dazu, unbekannte bleiben stehen.
+- **News im Discord:** `announce.mjs` kündigt die ENGLISCHE Fassung an (Titel, Beschreibung, Link `/en/news/...`, gefunden über `translationOf`), der deutsche Link steht als Feld „🇩🇪 Deutsch“ darunter. Ohne englische Fassung geht die deutsche raus. Button: „Read the full article“.
+- **Probelauf mit Token:** `npm run discord:check` vergleicht jetzt zusätzlich mit dem Live-Server (nur lesen) und zeigt jede Umbenennung, neue Kanäle/Rollen und Tag-Änderungen.
+- **Setup aus einem Git-Worktree:** Token und Webhook-Datei liegen nur im Hauptordner. Dann `DISCORD_SECRETS_FILE=<Hauptordner>/automation/discord/.secrets.json` setzen und den Token über `node --env-file=<Hauptordner>/automation/.env discord/setup.mjs` laden, sonst legt das Setup doppelte Webhooks an.
+- **Nicht im Bauplan:** Die Standard-Kanäle vom Server-Start („Textkanäle/Allgemein“, „Sprachkanäle/Allgemein“) verwaltet das Setup nicht. Löschen nur mit Mikes OK, „Allgemein“ enthält Nachrichten.
+- **Dateiname des Punktestands** bleibt `aktivitaet.json`, sonst findet der Job den alten Stand nicht.

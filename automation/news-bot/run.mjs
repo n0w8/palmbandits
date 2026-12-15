@@ -258,9 +258,13 @@ async function main() {
       console.log(`  ${finalVerdict.color === 'green' ? 'VEROEFFENTLICHT' : 'ENTWURF'}: ${article.title} -> ${file.fileName}${file.en ? ` + en/${file.en.fileName}` : ' (ohne EN)'}${article.warnings.length ? ` (Hinweise: ${article.warnings.join('; ')})` : ''}`);
       if (finalVerdict.color === 'green') {
         published.push({ ...file, article });
-        // Ein Post pro Artikel (deutsch), die englische Fassung als Zusatzfeld
-        const fields = file.en ? [{ name: 'English version', value: file.en.url }] : [];
-        await discord({ title: article.title, url: file.url, description: article.description, color: 'green', footer: article.rumor ? 'Gerücht, nicht offiziell bestätigt' : 'Bestätigt · mit Quellen', game: article.game, ping: !!article.breaking, fields });
+        // Ein Post pro Artikel. Seit 15.12.2026 ist der Discord englischsprachig: englische Fassung vorn,
+        // die deutsche als Zusatzfeld (ohne englische Fassung geht die deutsche raus).
+        const en = file.en && pair.en ? pair.en : null;
+        const post = en
+          ? { title: en.title, url: file.en.url, description: en.description, fields: [{ name: '🇩🇪 Deutsch', value: file.url }] }
+          : { title: article.title, url: file.url, description: article.description, fields: [] };
+        await discord({ ...post, color: 'green', footer: article.rumor ? 'Rumor, not officially confirmed' : 'Confirmed · with sources', game: article.game, ping: !!article.breaking });
       } else {
         drafts.push({ ...file, article });
       }

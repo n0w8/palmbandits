@@ -28,12 +28,14 @@ const L = en
   ? { title: 'GTA Community: Discord, Crews & Forum', desc: 'The GTA community: find crews for GTA Online, explore GTA 6 together, share clips and get help. Discord first, then our own forum.',
       h1: 'The', lead: 'We are building the community step by step. First where people already are, then on our own platform.', join: 'Join Discord',
       soon: 'The Discord server opens shortly. The link will appear right here.', members: 'members', online: 'online right now', inDc: 'On Discord',
+      lang: 'The server speaks English, because our crew comes from all over the world. German speakers have their own channel: #deutsch.',
       collect: 'Collect your', stars: 'stars', ogLeft: (a: string, b: string) => `⭐ ${a} of ${b} OG spots left`, rules: 'Rules', short: 'Short & clear', five: 'Five', fiveRules: 'stars, five rules',
       nlTitle: 'Be there from day one', nlText: 'Early members get their own role on Discord and access to the forum beta. Sign up.', nlCta: 'Count me in',
       partnerQ: 'You stream or make videos?', partnerCta: 'Become a partner' }
-  : { title: 'GTA Community: Discord, Crews & Forum', desc: 'Die deutsche GTA Community: Crews für GTA Online finden, GTA 6 gemeinsam entdecken, Clips teilen und Hilfe bekommen. Erst Discord, dann Forum.',
+  : { title: 'GTA Community: Discord, Crews & Forum', desc: 'Die GTA Community: Crews für GTA Online finden, GTA 6 gemeinsam entdecken, Clips teilen und Hilfe bekommen. Erst Discord, dann Forum.',
       h1: 'Die', lead: 'Wir bauen die Community Schritt für Schritt. Erst da, wo die Leute schon sind, dann auf unserer eigenen Plattform.', join: 'Discord beitreten',
       soon: 'Der Discord-Server öffnet in Kürze. Der Link erscheint dann genau hier.', members: 'Mitglieder', online: 'gerade online', inDc: 'Im Discord',
+      lang: 'Der Server spricht Englisch, weil unsere Crew aus der ganzen Welt kommt. Für die deutsche Community gibt es den eigenen Kanal #deutsch.',
       collect: 'Sammel deine', stars: 'Sterne', ogLeft: (a: string, b: string) => `⭐ Noch ${a} von ${b} OG-Plätzen frei`, rules: 'Regeln', short: 'Kurz & klar', five: 'Fünf', fiveRules: 'Sterne, fünf Regeln',
       nlTitle: 'Sei von Anfang an dabei', nlText: 'Early Members bekommen eine eigene Rolle im Discord und Zugang zur Forum-Beta. Trag dich ein.', nlCta: 'Dabei sein',
       partnerQ: 'Du streamst oder machst Videos?', partnerCta: 'Werde Partner' };
@@ -69,6 +71,7 @@ const RULES = en ? RULES_EN : RULES_DE;
         <span class="chip chip--bot">{L.soon}</span>
       )}
     </div>
+    <p class="dc-lang muted">{L.lang}</p>
   </section>
 
   {dc && dc.members >= SHOW_COUNT_FROM && (
@@ -122,6 +125,7 @@ const RULES = en ? RULES_EN : RULES_DE;
 
 <style>
   .cta { margin-top: 22px; }
+  .dc-lang { margin: 14px 0 0; max-width: 62ch; font-size: 0.95rem; }
   .dc-live { display: inline-flex; align-items: center; gap: 8px; color: var(--green); }
   .dc-live .dot-live { background: var(--green); }
   .og-left { font-size: 0.9rem; }

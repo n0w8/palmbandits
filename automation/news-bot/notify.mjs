@@ -3,9 +3,10 @@
 import { env, truncate, BRAND } from '../lib/util.mjs';
 
 const COLORS = { green: 0x19e3c8, yellow: 0xffd23f, red: 0xff2d87 };
+export const READ_MORE = 'Read the full article';
 const withUtm = (u) => `${u}${u.includes('?') ? '&' : '?'}utm_source=discord&utm_medium=social&utm_campaign=news`;
 
-// Kanal-Wahl: GTA 6 -> #gta6-news, GTA Online -> #online-news, Rest -> #gta-news, Freigaben -> privater Team-Kanal.
+// Kanal-Wahl: GTA 6 -> #gta6-news, GTA Online -> #online-news, Rest -> #gta-news, Freigaben -> privater Team-Kanal (#approvals).
 // Faellt auf DISCORD_WEBHOOK_URL zurueck, wenn ein Kanal-Webhook fehlt.
 function hookFor(channel, game) {
   if (channel === 'staff') return env('DISCORD_WEBHOOK_STAFF'); // Freigabe-Links nie oeffentlich posten
@@ -32,7 +33,8 @@ export async function discord({ title, url, description, color = 'green', footer
       timestamp: new Date().toISOString(),
     }],
     // Link-Button zur Website (bringt Klicks statt nur Vorschau)
-    components: url && channel !== 'staff' ? [{ type: 1, components: [{ type: 2, style: 5, label: 'Ganzen Artikel lesen', url: withUtm(url) }] }] : undefined,
+    // Seit 15.12.2026 ist der Server englischsprachig, daher englische Beschriftung
+    components: url && channel !== 'staff' ? [{ type: 1, components: [{ type: 2, style: 5, label: READ_MORE, url: withUtm(url) }] }] : undefined,
   };
   try {
     const res = await fetch(hook, {

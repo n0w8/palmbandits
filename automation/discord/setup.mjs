@@ -7,12 +7,15 @@ import path from 'node:path';
 import { Resvg } from '@resvg/resvg-js';
 import { AUTOMATION_DIR, ROOT_DIR, env, hasFlag, loadDotEnv } from '../lib/util.mjs';
 import { api, snowflake, P, bits } from './api.mjs';
-import { AUTOMOD, BRAND, CATEGORIES, GUILD, INVITES, MESSAGES, ONBOARDING, ROLES, WELCOME_SCREEN } from './blueprint.mjs';
+import { AUTOMOD, AUTOMOD_BLOCK_MESSAGE, BRAND, CATEGORIES, GUILD, INVITES, MESSAGES, ONBOARDING, ROLES, TAG_RENAMES, WELCOME_SCREEN } from './blueprint.mjs';
+import { describeTagChanges, mergeForumTags } from './tags.mjs';
 
 loadDotEnv();
 const DIR = path.join(AUTOMATION_DIR, 'discord');
 const STATE_FILE = path.join(DIR, 'state.json');
-const SECRETS_FILE = path.join(DIR, '.secrets.json');
+// DISCORD_SECRETS_FILE: anderer Ort der Webhook-Datei (z. B. die des Hauptordners, wenn das Setup aus einem
+// Git-Worktree laeuft). Sonst wuerde das Setup dort neue, doppelte Webhooks anlegen.
+const SECRETS_FILE = env('DISCORD_SECRETS_FILE') || path.join(DIR, '.secrets.json');
 const DRY = hasFlag('dry-run') || !env('DISCORD_BOT_TOKEN');
 const TYPE = { text: 0, voice: 2, category: 4, news: 5, forum: 15 };
 
@@ -38,6 +41,14 @@ function validate() {
     if ((c.topic ?? '').length > 1024) warn.push(`Thema zu lang: ${c.key}`);
     if (c.tags && (c.tags.length > 20 || c.tags.some((t) => t.length > 20))) warn.push(`Forum-Tags ungueltig: ${c.key}`);
   }
+  for (const [from, to] of Object.entries(TAG_RENAMES)) if (to.length > 20) warn.push(`Forum-Tag zu lang: ${from} -> ${to}`);
+  if (AUTOMOD_BLOCK_MESSAGE.length > 150) warn.push('AutoMod-Meldung zu lang (hoechstens 150 Zeichen)');
+  if ((GUILD.description ?? '').length > 120) warn.push('Server-Beschreibung zu lang (hoechstens 120 Zeichen)');
+  for (const c of WELCOME_SCREEN.channels) {
+    if (!allChannels.find((x) => x.key === c.key)) warn.push(`Willkommens-Bildschirm: Kanal fehlt ${c.key}`);
+    if (c.description.length > 42) warn.push(`Willkommens-Bildschirm: Text zu lang (${c.key})`);
+  }
+  if (WELCOME_SCREEN.channels.length > 5) warn.push('Willkommens-Bildschirm: hoechstens 5 Kanaele');
   const chan = (k) => allChannels.find((c) => c.key === k);
   const def = ONBOARDING.defaultChannels.map(chan);
   if (def.some((c) => !c)) warn.push('Onboarding: unbekannter Standard-Kanal');
@@ -97,6 +108,7 @@ async function syncRoles(g) {
     const found = existing.find((x) => x.id === roleId(r.key)) ?? existing.find((x) => x.name === r.name);
     const body = { name: r.name, color: r.color ?? 0, hoist: !!r.hoist, mentionable: !!r.mentionable, permissions: r.perms ?? '0' };
     if (found) {
+      if (found.name !== r.name) log(`  ~ Rolle ${found.name} -> ${r.name}`);
       await api('PATCH', `/guilds/${g.id}/roles/${found.id}`, body, { reason: 'Setup: Rolle aktualisiert' });
       state.roles[r.key] = found.id;
     } else {
@@ -110,6 +122,7 @@ async function syncRoles(g) {
   const n = ROLES.length;
   let top = n + 1;
   let tied = false;
+  let inOrder = false;
   try {
     const me = await api('GET', '/users/@me');
     const member = await api('GET', `/guilds/${g.id}/members/${me.id}`);
@@ -118,8 +131,16 @@ async function syncRoles(g) {
     // Per API angelegte Rollen landen oft alle auf derselben Position. Die Bot-Rolle steht dann nur
     // optisch oben (Discord sortiert Gleichstand nach Alter), technisch aber gleichauf.
     tied = all.filter((x) => x.position === top).length > 1;
+    // Reihenfolge stimmt schon (neue Rollen landen unten, Gleichstand nur bei den untersten): nichts zu tun.
+    // Discord sortiert Gleichstand nach Alter, neuere Rollen stehen dann weiter unten, wie im Bauplan.
+    const pos = Object.fromEntries(all.map((x) => [x.id, x.position]));
+    const p = ROLES.map((r) => pos[state.roles[r.key]]);
+    const pairOk = (i) => p[i - 1] > p[i] || (p[i - 1] === p[i] && BigInt(state.roles[ROLES[i - 1].key]) < BigInt(state.roles[ROLES[i].key]));
+    inOrder = p.every((x) => x !== undefined) && p[0] < top && p.every((x, i) => i === 0 || pairOk(i));
   } catch { /* Fallback: n + 1 */ }
-  if (top <= n && tied) {
+  if (inOrder) {
+    // nichts zu sortieren
+  } else if (top <= n && tied) {
     warn.push(`Rollen-Reihenfolge nicht gesetzt: Discord hat alle Rollen auf dieselbe Position gesetzt, die Bot-Rolle steht nur optisch oben. In den Servereinstellungen unter Rollen die Rolle "${BRAND} Bot" einmal eine Stelle nach unten und wieder ganz nach oben ziehen (dann speichert Discord echte Positionen), danach Setup erneut starten.`);
   } else if (top <= n) {
     warn.push(`Rollen-Reihenfolge nicht gesetzt: In den Servereinstellungen unter Rollen die Rolle "${BRAND} Bot" ganz nach oben ziehen, dann Setup erneut starten.`);
@@ -139,7 +160,13 @@ async function upsertChannel(g, existing, body, key) {
   if (found) {
     const patch = { ...body };
     delete patch.type;
-    if (found.type === TYPE.forum && found.available_tags?.length) delete patch.available_tags; // vorhandene Tags nicht ueberschreiben
+    // Vorhandene Forum-Tags nie ersetzen (das wuerde sie loeschen), sondern mit ID umbenennen und ergaenzen
+    if (found.type === TYPE.forum && found.available_tags?.length) {
+      patch.available_tags = mergeForumTags(found.available_tags, (body.available_tags ?? []).map((t) => t.name), TAG_RENAMES);
+      const { renamed, added } = describeTagChanges(found.available_tags, patch.available_tags);
+      if (renamed.length || added.length) log(`  ~ Tags ${body.name}: ${[...renamed, ...added.map((a) => `+ ${a}`)].join(', ')}`);
+    }
+    if (found.name !== body.name) log(`  ~ ${found.name} -> ${body.name}`);
     await api('PATCH', `/channels/${found.id}`, patch, { reason: 'Setup: Kanal aktualisiert' });
     state.channels[key] = found.id;
     return found.id;
@@ -159,7 +186,7 @@ function channelBody(ch, parentId, g, communityOn) {
   if (ch.slowmode) body.rate_limit_per_user = ch.slowmode;
   if (type === TYPE.voice && ch.userLimit) body.user_limit = ch.userLimit;
   if (type === TYPE.forum) {
-    body.available_tags = (ch.tags ?? []).map((name) => ({ name, moderated: name.startsWith('Gelöst') ? false : false }));
+    body.available_tags = (ch.tags ?? []).map((name) => ({ name, moderated: false }));
     if (ch.requireTag) body.flags = 1 << 4;
     body.default_reaction_emoji = { emoji_name: '🔥' };
   }
@@ -214,7 +241,7 @@ async function syncAutomod(g) {
   const modLog = chanId('modLog');
   for (const r of AUTOMOD) {
     const actions = r.actions.map((a) => {
-      if (a === 'block') return { type: 1, metadata: { custom_message: 'Diese Nachricht wurde vom Spam- und Scam-Schutz blockiert. Fragen? Schreib einem Sheriff.' } };
+      if (a === 'block') return { type: 1, metadata: { custom_message: AUTOMOD_BLOCK_MESSAGE } };
       if (a === 'alert') return { type: 2, metadata: { channel_id: modLog } };
       if (a === 'timeout') return { type: 3, metadata: { duration_seconds: 600 } };
       return null;
@@ -255,7 +282,7 @@ async function syncAutomod(g) {
 async function syncWebhooks() {
   for (const ch of allChannels.filter((c) => c.webhook)) {
     if (secrets.webhooks[ch.key]) continue;
-    const name = ch.key === 'cheats' ? `${BRAND} Bot` : ch.key === 'approvals' ? `${BRAND} Freigaben` : `${BRAND} Newsdesk`;
+    const name = ch.key === 'cheats' ? `${BRAND} Bot` : ch.key === 'approvals' ? `${BRAND} Approvals` : `${BRAND} Newsdesk`;
     const w = await api('POST', `/channels/${chanId(ch.key)}/webhooks`, { name });
     secrets.webhooks[ch.key] = `https://discord.com/api/webhooks/${w.id}/${w.token}`;
     log(`  + Webhook fuer ${ch.name} (URL gespeichert, nicht angezeigt)`);
@@ -338,8 +365,42 @@ if (DRY) {
   log(`  Rollen: ${ROLES.length} (davon ${ROLES.filter((r) => r.xp).length} Fahndungslevel, ${ROLES.filter((r) => r.selfRole).length} selbst waehlbar)`);
   for (const c of CATEGORIES) log(`  ${c.name}: ${c.channels.map((x) => `${x.name}${x.type && x.type !== 'text' ? ` [${x.type}]` : ''}`).join(', ')}`);
   log(`  AutoMod-Regeln: ${AUTOMOD.length} · Onboarding-Fragen: ${ONBOARDING.prompts.length} · Webhooks: ${allChannels.filter((c) => c.webhook).length} · Einladungen: ${INVITES.length}`);
+  if (env('DISCORD_BOT_TOKEN')) {
+    try { await preview(); } catch (e) { warn.push(`Abgleich mit dem Server nicht moeglich: ${e.message.slice(0, 160)}`); }
+  }
   log(warn.length ? `\nWARNUNGEN:\n- ${warn.join('\n- ')}` : '\nBauplan gueltig, keine Warnungen.');
   process.exit(warn.length ? 1 : 0);
+}
+
+// Probelauf mit Token: liest den Server (nur GET) und zeigt, was das Setup aendern wuerde.
+async function preview() {
+  const g = await findGuild();
+  const community = g.features?.includes('COMMUNITY');
+  log(`\nABGLEICH mit "${g.name}" (${g.approximate_member_count ?? '?'} Mitglieder), es wird nichts geaendert:`);
+  const roles = await api('GET', `/guilds/${g.id}/roles`);
+  for (const r of ROLES) {
+    const found = roles.find((x) => x.id === roleId(r.key)) ?? roles.find((x) => x.name === r.name);
+    if (!found) log(`  + neue Rolle ${r.name}`);
+    else if (found.name !== r.name) log(`  ~ Rolle ${found.name} -> ${r.name}`);
+  }
+  const chans = await api('GET', `/guilds/${g.id}/channels`);
+  const known = new Set();
+  const items = CATEGORIES.flatMap((cat) => [{ key: `cat_${cat.key}`, name: cat.name, type: TYPE.category },
+    ...cat.channels.map((ch) => ({ key: ch.key, name: ch.name, type: ch.type === 'news' && !community ? TYPE.text : TYPE[ch.type] ?? 0, tags: ch.tags }))]);
+  for (const it of items) {
+    const found = chans.find((x) => x.id === chanId(it.key)) ?? chans.find((x) => x.name === it.name && x.type === it.type);
+    if (!found) { log(`  + neuer Kanal ${it.name}`); continue; }
+    known.add(found.id);
+    if (found.name !== it.name) log(`  ~ ${found.name} -> ${it.name}`);
+    if (found.type === TYPE.forum && found.available_tags?.length) {
+      const { renamed, added } = describeTagChanges(found.available_tags, mergeForumTags(found.available_tags, it.tags ?? [], TAG_RENAMES));
+      if (renamed.length || added.length) log(`  ~ Tags ${it.name}: ${[...renamed, ...added.map((a) => `+ ${a}`)].join(', ')}`);
+    }
+  }
+  const other = chans.filter((c) => !known.has(c.id));
+  if (other.length) log(`  = nicht im Bauplan, bleibt unveraendert: ${other.map((c) => c.name).join(', ')}`);
+  log(`  Nachrichten: ${MESSAGES.map((m) => `${m.key} ${state.messages[m.key] ? 'bearbeiten' : 'neu posten'}`).join(', ')}`);
+  log('  Loeschen: nichts (das Setup loescht keine Kanaele, Rollen oder Nachrichten).');
 }
 
 const g = await findGuild();
@@ -347,7 +408,9 @@ state.guildId = g.id;
 log(`Server gefunden: ${g.name} (${g.approximate_member_count ?? '?'} Mitglieder)`);
 log('1/9 Grundeinstellungen …');
 try {
-  await api('PATCH', `/guilds/${g.id}`, { name: GUILD.name, icon: iconDataUri(), preferred_locale: GUILD.locale, verification_level: 1, explicit_content_filter: 2, default_message_notifications: 1 });
+  // Die Beschreibung gibt es nur auf Community-Servern (beim ersten Lauf setzt sie enableCommunity)
+  const description = g.features?.includes('COMMUNITY') ? { description: GUILD.description } : {};
+  await api('PATCH', `/guilds/${g.id}`, { name: GUILD.name, icon: iconDataUri(), preferred_locale: GUILD.locale, verification_level: 1, explicit_content_filter: 2, default_message_notifications: 1, ...description });
 } catch (e) { warn.push(`Grundeinstellungen: ${e.message.slice(0, 160)}`); }
 log('2/9 Rollen …');
 await syncRoles(g);

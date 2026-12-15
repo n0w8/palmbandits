@@ -9,7 +9,7 @@ import path from 'node:path';
 import { AUTOMATION_DIR, ROOT_DIR, env, hasFlag, loadDotEnv } from '../lib/util.mjs';
 import { api } from './api.mjs';
 import { ROLES } from './blueprint.mjs';
-import { STAR_ROLES, applyMessages, collectNew, helperHandles, loadActivity, matchesHandle, planStars, saveActivity } from './levels.mjs';
+import { STAR_ROLES, applyMessages, collectNew, helperHandles, levelUpLine, loadActivity, matchesHandle, planStars, saveActivity } from './levels.mjs';
 
 loadDotEnv();
 const DRY = hasFlag('dry-run');
@@ -47,8 +47,8 @@ async function badges() {
   const ogSet = new Set(humans.slice(0, OG_LIMIT).map((m) => m.user.id));
   let given = 0;
   for (const m of humans) {
-    if (ogSet.has(m.user.id) && !m.roles.includes(og) && await setRole(guild, m, 'og', true, 'Automatisches Badge')) given++;
-    if (new Date(m.joined_at) <= DAY_ONE_UNTIL && !m.roles.includes(dayone) && await setRole(guild, m, 'dayone', true, 'Automatisches Badge')) given++;
+    if (ogSet.has(m.user.id) && !m.roles.includes(og) && await setRole(guild, m, 'og', true, 'Automatic badge')) given++;
+    if (new Date(m.joined_at) <= DAY_ONE_UNTIL && !m.roles.includes(dayone) && await setRole(guild, m, 'dayone', true, 'Automatic badge')) given++;
   }
   console.log(`Mitglieder: ${humans.length}, OG-Plaetze vergeben: ${Math.min(humans.length, OG_LIMIT)}/${OG_LIMIT}, neue Badges: ${given}`);
 
@@ -63,7 +63,7 @@ async function guideHelpers(guild, humans) {
   const handles = helperHandles(path.join(ROOT_DIR, 'src', 'content'));
   let n = 0;
   for (const m of humans) {
-    if (!m.roles.includes(helper) && matchesHandle(m, handles) && await setRole(guild, m, 'helper', true, 'Tipp auf der Website veroeffentlicht')) n++;
+    if (!m.roles.includes(helper) && matchesHandle(m, handles) && await setRole(guild, m, 'helper', true, 'Tip published on the website')) n++;
   }
   console.log(`Guide-Helfer: ${handles.size} Namen in Artikeln, neu vergeben: ${n}`);
 }
@@ -72,7 +72,7 @@ async function guideHelpers(guild, humans) {
 async function stars(guild, humans) {
   const store = state.channels?.botData;
   if (!store || STAR_ROLES.some((r) => !state.roles?.[r.key])) {
-    console.log('Sterne: Kanal #bot-daten oder Stern-Rollen fehlen, zuerst discord/setup.mjs ausfuehren.');
+    console.log('Sterne: Kanal #bot-data oder Stern-Rollen fehlen, zuerst discord/setup.mjs ausfuehren.');
     return;
   }
   const me = await api('GET', '/users/@me');
@@ -91,18 +91,18 @@ async function stars(guild, humans) {
     const held = m.roles.map((id) => keyById[id]).filter(Boolean);
     if (!xp && !held.length) continue;
     const plan = planStars(xp, held);
-    if (plan.add && await setRole(guild, m, plan.add, true, `Fahndungslevel (${xp} Punkte)`)) changes++;
-    for (const k of plan.remove) if (await setRole(guild, m, k, false, 'Fahndungslevel: nur der hoechste Stern bleibt')) changes++;
+    if (plan.add && await setRole(guild, m, plan.add, true, `Wanted level (${xp} points)`)) changes++;
+    for (const k of plan.remove) if (await setRole(guild, m, k, false, 'Wanted level: only the highest star stays')) changes++;
     if (plan.levelUp && plan.levelUp !== STAR_ROLES[0].key) ups.push({ id: m.user.id, key: plan.levelUp });
   }
   console.log(`Sterne: ${msgs.length} neue Nachrichten, ${counted} gezaehlt, ${Object.keys(data.users).length} Mitglieder mit Punkten, Rollen-Aenderungen: ${changes}`);
 
   const botcmd = state.channels?.botcmd;
   if (ups.length && botcmd) {
-    const lines = ups.map((u) => `🚨 <@${u.id}> ist jetzt **${ROLE_NAME[u.key]}**`);
+    const lines = ups.map((u) => levelUpLine(u.id, ROLE_NAME[u.key]));
     for (let i = 0; i < lines.length; i += 20) {
       const content = lines.slice(i, i + 20).join('\n');
-      if (DRY) { console.log(`PROBELAUF: wuerde in #bot-befehle posten:\n${content}`); continue; }
+      if (DRY) { console.log(`PROBELAUF: wuerde in #bot-commands posten:\n${content}`); continue; }
       await api('POST', `/channels/${botcmd}/messages`, { content, allowed_mentions: { users: ups.slice(i, i + 20).map((u) => u.id) } });
     }
   }
