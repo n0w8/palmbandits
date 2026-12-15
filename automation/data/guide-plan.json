@@ -1,8 +1,89 @@
 {
   "hinweis": "Themen-Warteliste der Cloud-Redaktion. Status offen, erledigt oder zurueckgestellt.",
   "themen": [
-    {"keywordEn": "how long to beat GTA 6", "keywordDe": "GTA 6 Spielzeit", "frage": "How long is the GTA 6 story?", "kategorie": "wissen", "spiel": "gta-6", "status": "erledigt", "slugEn": "gta-6-how-long-to-beat-story-length", "slugDe": "gta-6-spielzeit-wie-lang-ist-die-story", "datum": "2026-12-15", "hinzugefuegt": "2026-12-15"},
-    {"keywordEn": "GTA 6 trophy list platinum guide", "keywordDe": "GTA 6 Trophäen Platin", "frage": "What are all 55 GTA 6 trophies and how to get the platinum?", "warum": "Viele Guides (GamesRadar, KeenGamer, Leonipedia), 55 Trophäen, Missables", "konkurrenz": ["https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/", "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"], "kategorie": "tipps", "spiel": "gta-6", "status": "offen", "hinzugefuegt": "2026-12-15"},
-    {"keywordEn": "GTA 6 best weapons", "keywordDe": "GTA 6 beste Waffen", "frage": "What are the best weapons in GTA 6 and where to get them?", "warum": "Viele Guides, aber widerspruechliche Namen und Preise, Belege pruefen", "konkurrenz": ["https://game8.co/games/GTA-6/archives/638574", "https://progameguides.com/gta/best-weapons-in-gta-6/"], "kategorie": "tipps", "spiel": "gta-6", "status": "offen", "hinzugefuegt": "2026-12-15"}
+    {
+      "keywordEn": "how long to beat GTA 6",
+      "keywordDe": "GTA 6 Spielzeit",
+      "frage": "How long is the GTA 6 story?",
+      "kategorie": "wissen",
+      "spiel": "gta-6",
+      "status": "erledigt",
+      "slugEn": "gta-6-how-long-to-beat-story-length",
+      "slugDe": "gta-6-spielzeit-wie-lang-ist-die-story",
+      "datum": "2026-12-15",
+      "hinzugefuegt": "2026-12-15"
+    },
+    {
+      "keywordEn": "GTA 6 trophy list platinum guide",
+      "keywordDe": "GTA 6 Trophäen Platin",
+      "frage": "What are all 55 GTA 6 trophies and how to get the platinum?",
+      "warum": "Viele Guides (GamesRadar, KeenGamer, Leonipedia), 55 Trophäen, Missables",
+      "konkurrenz": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/",
+        "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+      ],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "status": "erledigt",
+      "hinzugefuegt": "2026-12-15",
+      "slugEn": "gta-6-trophy-list-platinum-guide",
+      "slugDe": "gta-6-trophaeen-platin-guide",
+      "datum": "2026-12-15"
+    },
+    {
+      "keywordEn": "GTA 6 best weapons",
+      "keywordDe": "GTA 6 beste Waffen",
+      "frage": "What are the best weapons in GTA 6 and where to get them?",
+      "warum": "Viele Guides, aber widerspruechliche Namen und Preise, Belege pruefen",
+      "konkurrenz": [
+        "https://game8.co/games/GTA-6/archives/638574",
+        "https://progameguides.com/gta/best-weapons-in-gta-6/"
+      ],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-15"
+    },
+    {
+      "keywordEn": "GTA 6 100% completion checklist",
+      "keywordDe": "GTA 6 100 Prozent Checkliste",
+      "frage": "What counts toward 100% in GTA 6 and in what order should you do it?",
+      "warum": "Viele Guides (PowerPyx, Games.gg, Stealthy Gaming), Anforderungen und Zaehlungen widerspruechlich",
+      "konkurrenz": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
+      ],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-15"
+    },
+    {
+      "keywordEn": "GTA 6 stunt jumps locations",
+      "keywordDe": "GTA 6 Stunts Fundorte",
+      "frage": "How many stunts are in GTA 6 and how do you complete them?",
+      "warum": "397 Stunts (Jumps, Under the Bridges, Knife Flights, Base Jumps), Trophaee Cunning Stunts, viele Fan-Seiten",
+      "konkurrenz": [
+        "https://gta6walk.com/collectibles/",
+        "https://gtaviceclub.com/gta-6-collectibles-and-hidden-secrets/"
+      ],
+      "kategorie": "fundorte",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-15"
+    },
+    {
+      "keywordEn": "how to save in GTA 6",
+      "keywordDe": "GTA 6 speichern",
+      "frage": "How does saving work in GTA 6 (manual saves, autosave, save slots)?",
+      "warum": "Haeufige Einsteigerfrage, Guides nennen Speicherplaetze, Belege pruefen",
+      "konkurrenz": [
+        "https://insider-gaming.com/gta-6-guides-walkthroughs/"
+      ],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-15"
+    }
   ]
 }
