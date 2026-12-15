@@ -1,0 +1,8 @@
+{
+  "hinweis": "Themen-Warteliste der Cloud-Redaktion. Status offen, erledigt oder zurueckgestellt.",
+  "themen": [
+    {"keywordEn": "how long to beat GTA 6", "keywordDe": "GTA 6 Spielzeit", "frage": "How long is the GTA 6 story?", "kategorie": "wissen", "spiel": "gta-6", "status": "erledigt", "slugEn": "gta-6-how-long-to-beat-story-length", "slugDe": "gta-6-spielzeit-wie-lang-ist-die-story", "datum": "2026-12-15", "hinzugefuegt": "2026-12-15"},
+    {"keywordEn": "GTA 6 trophy list platinum guide", "keywordDe": "GTA 6 Trophäen Platin", "frage": "What are all 55 GTA 6 trophies and how to get the platinum?", "warum": "Viele Guides (GamesRadar, KeenGamer, Leonipedia), 55 Trophäen, Missables", "konkurrenz": ["https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/", "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"], "kategorie": "tipps", "spiel": "gta-6", "status": "offen", "hinzugefuegt": "2026-12-15"},
+    {"keywordEn": "GTA 6 best weapons", "keywordDe": "GTA 6 beste Waffen", "frage": "What are the best weapons in GTA 6 and where to get them?", "warum": "Viele Guides, aber widerspruechliche Namen und Preise, Belege pruefen", "konkurrenz": ["https://game8.co/games/GTA-6/archives/638574", "https://progameguides.com/gta/best-weapons-in-gta-6/"], "kategorie": "tipps", "spiel": "gta-6", "status": "offen", "hinzugefuegt": "2026-12-15"}
+  ]
+}
