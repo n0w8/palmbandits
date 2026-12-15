@@ -1,0 +1,896 @@
+{
+  "hinweis": "Automatisch erzeugt von automation/guide-desk/top-seiten.mjs (lokale Aufgabe palmbandits-newsdesk-lokal, taeglich). Nicht von Hand bearbeiten. Aufrufe = Seitenaufrufe der letzten 30 Tage laut eigenem Zaehler.",
+  "stand": "2026-12-15T03:27:58.059Z",
+  "zeitraumTage": 30,
+  "quelle": "Agentic OS /api/analytics, Eintrag palmbandits",
+  "aufrufe30d": 428,
+  "besucher30d": 283,
+  "verlauf": [
+    {
+      "datum": "2026-11-16",
+      "wert": 0
+    },
+    {
+      "datum": "2026-11-17",
+      "wert": 0
+    },
+    {
+      "datum": "2026-11-18",
+      "wert": 5
+    },
+    {
+      "datum": "2026-11-19",
+      "wert": 54
+    },
+    {
+      "datum": "2026-11-20",
+      "wert": 47
+    },
+    {
+      "datum": "2026-11-21",
+      "wert": 4
+    },
+    {
+      "datum": "2026-11-22",
+      "wert": 27
+    },
+    {
+      "datum": "2026-11-23",
+      "wert": 25
+    },
+    {
+      "datum": "2026-11-24",
+      "wert": 15
+    },
+    {
+      "datum": "2026-11-25",
+      "wert": 23
+    },
+    {
+      "datum": "2026-11-26",
+      "wert": 15
+    },
+    {
+      "datum": "2026-11-27",
+      "wert": 14
+    },
+    {
+      "datum": "2026-11-28",
+      "wert": 15
+    },
+    {
+      "datum": "2026-11-29",
+      "wert": 16
+    },
+    {
+      "datum": "2026-11-30",
+      "wert": 23
+    },
+    {
+      "datum": "2026-12-01",
+      "wert": 15
+    },
+    {
+      "datum": "2026-12-02",
+      "wert": 21
+    },
+    {
+      "datum": "2026-12-03",
+      "wert": 26
+    },
+    {
+      "datum": "2026-12-04",
+      "wert": 7
+    },
+    {
+      "datum": "2026-12-05",
+      "wert": 14
+    },
+    {
+      "datum": "2026-12-06",
+      "wert": 6
+    },
+    {
+      "datum": "2026-12-07",
+      "wert": 4
+    },
+    {
+      "datum": "2026-12-08",
+      "wert": 6
+    },
+    {
+      "datum": "2026-12-09",
+      "wert": 3
+    },
+    {
+      "datum": "2026-12-10",
+      "wert": 9
+    },
+    {
+      "datum": "2026-12-11",
+      "wert": 6
+    },
+    {
+      "datum": "2026-12-12",
+      "wert": 1
+    },
+    {
+      "datum": "2026-12-13",
+      "wert": 8
+    },
+    {
+      "datum": "2026-12-14",
+      "wert": 10
+    },
+    {
+      "datum": "2026-12-15",
+      "wert": 9
+    }
+  ],
+  "laender": [
+    {
+      "label": "US",
+      "wert": 102
+    },
+    {
+      "label": "DE",
+      "wert": 33
+    },
+    {
+      "label": "AT",
+      "wert": 23
+    },
+    {
+      "label": "GB",
+      "wert": 16
+    },
+    {
+      "label": "PL",
+      "wert": 13
+    },
+    {
+      "label": "CA",
+      "wert": 10
+    },
+    {
+      "label": "SG",
+      "wert": 9
+    },
+    {
+      "label": "SE",
+      "wert": 8
+    },
+    {
+      "label": "IN",
+      "wert": 7
+    },
+    {
+      "label": "FI",
+      "wert": 6
+    }
+  ],
+  "referrer": [
+    {
+      "label": "palmbandits.com",
+      "wert": 235
+    },
+    {
+      "label": "google.com",
+      "wert": 106
+    },
+    {
+      "label": "(direkt)",
+      "wert": 67
+    },
+    {
+      "label": "youtube.com",
+      "wert": 15
+    },
+    {
+      "label": "google.es",
+      "wert": 1
+    },
+    {
+      "label": "fuchsmedia.at",
+      "wert": 1
+    },
+    {
+      "label": "duck.ai",
+      "wert": 1
+    },
+    {
+      "label": "ecosia.org",
+      "wert": 1
+    },
+    {
+      "label": "com.google.android.googlequicksearchbox",
+      "wert": 1
+    }
+  ],
+  "guides": [
+    {
+      "rang": 1,
+      "aufrufe": 30,
+      "titelEn": "GTA Online Money Guide: Best Ways to Make Money in 2026",
+      "titelDe": "GTA Online Geld verdienen: Die besten Methoden 2026",
+      "kategorie": "geld",
+      "spiel": "gta-online",
+      "pubDate": "2026-11-17T10:00:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-online-geld-verdienen/",
+        "datei": "src/content/guides/gta-online-geld-verdienen.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-online-make-money/",
+        "datei": "src/content/en/guides/gta-online-make-money.md",
+        "aufrufe": 30
+      }
+    },
+    {
+      "rang": 2,
+      "aufrufe": 6,
+      "titelEn": "GTA 6 Vehicles: Cars, Boats, Planes and What You Need to Know",
+      "titelDe": "GTA 6 Fahrzeuge: Autos, Boote, Flugzeuge und was du wissen musst",
+      "kategorie": "wissen",
+      "spiel": "gta-6",
+      "pubDate": "2026-11-18T17:01:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-6-fahrzeuge-autos-boote-flugzeuge/",
+        "datei": "src/content/guides/gta-6-fahrzeuge-autos-boote-flugzeuge.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-vehicles-cars-boats-planes/",
+        "datei": "src/content/en/guides/gta-6-vehicles-cars-boats-planes.md",
+        "aufrufe": 6
+      }
+    },
+    {
+      "rang": 3,
+      "aufrufe": 5,
+      "titelEn": "GTA 6 Wanted System Explained: Stars, Heat and Losing the Cops",
+      "titelDe": "GTA 6 Fahndungssystem erklärt: Sterne, Heat und Polizei abhängen",
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "pubDate": "2026-11-18T17:00:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-6-fahndungssystem-polizei-erklaert/",
+        "datei": "src/content/guides/gta-6-fahndungssystem-polizei-erklaert.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-wanted-system-police-explained/",
+        "datei": "src/content/en/guides/gta-6-wanted-system-police-explained.md",
+        "aufrufe": 5
+      }
+    },
+    {
+      "rang": 4,
+      "aufrufe": 4,
+      "titelEn": "GTA Online Glitches: Why Money Glitches Can Cost You Your Account",
+      "titelDe": "GTA Online Glitches: Warum Money-Glitches dich den Account kosten",
+      "kategorie": "glitches",
+      "spiel": "gta-online",
+      "pubDate": "2026-11-16T16:00:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-online-glitches-ban-risiko/",
+        "datei": "src/content/guides/gta-online-glitches-ban-risiko.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-online-glitches-ban-risk/",
+        "datei": "src/content/en/guides/gta-online-glitches-ban-risk.md",
+        "aufrufe": 4
+      }
+    },
+    {
+      "rang": 5,
+      "aufrufe": 3,
+      "titelEn": "GTA 6 Map: Leonida and Vice City, Every Region Explained",
+      "titelDe": "GTA 6 Map: Leonida und Vice City, alle Regionen im Überblick",
+      "kategorie": "wissen",
+      "spiel": "gta-6",
+      "pubDate": "2026-11-18T00:30:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-6-map-leonida-vice-city-regionen/",
+        "datei": "src/content/guides/gta-6-map-leonida-vice-city-regionen.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-map-leonida-vice-city-regions/",
+        "datei": "src/content/en/guides/gta-6-map-leonida-vice-city-regions.md",
+        "aufrufe": 3
+      }
+    },
+    {
+      "rang": 6,
+      "aufrufe": 2,
+      "titelEn": "GTA San Andreas Myths and Easter Eggs: Bigfoot, Ghost Cars and More",
+      "titelDe": "GTA San Andreas Mythen und Easter Eggs: Bigfoot, Geisterautos & mehr",
+      "kategorie": "easter-eggs",
+      "spiel": "gta-san-andreas",
+      "pubDate": "2026-11-16T18:00:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-san-andreas-mythen-easter-eggs/",
+        "datei": "src/content/guides/gta-san-andreas-mythen-easter-eggs.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-san-andreas-myths-easter-eggs/",
+        "datei": "src/content/en/guides/gta-san-andreas-myths-easter-eggs.md",
+        "aufrufe": 2
+      }
+    },
+    {
+      "rang": 7,
+      "aufrufe": 2,
+      "titelEn": "GTA 5 Easter Eggs: Secret Locations, UFOs, Ghost and Bigfoot",
+      "titelDe": "GTA 5 Easter Eggs: Geheime Orte, UFOs, Geist und Bigfoot",
+      "kategorie": "fundorte",
+      "spiel": "gta-5",
+      "pubDate": "2026-11-16T12:00:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-5-geheime-orte-easter-eggs/",
+        "datei": "src/content/guides/gta-5-geheime-orte-easter-eggs.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-5-secret-locations-easter-eggs/",
+        "datei": "src/content/en/guides/gta-5-secret-locations-easter-eggs.md",
+        "aufrufe": 2
+      }
+    },
+    {
+      "rang": 8,
+      "aufrufe": 1,
+      "titelEn": "GTA 6 File Size: How Much Storage You Need on PS5 and Xbox",
+      "titelDe": "GTA 6 Speicherplatz: So viele GB brauchst du auf PS5 und Xbox",
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "pubDate": "2026-11-18T16:57:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-6-speicherplatz-download-groesse/",
+        "datei": "src/content/guides/gta-6-speicherplatz-download-groesse.md",
+        "aufrufe": 1
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-file-size-storage-ps5-xbox/",
+        "datei": "src/content/en/guides/gta-6-file-size-storage-ps5-xbox.md",
+        "aufrufe": 0
+      }
+    },
+    {
+      "rang": 9,
+      "aufrufe": 0,
+      "titelEn": "GTA 6 Troubleshooting: Fix Crashes, Error Codes and Connection Issues",
+      "titelDe": "GTA 6 Fehler beheben: Abstürze, Fehlercodes, Verbindungsprobleme",
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "pubDate": "2026-11-20T07:40:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-6-fehler-beheben-abstuerze-fehlercodes/",
+        "datei": "src/content/guides/gta-6-fehler-beheben-abstuerze-fehlercodes.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-troubleshooting-crashes-error-codes/",
+        "datei": "src/content/en/guides/gta-6-troubleshooting-crashes-error-codes.md",
+        "aufrufe": 0
+      }
+    },
+    {
+      "rang": 10,
+      "aufrufe": 0,
+      "titelEn": "GTA 6 Radio Stations: Every Confirmed Station, Host and Song",
+      "titelDe": "GTA 6 Radiosender: Alle bestätigten Sender, Moderatoren und Songs",
+      "kategorie": "wissen",
+      "spiel": "gta-6",
+      "pubDate": "2026-11-18T17:01:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-6-radiosender-musik-soundtrack/",
+        "datei": "src/content/guides/gta-6-radiosender-musik-soundtrack.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-radio-stations-music-soundtrack/",
+        "datei": "src/content/en/guides/gta-6-radio-stations-music-soundtrack.md",
+        "aufrufe": 0
+      }
+    },
+    {
+      "rang": 11,
+      "aufrufe": 0,
+      "titelEn": "GTA 6 Money Guide: Robberies, Fences and Early Cash Tips",
+      "titelDe": "GTA 6 Geld verdienen: Raubzüge, Hehler und Tipps für den Start",
+      "kategorie": "geld",
+      "spiel": "gta-6",
+      "pubDate": "2026-11-18T16:59:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-6-geld-verdienen-story-modus/",
+        "datei": "src/content/guides/gta-6-geld-verdienen-story-modus.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-make-money-story-mode/",
+        "datei": "src/content/en/guides/gta-6-make-money-story-mode.md",
+        "aufrufe": 0
+      }
+    },
+    {
+      "rang": 12,
+      "aufrufe": 0,
+      "titelEn": "GTA 6 Graphics and FPS: PS5, PS5 Pro and Xbox Tech Check",
+      "titelDe": "GTA 6 Grafik und FPS: PS5, PS5 Pro und Xbox im Technik-Check",
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "pubDate": "2026-11-18T16:58:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-6-grafik-fps-ps5-pro-xbox/",
+        "datei": "src/content/guides/gta-6-grafik-fps-ps5-pro-xbox.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-graphics-fps-ps5-pro-xbox/",
+        "datei": "src/content/en/guides/gta-6-graphics-fps-ps5-pro-xbox.md",
+        "aufrufe": 0
+      }
+    },
+    {
+      "rang": 13,
+      "aufrufe": 0,
+      "titelEn": "GTA 6 Tips for Your First Hours: The Gameplay Systems You Should Know",
+      "titelDe": "GTA 6 Tipps für die ersten Stunden: Diese Spielsysteme solltest du kennen",
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "pubDate": "2026-11-18T05:00:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-6-erste-stunden-tipps-spielsysteme/",
+        "datei": "src/content/guides/gta-6-erste-stunden-tipps-spielsysteme.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-first-hours-tips-gameplay-systems/",
+        "datei": "src/content/en/guides/gta-6-first-hours-tips-gameplay-systems.md",
+        "aufrufe": 0
+      }
+    },
+    {
+      "rang": 14,
+      "aufrufe": 0,
+      "titelEn": "GTA 6 Editions: Standard or Ultimate, What's Inside?",
+      "titelDe": "GTA 6 Editionen: Standard oder Ultimate, was steckt drin?",
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "pubDate": "2026-11-18T02:45:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-6-editionen-standard-ultimate-vergleich/",
+        "datei": "src/content/guides/gta-6-editionen-standard-ultimate-vergleich.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-editions-standard-vs-ultimate/",
+        "datei": "src/content/en/guides/gta-6-editions-standard-vs-ultimate.md",
+        "aufrufe": 0
+      }
+    },
+    {
+      "rang": 15,
+      "aufrufe": 0,
+      "titelEn": "Jason and Lucia: Who the GTA 6 Protagonists Are",
+      "titelDe": "Jason und Lucia: Wer die Hauptfiguren von GTA 6 sind",
+      "kategorie": "wissen",
+      "spiel": "gta-6",
+      "pubDate": "2026-11-18T01:15:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-6-jason-lucia-figuren-guide/",
+        "datei": "src/content/guides/gta-6-jason-lucia-figuren-guide.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-jason-lucia-characters-guide/",
+        "datei": "src/content/en/guides/gta-6-jason-lucia-characters-guide.md",
+        "aufrufe": 0
+      }
+    },
+    {
+      "rang": 16,
+      "aufrufe": 0,
+      "titelEn": "GTA 6: Everything We Know (Release Date, Story, Map)",
+      "titelDe": "GTA 6: Alles, was wir wissen (Release, Story, Map)",
+      "kategorie": "wissen",
+      "spiel": "gta-6",
+      "pubDate": "2026-11-17T09:30:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-6-alles-was-wir-wissen/",
+        "datei": "src/content/guides/gta-6-alles-was-wir-wissen.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-everything-we-know/",
+        "datei": "src/content/en/guides/gta-6-everything-we-know.md",
+        "aufrufe": 0
+      }
+    },
+    {
+      "rang": 17,
+      "aufrufe": 0,
+      "titelEn": "GTA 6 Launch Checklist: How to Get Ready for Release Day",
+      "titelDe": "GTA 6 Launch-Checkliste: So bist du bereit für den Release",
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "pubDate": "2026-11-17T09:00:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-6-launch-checkliste/",
+        "datei": "src/content/guides/gta-6-launch-checkliste.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-launch-checklist/",
+        "datei": "src/content/en/guides/gta-6-launch-checklist.md",
+        "aufrufe": 0
+      }
+    }
+  ],
+  "seiten": [
+    {
+      "pfad": "/en/",
+      "aufrufe": 127,
+      "typ": "start",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-11-18-gta-6-story-world-spoiler-free-reviews/",
+      "aufrufe": 64,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/",
+      "aufrufe": 58,
+      "typ": "start",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/en/guides/gta-online-make-money/",
+      "aufrufe": 30,
+      "typ": "guide",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/shop/",
+      "aufrufe": 17,
+      "typ": "sonstiges",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/news/2026-11-18-gta-6-story-welt-spoilerfrei-tests/",
+      "aufrufe": 8,
+      "typ": "news",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/en/radio/",
+      "aufrufe": 7,
+      "typ": "sonstiges",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/radio/",
+      "aufrufe": 6,
+      "typ": "sonstiges",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/en/games/",
+      "aufrufe": 6,
+      "typ": "sonstiges",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/guides/gta-6-vehicles-cars-boats-planes/",
+      "aufrufe": 6,
+      "typ": "guide",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/shop/",
+      "aufrufe": 6,
+      "typ": "sonstiges",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/",
+      "aufrufe": 5,
+      "typ": "sonstiges",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/guides/gta-6-wanted-system-police-explained/",
+      "aufrufe": 5,
+      "typ": "guide",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/impressum/",
+      "aufrufe": 4,
+      "typ": "sonstiges",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/en/news/2026-11-18-gta-6-criticism-weaknesses-reviews/",
+      "aufrufe": 4,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/games/gta-6/",
+      "aufrufe": 4,
+      "typ": "sonstiges",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/community/",
+      "aufrufe": 4,
+      "typ": "sonstiges",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/guides/gta-online-glitches-ban-risk/",
+      "aufrufe": 4,
+      "typ": "guide",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/gta-6-zahlen/",
+      "aufrufe": 3,
+      "typ": "sonstiges",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/guides/kategorie/wissen/",
+      "aufrufe": 3,
+      "typ": "guide-kategorie",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/news/",
+      "aufrufe": 3,
+      "typ": "sonstiges",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/en/guides/gta-6-map-leonida-vice-city-regions/",
+      "aufrufe": 3,
+      "typ": "guide",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/guides/category/glitches/",
+      "aufrufe": 3,
+      "typ": "guide-kategorie",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/guides/category/locations/",
+      "aufrufe": 3,
+      "typ": "guide-kategorie",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/guides/",
+      "aufrufe": 2,
+      "typ": "sonstiges",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/community/",
+      "aufrufe": 2,
+      "typ": "sonstiges",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/en/news/2026-11-20-gta-6-20-million-pre-orders-estimate/",
+      "aufrufe": 2,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-11-20-gta-6-bigfoot-ufos-no-disney-world/",
+      "aufrufe": 2,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-11-20-gta-6-ultimate-edition-bonuses-chapter-1-only/",
+      "aufrufe": 2,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/games/gta-4/",
+      "aufrufe": 2,
+      "typ": "sonstiges",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-11-17-gta-5-rdr2-leave-ps-plus/",
+      "aufrufe": 2,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-11-18-gta-6-pc-version-status-take-two/",
+      "aufrufe": 2,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/guides/gta-5-secret-locations-easter-eggs/",
+      "aufrufe": 2,
+      "typ": "guide",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/guides/gta-san-andreas-myths-easter-eggs/",
+      "aufrufe": 2,
+      "typ": "guide",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-12-06-gta-6-playtime-40-percent-console-circana/",
+      "aufrufe": 2,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-12-13-gta-6-money-glitch-patched-stash-bag/",
+      "aufrufe": 2,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/guides/kategorie/easter-eggs/",
+      "aufrufe": 1,
+      "typ": "guide-kategorie",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/en/games/gta-online/",
+      "aufrufe": 1,
+      "typ": "sonstiges",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/gta-6-stats/",
+      "aufrufe": 1,
+      "typ": "sonstiges",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/news/2026-11-18-gta-6-spielzeit-laut-tests/",
+      "aufrufe": 1,
+      "typ": "news",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/news/2026-11-20-gta-6-20-millionen-vorbestellungen-schaetzung/",
+      "aufrufe": 1,
+      "typ": "news",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/en/news/2026-11-10-gta-6-ps5-pro-30-fps-xbox-cloud-gaming-details/",
+      "aufrufe": 1,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-11-18-gta-6-length-according-to-reviews/",
+      "aufrufe": 1,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/games/gta-5/",
+      "aufrufe": 1,
+      "typ": "sonstiges",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/guides/kategorie/glitches/",
+      "aufrufe": 1,
+      "typ": "guide-kategorie",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/news/2026-11-20-gta-6-ultimate-edition-boni-nur-kapitel-1/",
+      "aufrufe": 1,
+      "typ": "news",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/en/news/2026-11-18-gta-6-trailer-recap-all-details/",
+      "aufrufe": 1,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/guides/category/easter-eggs/",
+      "aufrufe": 1,
+      "typ": "guide-kategorie",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/games/gta-3/",
+      "aufrufe": 1,
+      "typ": "sonstiges",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/guides/gta-6-speicherplatz-download-groesse/",
+      "aufrufe": 1,
+      "typ": "guide",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/en/news/2026-12-08-gta-6-snow-found-in-game-files-modder/",
+      "aufrufe": 1,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/spiele/",
+      "aufrufe": 1,
+      "typ": "sonstiges",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/spiele/gta-6/",
+      "aufrufe": 1,
+      "typ": "sonstiges",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/en/news/2026-11-18-gta-6-digital-foundry-tech-review-ps5-xbox/",
+      "aufrufe": 1,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-12-04-gta-6-graphics-downgrade-update-1-003-000/",
+      "aufrufe": 1,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-12-04-gta-6-pc-port-founder-arrest-unconfirmed/",
+      "aufrufe": 1,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-12-14-gta-6-metacritic-98-jimquisition-review/",
+      "aufrufe": 1,
+      "typ": "news",
+      "sprache": "en"
+    }
+  ]
+}
