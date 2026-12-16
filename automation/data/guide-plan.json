@@ -82,8 +82,44 @@
       ],
       "kategorie": "tipps",
       "spiel": "gta-6",
+      "status": "erledigt",
+      "hinzugefuegt": "2026-12-15",
+      "slugEn": "gta-6-how-to-save-slots-autosave",
+      "slugDe": "gta-6-speichern-spielstand-autosave",
+      "datum": "2026-12-16"
+    },
+    {
+      "keywordEn": "GTA 6 safehouses",
+      "keywordDe": "GTA 6 Safehouses",
+      "frage": "How many safehouses are in GTA 6 and what can you do in them?",
+      "warum": "Haeufige Frage; Guides nennen 5 Safehouses und nur Garagen kaufbar, Belege pruefen",
+      "konkurrenz": [],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
       "status": "offen",
-      "hinzugefuegt": "2026-12-15"
+      "hinzugefuegt": "2026-12-16"
+    },
+    {
+      "keywordEn": "GTA 6 retry checkpoint restart mission",
+      "keywordDe": "GTA 6 Mission neu starten Checkpoint",
+      "frage": "How do you retry, restart or skip a mission checkpoint in GTA 6?",
+      "warum": "Viele Fan-Guides, Dot Esports",
+      "konkurrenz": [],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-16"
+    },
+    {
+      "keywordEn": "GTA 6 cross-save cloud saves PS5 Xbox",
+      "keywordDe": "GTA 6 Cloud-Speicherstand Cross-Save",
+      "frage": "Does GTA 6 have cross-save or cloud saves on PS5 and Xbox?",
+      "warum": "Widerspruechliche Berichte, Sony/Microsoft-Belege noetig",
+      "konkurrenz": [],
+      "kategorie": "wissen",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-16"
     }
   ]
 }
