@@ -110,8 +110,11 @@
       "konkurrenz": [],
       "kategorie": "tipps",
       "spiel": "gta-6",
-      "status": "offen",
-      "hinzugefuegt": "2026-12-16"
+      "status": "erledigt",
+      "hinzugefuegt": "2026-12-16",
+      "slugEn": "gta-6-replay-missions-retry-checkpoint",
+      "slugDe": "gta-6-missionen-wiederholen-checkpoint-neustart",
+      "datum": "2026-12-17"
     },
     {
       "keywordEn": "GTA 6 cross-save cloud saves PS5 Xbox",
@@ -123,6 +126,50 @@
       "spiel": "gta-6",
       "status": "offen",
       "hinzugefuegt": "2026-12-16"
+    },
+    {
+      "keywordEn": "GTA 6 hidden controls and features",
+      "keywordDe": "GTA 6 versteckte Steuerung",
+      "frage": "What hidden controls and mechanics does GTA 6 not explain?",
+      "warum": "PC Gamer und viele Fan-Seiten ranken dazu; Eingaben je Plattform pruefen",
+      "konkurrenz": [],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-17"
+    },
+    {
+      "keywordEn": "GTA 6 missions list chapters",
+      "keywordDe": "GTA 6 Missionen Kapitel Liste",
+      "frage": "How many chapters and missions does GTA 6 have, in order?",
+      "warum": "GamesRadar-Missionsliste rankt; Zahlen je Quelle abweichend, pruefen",
+      "konkurrenz": [],
+      "kategorie": "wissen",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-17"
+    },
+    {
+      "keywordEn": "GTA 6 missables points of no return",
+      "keywordDe": "GTA 6 verpassbare Inhalte",
+      "frage": "What can you miss in GTA 6 and when is the point of no return?",
+      "warum": "Viele Fan-Guides, widersprechen sich, nur mit starken Medien",
+      "konkurrenz": [],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-17"
+    },
+    {
+      "keywordEn": "GTA 6 beginner tips settings to change first",
+      "keywordDe": "GTA 6 beste Einstellungen",
+      "frage": "Which settings should you change first in GTA 6?",
+      "warum": "Einsteigerfrage, Guides nennen Motion Blur, Kamera, Hilfen; belegen",
+      "konkurrenz": [],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-17"
     }
   ]
 }
