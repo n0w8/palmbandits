@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-17T11:37:06.127Z",
+  "updated": "2026-12-17T17:53:27.625Z",
   "pins": [
     {
-      "id": "news-2026-12-14-gta-6-metacritic-98-jimquisition-wertung",
+      "id": "news-2026-12-17-gta-online-wochenupdate-17-12-weihnachtswoche",
       "type": "news",
       "board": "news",
-      "title": "GTA 6 Metacritic 98: Jimquisition-Wertung senkt den Score",
-      "description": "GTA 6 fällt auf Metacritic von 99 auf 98, nachdem die Jimquisition 7 von 10 Punkten vergeben hat. Was das für den Score auf PS5 und Xbox bedeutet. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-14-gta-6-metacritic-98-jimquisition-wertung/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-14-gta-6-metacritic-98-jimquisition-wertung",
-      "altText": "News-Grafik zu GTA 6: \"GTA 6 Metacritic 98: Jimquisition-Wertung senkt den Score\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "title": "GTA Online Wochenupdate 17.12.: Weihnachtswoche mit Gratis-Auto",
+      "description": "Das GTA Online Wochenupdate vom 17. bis 22. Dezember bringt 200.000 GTA$ fürs Weekly Challenge, den Shinobi am Glücksrad und das kostenlose MonstroCiti. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gtaonline #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-17-gta-online-wochenupdate-17-12-weihnachtswoche/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-17-gta-online-wochenupdate-17-12-weihnachtswoche",
+      "altText": "News-Grafik zu GTA Online: \"GTA Online Wochenupdate 17.12.: Weihnachtswoche mit Gratis-Auto\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
       "design": {
         "type": "news",
-        "headline": "GTA 6 Metacritic 98: Jimquisition-Wertung senkt den Score",
-        "text": "GTA 6 fällt auf Metacritic von 99 auf 98, nachdem die Jimquisition 7 von 10 Punkten vergeben hat. Was das für den Score auf PS5 und Xbox bedeutet.",
+        "headline": "GTA Online Wochenupdate 17.12.: Weihnachtswoche mit Gratis-Auto",
+        "text": "Das GTA Online Wochenupdate vom 17. bis 22. Dezember bringt 200.000 GTA$ fürs Weekly Challenge, den Shinobi am Glücksrad und das kostenlose MonstroCiti.",
         "hype": 3,
         "breaking": false,
         "rumor": false,
-        "date": "14.12.2026",
+        "date": "17.12.2026",
         "cta": "Alle Infos lesen »",
         "domain": "palmbandits.com"
       },
-      "imagePath": "automation/pinterest/out/news-2026-12-14-gta-6-metacritic-98-jimquisition-wertung.png",
-      "createdAt": "2026-12-15T06:31:15.601Z"
+      "imagePath": "automation/pinterest/out/news-2026-12-17-gta-online-wochenupdate-17-12-weihnachtswoche.png",
+      "createdAt": "2026-12-17T17:53:27.625Z"
     },
     {
       "id": "guide-gta-online-geld-verdienen",
