@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-18T11:11:38.568Z",
+  "updated": "2026-12-18T17:40:08.337Z",
   "pins": [
+    {
+      "id": "news-2026-12-18-gta-6-sammelfiguren-sideshow-rockstar-offiziell",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 Sammelfiguren: Sideshow und Rockstar kündigen 1:6 an",
+      "description": "Sideshow und Rockstar haben offizielle GTA-6-Sammelfiguren im Maßstab 1:6 angekündigt. Preis, Figuren und Termin sind offen, die Anmeldeliste ist aber da. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-18-gta-6-sammelfiguren-sideshow-rockstar-offiziell/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-18-gta-6-sammelfiguren-sideshow-rockstar-offiziell",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 Sammelfiguren: Sideshow und Rockstar kündigen 1:6 an\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 Sammelfiguren: Sideshow und Rockstar kündigen 1:6 an",
+        "text": "Sideshow und Rockstar haben offizielle GTA-6-Sammelfiguren im Maßstab 1:6 angekündigt. Preis, Figuren und Termin sind offen, die Anmeldeliste ist aber da.",
+        "hype": 3,
+        "breaking": false,
+        "rumor": false,
+        "date": "18.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-18-gta-6-sammelfiguren-sideshow-rockstar-offiziell.png",
+      "createdAt": "2026-12-18T17:40:08.337Z"
+    },
     {
       "id": "news-2026-12-17-gta-online-wochenupdate-17-12-weihnachtswoche",
       "type": "news",
