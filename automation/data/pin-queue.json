@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-19T10:41:06.134Z",
+  "updated": "2026-12-19T15:51:01.147Z",
   "pins": [
+    {
+      "id": "news-2026-12-19-gta-6-groesster-us-launch-circana-november",
+      "type": "news",
+      "board": "news",
+      "title": "GTA 6 größter US-Launch: Circana meldet Rekord-November",
+      "description": "Circana meldet GTA 6 als größten US-Spielestart nach Umsatz in Dollar und Rekordausgaben von 7,14 Milliarden Dollar im November. Das steckt in den Zahlen. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gta6 #gtanews #gaming",
+      "link": "https://palmbandits.com/news/2026-12-19-gta-6-groesster-us-launch-circana-november/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-19-gta-6-groesster-us-launch-circana-november",
+      "altText": "News-Grafik zu GTA 6: \"GTA 6 größter US-Launch: Circana meldet Rekord-November\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
+      "design": {
+        "type": "news",
+        "headline": "GTA 6 größter US-Launch: Circana meldet Rekord-November",
+        "text": "Circana meldet GTA 6 als größten US-Spielestart nach Umsatz in Dollar und Rekordausgaben von 7,14 Milliarden Dollar im November. Das steckt in den Zahlen.",
+        "hype": 4,
+        "breaking": false,
+        "rumor": false,
+        "date": "19.12.2026",
+        "cta": "Alle Infos lesen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/news-2026-12-19-gta-6-groesster-us-launch-circana-november.png",
+      "createdAt": "2026-12-19T15:51:01.147Z"
+    },
     {
       "id": "news-2026-12-18-gta-6-sammelfiguren-sideshow-rockstar-offiziell",
       "type": "news",
