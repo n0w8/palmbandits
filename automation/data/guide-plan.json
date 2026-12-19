@@ -163,8 +163,11 @@
       "konkurrenz": [],
       "kategorie": "tipps",
       "spiel": "gta-6",
-      "status": "offen",
-      "hinzugefuegt": "2026-12-17"
+      "status": "erledigt",
+      "hinzugefuegt": "2026-12-17",
+      "slugEn": "gta-6-missables-points-of-no-return",
+      "slugDe": "gta-6-verpassbare-inhalte-point-of-no-return",
+      "datum": "2026-12-19"
     },
     {
       "keywordEn": "GTA 6 beginner tips settings to change first",
@@ -176,6 +179,48 @@
       "spiel": "gta-6",
       "status": "offen",
       "hinzugefuegt": "2026-12-17"
+    },
+    {
+      "keywordEn": "GTA 6 best controller settings aim sensitivity",
+      "keywordDe": "GTA 6 beste Controller-Einstellungen Zielen",
+      "frage": "What are the best controller, aim and driving settings in GTA 6?",
+      "warum": "Dexerto, Game Rant, Sportskeeda ranken Einstellungs-Guides",
+      "konkurrenz": [
+        "https://www.dexerto.com/wikis/gta-6/best-controller-settings/",
+        "https://gamerant.com/gta-6-best-aim-settings-casual-realistic-gameplay/",
+        "https://gamerant.com/gta-6-best-driving-settings-fix-camera-delay-oversteering/"
+      ],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-19"
+    },
+    {
+      "keywordEn": "GTA 6 best display graphics settings PS5 Xbox",
+      "keywordDe": "GTA 6 beste Grafik-Einstellungen PS5 Xbox",
+      "frage": "Which display and graphics settings should you use in GTA 6 on PS5 and Xbox?",
+      "warum": "Dexerto, Game Rant, Sportskeeda ranken Konsolen-Settings",
+      "konkurrenz": [
+        "https://www.dexerto.com/wikis/gta-6/best-console-settings/",
+        "https://gamerant.com/gta-6-best-display-graphics-settings/"
+      ],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-19"
+    },
+    {
+      "keywordEn": "GTA 6 best save points for every chapter",
+      "keywordDe": "GTA 6 beste Speicherpunkte je Kapitel",
+      "frage": "Where should you make manual saves in GTA 6?",
+      "warum": "Game Rant rankt 'Best Points to Have Save Files'; ergaenzt Missables-Guide",
+      "konkurrenz": [
+        "https://gamerant.com/gta-6-best-save-points-for-every-chapter/"
+      ],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-19"
     }
   ]
 }
