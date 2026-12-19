@@ -1,10 +1,10 @@
 {
   "hinweis": "Automatisch erzeugt von automation/guide-desk/top-seiten.mjs (lokale Aufgabe palmbandits-newsdesk-lokal, taeglich). Nicht von Hand bearbeiten. Aufrufe = Seitenaufrufe der letzten 30 Tage laut eigenem Zaehler.",
-  "stand": "2026-12-19T12:28:53.133Z",
+  "stand": "2026-12-19T19:30:59.018Z",
   "zeitraumTage": 30,
   "quelle": "Agentic OS /api/analytics, Eintrag palmbandits",
-  "aufrufe30d": 387,
-  "besucher30d": 275,
+  "aufrufe30d": 389,
+  "besucher30d": 277,
   "verlauf": [
     {
       "datum": "2026-11-20",
@@ -124,13 +124,13 @@
     },
     {
       "datum": "2026-12-19",
-      "wert": 2
+      "wert": 4
     }
   ],
   "laender": [
     {
       "label": "US",
-      "wert": 99
+      "wert": 101
     },
     {
       "label": "DE",
@@ -172,7 +172,7 @@
   "referrer": [
     {
       "label": "palmbandits.com",
-      "wert": 194
+      "wert": 195
     },
     {
       "label": "google.com",
@@ -204,6 +204,10 @@
     },
     {
       "label": "com.google.android.googlequicksearchbox",
+      "wert": 1
+    },
+    {
+      "label": "duckduckgo.com",
       "wert": 1
     }
   ],
@@ -270,7 +274,7 @@
     },
     {
       "rang": 4,
-      "aufrufe": 4,
+      "aufrufe": 5,
       "titelEn": "GTA Online Glitches: Why Money Glitches Can Cost You Your Account",
       "titelDe": "GTA Online Glitches: Warum Money-Glitches dich den Account kosten",
       "kategorie": "glitches",
@@ -285,7 +289,7 @@
       "en": {
         "pfad": "/en/guides/gta-online-glitches-ban-risk/",
         "datei": "src/content/en/guides/gta-online-glitches-ban-risk.md",
-        "aufrufe": 4
+        "aufrufe": 5
       }
     },
     {
@@ -692,7 +696,7 @@
   "seiten": [
     {
       "pfad": "/en/",
-      "aufrufe": 112,
+      "aufrufe": 113,
       "typ": "start",
       "sprache": "en"
     },
@@ -763,6 +767,12 @@
       "sprache": "en"
     },
     {
+      "pfad": "/en/guides/gta-online-glitches-ban-risk/",
+      "aufrufe": 5,
+      "typ": "guide",
+      "sprache": "en"
+    },
+    {
       "pfad": "/en/news/",
       "aufrufe": 4,
       "typ": "sonstiges",
@@ -784,12 +794,6 @@
       "pfad": "/en/news/2026-11-18-gta-6-length-according-to-reviews/",
       "aufrufe": 4,
       "typ": "news",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/en/guides/gta-online-glitches-ban-risk/",
-      "aufrufe": 4,
-      "typ": "guide",
       "sprache": "en"
     },
     {
