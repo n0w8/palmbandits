@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T10:44:34.005Z",
+  "updated": "2026-12-20T16:04:31.860Z",
   "pins": [
     {
       "id": "news-2026-12-19-gta-6-groesster-us-launch-circana-november",
@@ -44,28 +44,6 @@
       },
       "imagePath": "automation/pinterest/out/news-2026-12-18-gta-6-sammelfiguren-sideshow-rockstar-offiziell.png",
       "createdAt": "2026-12-18T17:40:08.337Z"
-    },
-    {
-      "id": "news-2026-12-17-gta-online-wochenupdate-17-12-weihnachtswoche",
-      "type": "news",
-      "board": "news",
-      "title": "GTA Online Wochenupdate 17.12.: Weihnachtswoche mit Gratis-Auto",
-      "description": "Das GTA Online Wochenupdate vom 17. bis 22. Dezember bringt 200.000 GTA$ fürs Weekly Challenge, den Shinobi am Glücksrad und das kostenlose MonstroCiti. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gtaonline #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-17-gta-online-wochenupdate-17-12-weihnachtswoche/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-17-gta-online-wochenupdate-17-12-weihnachtswoche",
-      "altText": "News-Grafik zu GTA Online: \"GTA Online Wochenupdate 17.12.: Weihnachtswoche mit Gratis-Auto\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA Online Wochenupdate 17.12.: Weihnachtswoche mit Gratis-Auto",
-        "text": "Das GTA Online Wochenupdate vom 17. bis 22. Dezember bringt 200.000 GTA$ fürs Weekly Challenge, den Shinobi am Glücksrad und das kostenlose MonstroCiti.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "17.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-17-gta-online-wochenupdate-17-12-weihnachtswoche.png",
-      "createdAt": "2026-12-17T17:53:27.625Z"
     },
     {
       "id": "guide-gta-online-geld-verdienen",
