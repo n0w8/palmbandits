@@ -195,8 +195,11 @@
       ],
       "kategorie": "tipps",
       "spiel": "gta-6",
-      "status": "offen",
-      "hinzugefuegt": "2026-12-19"
+      "status": "erledigt",
+      "hinzugefuegt": "2026-12-19",
+      "slugEn": "gta-6-best-controller-settings-aim-sensitivity",
+      "slugDe": "gta-6-beste-controller-einstellungen-zielhilfe",
+      "datum": "2026-12-20"
     },
     {
       "keywordEn": "GTA 6 best display graphics settings PS5 Xbox",
@@ -224,6 +227,59 @@
       "spiel": "gta-6",
       "status": "offen",
       "hinzugefuegt": "2026-12-19"
+    },
+    {
+      "keywordEn": "how to fast travel in GTA 6",
+      "keywordDe": "GTA 6 Schnellreise",
+      "frage": "How does fast travel work in GTA 6 (Paradise Taxi, RydeMe, cost)?",
+      "warum": "Viele Guides (PowerPyx, GTABase, bo3.gg), Taxi 100 Dollar Aufschlag, Belege bei starken Medien pruefen",
+      "konkurrenz": "tipps",
+      "kategorie": [
+        "https://www.powerpyx.com/gta-6-how-to-fast-travel/",
+        "https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6"
+      ],
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-20"
+    },
+    {
+      "keywordEn": "how to change clothes and appearance in GTA 6",
+      "keywordDe": "GTA 6 Kleidung und Aussehen aendern",
+      "frage": "How do you change clothes, hair and tattoos in GTA 6?",
+      "warum": "Dot Esports und Fan-Guides, Zahlen (Salons, Outfit-Plaetze) uneinheitlich",
+      "konkurrenz": "tipps",
+      "kategorie": [
+        "https://dotesports.com/gta/guides/how-to-change-your-appearance-in-gta-6"
+      ],
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-20"
+    },
+    {
+      "keywordEn": "GTA 6 aim assist lock-on explained",
+      "keywordDe": "GTA 6 Lock-On Zielhilfe",
+      "frage": "How do you use lock-on in GTA 6 (melee, block, dodge)?",
+      "warum": "Game Rant und Games.gg ranken dazu",
+      "konkurrenz": "tipps",
+      "kategorie": [
+        "https://gamerant.com/gta-6-how-to-lock-on-target-aim-assist/"
+      ],
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-20"
+    },
+    {
+      "keywordEn": "how to make money fast in GTA 6",
+      "keywordDe": "GTA 6 schnell Geld verdienen",
+      "frage": "What are the fastest ways to make money in GTA 6?",
+      "warum": "GamesRadar rankt, bestehender Guide gta-6-make-money-story-mode pruefen, nur mit neuem Winkel",
+      "konkurrenz": "geld",
+      "kategorie": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-make-money-fast/"
+      ],
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-20"
     }
   ]
 }
