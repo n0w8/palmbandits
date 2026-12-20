@@ -16,13 +16,19 @@ faq:
     a: "No. Businesses only produce while you're in a GTA Online session. But it's enough to play other missions in the meantime, because production keeps running in the background."
   - q: "Is there a money cheat for GTA Online?"
     a: "No. Story Mode cheats don't work in GTA Online. Money glitches or mod menus can lead to money removal, a character reset or a ban."
+sources:
+  - name: "Sportskeeda: GTA Online weekly update (December 3, 2026 - January 6, 2027)"
+    url: "https://www.sportskeeda.com/gta/gta-online-weekly-update-december-3-2026-january-6-2027"
+  - name: "GTA Boss: GTA Online weekly updates"
+    url: "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates"
 author: "Palm Bandits Editorial"
+updatedDate: 2026-12-20T13:10:00+01:00
 translationOf: "gta-online-geld-verdienen"
 ---
 
 Want to make money in GTA Online without grinding in circles for hours? Then you're in the right place. We'll show you which methods are still worth it in November 2026, what you should buy first and how to cash in on the weekly bonuses.
 
-**As of November 17, 2026.** Rockstar adjusts payouts regularly. All figures are rough estimates without event bonuses.
+**Last updated: December 20, 2026.** Rockstar adjusts payouts regularly. All figures are rough estimates without event bonuses.
 
 ## The essentials first
 
@@ -55,7 +61,7 @@ You don't need any property. You start the mission series through Vincent Effenb
 
 ### Contact Missions with an event bonus
 
-Missions from Lamar, Gerald, Simeon or Martin Madrazo normally pay very little. With a double or quadruple bonus, though, they turn into a relaxed source of money. Right now, Contact Missions even pay 2x until December 2, or 4x with GTA+.
+Missions from Lamar, Gerald, Simeon or Martin Madrazo normally pay very little. With a double or quadruple bonus, though, they turn into a relaxed source of money. Bonus weeks sometimes put a multiplier on them, and GTA+ members often get a higher one, so check the weekly list before you play. In December, for example, the weekly bonuses ranged from 3x on Operation Paper Trail and Money Laundering missions (December 3 to 9) to 4x on Junk Energy Skydives (December 10 to 16), according to weekly-update guides.
 
 ### Weekly Challenges
 

@@ -16,12 +16,18 @@ faq:
     a: "Nein. Geschäfte produzieren nur, während du in einer GTA Online Sitzung bist. Es reicht aber, wenn du nebenbei andere Missionen spielst, die Produktion läuft im Hintergrund weiter."
   - q: "Gibt es einen Geld-Cheat für GTA Online?"
     a: "Nein. Die Cheats aus dem Story-Modus funktionieren in GTA Online nicht. Geld-Glitches oder Mod-Menüs können zu Geldabzug, Charakter-Reset oder Sperre führen."
+sources:
+  - name: "Sportskeeda: GTA Online Wochen-Update (December 3, 2026 - January 6, 2027)"
+    url: "https://www.sportskeeda.com/gta/gta-online-weekly-update-december-3-2026-january-6-2027"
+  - name: "GTA Boss: GTA Online Wochen-Updates"
+    url: "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates"
 author: "Palm Bandits Redaktion"
+updatedDate: 2026-12-20T13:10:00+01:00
 ---
 
 Du willst in GTA Online Geld verdienen, ohne stundenlang im Kreis zu grinden? Dann bist du hier richtig. Wir zeigen dir, welche Methoden sich im November 2026 noch lohnen, was du zuerst kaufen solltest und wie du die Wochen-Boni clever mitnimmst.
 
-**Stand: 17. November 2026.** Auszahlungen ändert Rockstar regelmäßig. Alle Zahlen sind grobe Richtwerte ohne Event-Boni.
+**Stand: 20. Dezember 2026.** Auszahlungen ändert Rockstar regelmäßig. Alle Zahlen sind grobe Richtwerte ohne Event-Boni.
 
 ## Das Wichtigste vorab
 
@@ -54,7 +60,7 @@ Du brauchst keine Immobilie. Die Missionsreihe startest du über Vincent Effenbu
 
 ### Kontaktmissionen mit Event-Bonus
 
-Missionen von Lamar, Gerald, Simeon oder Martin Madrazo zahlen normal wenig. Mit Doppel- oder Vierfach-Bonus werden sie aber zur entspannten Geldquelle. Aktuell laufen bis zum 2. Dezember sogar 2x auf Kontaktmissionen, mit GTA+ sind es 4x.
+Missionen von Lamar, Gerald, Simeon oder Martin Madrazo zahlen normal wenig. Mit Doppel- oder Vierfach-Bonus werden sie aber zur entspannten Geldquelle. In Bonus-Wochen liegt manchmal ein Multiplikator darauf, und GTA+-Mitglieder bekommen oft einen höheren. Schau also vor dem Spielen in die Wochenliste. Im Dezember reichten die Wochen-Boni laut Wochen-Update-Guides zum Beispiel von 3x auf Operation Paper Trail und Geldwäsche-Missionen (3. bis 9. Dezember) bis 4x auf Junk-Energy-Skydives (10. bis 16. Dezember).
 
 ### Wochen-Challenges
 
