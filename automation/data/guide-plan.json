@@ -255,8 +255,11 @@
         "https://dotesports.com/gta/guides/how-to-change-your-appearance-in-gta-6"
       ],
       "spiel": "gta-6",
-      "status": "offen",
-      "hinzugefuegt": "2026-12-20"
+      "status": "erledigt",
+      "hinzugefuegt": "2026-12-20",
+      "slugEn": "gta-6-how-to-change-clothes-appearance",
+      "slugDe": "gta-6-kleidung-aussehen-aendern-garderobe",
+      "datum": "2026-12-21"
     },
     {
       "keywordEn": "GTA 6 aim assist lock-on explained",
