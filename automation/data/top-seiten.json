@@ -1,15 +1,11 @@
 {
   "hinweis": "Automatisch erzeugt von automation/guide-desk/top-seiten.mjs (lokale Aufgabe palmbandits-newsdesk-lokal, taeglich). Nicht von Hand bearbeiten. Aufrufe = Seitenaufrufe der letzten 30 Tage laut eigenem Zaehler.",
-  "stand": "2026-12-21T19:31:25.776Z",
+  "stand": "2026-12-22T20:59:10.563Z",
   "zeitraumTage": 30,
   "quelle": "Agentic OS /api/analytics, Eintrag palmbandits",
-  "aufrufe30d": 345,
-  "besucher30d": 256,
+  "aufrufe30d": 330,
+  "besucher30d": 246,
   "verlauf": [
-    {
-      "datum": "2026-11-22",
-      "wert": 27
-    },
     {
       "datum": "2026-11-23",
       "wert": 25
@@ -125,12 +121,16 @@
     {
       "datum": "2026-12-21",
       "wert": 0
+    },
+    {
+      "datum": "2026-12-22",
+      "wert": 12
     }
   ],
   "laender": [
     {
       "label": "US",
-      "wert": 94
+      "wert": 91
     },
     {
       "label": "DE",
@@ -138,7 +138,7 @@
     },
     {
       "label": "AT",
-      "wert": 20
+      "wert": 19
     },
     {
       "label": "CA",
@@ -146,18 +146,14 @@
     },
     {
       "label": "GB",
-      "wert": 15
+      "wert": 12
     },
     {
       "label": "SG",
-      "wert": 10
+      "wert": 9
     },
     {
       "label": "SE",
-      "wert": 8
-    },
-    {
-      "label": "IN",
       "wert": 7
     },
     {
@@ -167,20 +163,24 @@
     {
       "label": "NL",
       "wert": 6
+    },
+    {
+      "label": "IN",
+      "wert": 6
     }
   ],
   "referrer": [
     {
       "label": "palmbandits.com",
-      "wert": 153
+      "wert": 147
     },
     {
       "label": "google.com",
-      "wert": 108
+      "wert": 100
     },
     {
       "label": "(direkt)",
-      "wert": 70
+      "wert": 68
     },
     {
       "label": "youtube.com",
@@ -191,11 +191,11 @@
       "wert": 3
     },
     {
-      "label": "google.es",
-      "wert": 1
+      "label": "fuchsmedia.at",
+      "wert": 2
     },
     {
-      "label": "fuchsmedia.at",
+      "label": "google.es",
       "wert": 1
     },
     {
@@ -214,7 +214,7 @@
   "guides": [
     {
       "rang": 1,
-      "aufrufe": 32,
+      "aufrufe": 30,
       "titelEn": "GTA Online Money Guide: Best Ways to Make Money in 2026",
       "titelDe": "GTA Online Geld verdienen: Die besten Methoden 2026",
       "kategorie": "geld",
@@ -229,7 +229,7 @@
       "en": {
         "pfad": "/en/guides/gta-online-make-money/",
         "datei": "src/content/en/guides/gta-online-make-money.md",
-        "aufrufe": 32
+        "aufrufe": 30
       }
     },
     {
@@ -315,6 +315,26 @@
     {
       "rang": 6,
       "aufrufe": 2,
+      "titelEn": "How to Keep Stolen Cars in GTA 6: Register and Garage Guide",
+      "titelDe": "GTA 6 gestohlene Autos behalten: Registrieren und Garage",
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "pubDate": "2026-12-22T07:02:55+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-6-gestohlene-autos-behalten-registrieren-garage/",
+        "datei": "src/content/guides/gta-6-gestohlene-autos-behalten-registrieren-garage.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/how-to-keep-stolen-cars-gta-6/",
+        "datei": "src/content/en/guides/how-to-keep-stolen-cars-gta-6.md",
+        "aufrufe": 2
+      }
+    },
+    {
+      "rang": 7,
+      "aufrufe": 2,
       "titelEn": "GTA 6 Troubleshooting: Fix Crashes, Error Codes and Connection Issues",
       "titelDe": "GTA 6 Fehler beheben: Abstürze, Fehlercodes, Verbindungsprobleme",
       "kategorie": "tipps",
@@ -333,7 +353,7 @@
       }
     },
     {
-      "rang": 7,
+      "rang": 8,
       "aufrufe": 2,
       "titelEn": "GTA San Andreas Myths and Easter Eggs: Bigfoot, Ghost Cars and More",
       "titelDe": "GTA San Andreas Mythen und Easter Eggs: Bigfoot, Geisterautos & mehr",
@@ -353,7 +373,7 @@
       }
     },
     {
-      "rang": 8,
+      "rang": 9,
       "aufrufe": 2,
       "titelEn": "GTA 5 Easter Eggs: Secret Locations, UFOs, Ghost and Bigfoot",
       "titelDe": "GTA 5 Easter Eggs: Geheime Orte, UFOs, Geist und Bigfoot",
@@ -373,7 +393,7 @@
       }
     },
     {
-      "rang": 9,
+      "rang": 10,
       "aufrufe": 1,
       "titelEn": "GTA 6 File Size: How Much Storage You Need on PS5 and Xbox",
       "titelDe": "GTA 6 Speicherplatz: So viele GB brauchst du auf PS5 und Xbox",
@@ -393,7 +413,27 @@
       }
     },
     {
-      "rang": 10,
+      "rang": 11,
+      "aufrufe": 0,
+      "titelEn": "GTA 6 Best Settings for PS5 and Xbox: What to Change First",
+      "titelDe": "GTA 6 beste Einstellungen für PS5 und Xbox im Überblick",
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "pubDate": "2026-12-22T19:01:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-6-beste-einstellungen-ps5-xbox/",
+        "datei": "src/content/guides/gta-6-beste-einstellungen-ps5-xbox.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-best-settings-ps5-xbox/",
+        "datei": "src/content/en/guides/gta-6-best-settings-ps5-xbox.md",
+        "aufrufe": 0
+      }
+    },
+    {
+      "rang": 12,
       "aufrufe": 0,
       "titelEn": "GTA 6 Aim Assist: Lock-On, Partial and Free Aim Explained",
       "titelDe": "GTA 6 Zielhilfe: Lock-On, Partial und Free Aim erklärt",
@@ -413,7 +453,7 @@
       }
     },
     {
-      "rang": 11,
+      "rang": 13,
       "aufrufe": 0,
       "titelEn": "How to Change Clothes in GTA 6: Wardrobe, Trunk, Haircuts",
       "titelDe": "GTA 6 Kleidung ändern: Garderobe, Kofferraum, Friseur",
@@ -433,7 +473,7 @@
       }
     },
     {
-      "rang": 12,
+      "rang": 14,
       "aufrufe": 0,
       "titelEn": "How to Fast Travel in GTA 6: Taxis, RydeMe and Costs",
       "titelDe": "GTA 6 Schnellreise: Taxi, RydeMe und Kosten erklärt",
@@ -453,7 +493,7 @@
       }
     },
     {
-      "rang": 13,
+      "rang": 15,
       "aufrufe": 0,
       "titelEn": "Best GTA 6 Controller Settings: Aim, Sensitivity, Deadzone",
       "titelDe": "Beste GTA 6 Controller-Einstellungen: Zielhilfe, Empfindlichkeit",
@@ -473,7 +513,7 @@
       }
     },
     {
-      "rang": 14,
+      "rang": 16,
       "aufrufe": 0,
       "titelEn": "GTA 6 Missables and Points of No Return by Chapter",
       "titelDe": "GTA 6 Verpassbares: Point of No Return pro Kapitel",
@@ -493,7 +533,7 @@
       }
     },
     {
-      "rang": 15,
+      "rang": 17,
       "aufrufe": 0,
       "titelEn": "GTA 6 Mission List: How Many Missions and Chapters Are There?",
       "titelDe": "GTA 6 Missionsliste: Wie viele Missionen und Kapitel gibt es?",
@@ -513,7 +553,7 @@
       }
     },
     {
-      "rang": 16,
+      "rang": 18,
       "aufrufe": 0,
       "titelEn": "GTA 6 Hidden Controls: Secret Moves the Game Never Explains",
       "titelDe": "GTA 6 versteckte Steuerung: Geheime Moves, die das Spiel nie erklärt",
@@ -533,7 +573,7 @@
       }
     },
     {
-      "rang": 17,
+      "rang": 19,
       "aufrufe": 0,
       "titelEn": "Can You Replay Missions in GTA 6? Retry, Restart, Saves",
       "titelDe": "GTA 6 Missionen wiederholen: Checkpoint, Neustart, Speicher",
@@ -553,7 +593,7 @@
       }
     },
     {
-      "rang": 18,
+      "rang": 20,
       "aufrufe": 0,
       "titelEn": "How to Save in GTA 6: Manual Saves, Autosave and Slots",
       "titelDe": "GTA 6 speichern: Manuell, Autosave und Speicherplätze erklärt",
@@ -573,7 +613,7 @@
       }
     },
     {
-      "rang": 19,
+      "rang": 21,
       "aufrufe": 0,
       "titelEn": "GTA 6 Trophy List: All 55 Trophies and Platinum Guide",
       "titelDe": "GTA 6 Trophäen: Alle 55 Trophäen und Platin Guide",
@@ -593,7 +633,7 @@
       }
     },
     {
-      "rang": 20,
+      "rang": 22,
       "aufrufe": 0,
       "titelEn": "How Long to Beat GTA 6: Story Length and Completion Time",
       "titelDe": "GTA 6 Spielzeit: Wie lange dauert die Story und 100 Prozent?",
@@ -613,7 +653,7 @@
       }
     },
     {
-      "rang": 21,
+      "rang": 23,
       "aufrufe": 0,
       "titelEn": "GTA 6 Radio Stations: Every Confirmed Station, Host and Song",
       "titelDe": "GTA 6 Radiosender: Alle bestätigten Sender, Moderatoren und Songs",
@@ -633,7 +673,7 @@
       }
     },
     {
-      "rang": 22,
+      "rang": 24,
       "aufrufe": 0,
       "titelEn": "GTA 6 Money Guide: Robberies, Fences and Early Cash Tips",
       "titelDe": "GTA 6 Geld verdienen: Raubzüge, Hehler und Tipps für den Start",
@@ -653,7 +693,7 @@
       }
     },
     {
-      "rang": 23,
+      "rang": 25,
       "aufrufe": 0,
       "titelEn": "GTA 6 Graphics and FPS: PS5, PS5 Pro and Xbox Tech Check",
       "titelDe": "GTA 6 Grafik und FPS: PS5, PS5 Pro und Xbox im Technik-Check",
@@ -673,7 +713,7 @@
       }
     },
     {
-      "rang": 24,
+      "rang": 26,
       "aufrufe": 0,
       "titelEn": "GTA 6 Tips for Your First Hours: The Gameplay Systems You Should Know",
       "titelDe": "GTA 6 Tipps für die ersten Stunden: Diese Spielsysteme solltest du kennen",
@@ -693,7 +733,7 @@
       }
     },
     {
-      "rang": 25,
+      "rang": 27,
       "aufrufe": 0,
       "titelEn": "GTA 6 Editions: Standard or Ultimate, What's Inside?",
       "titelDe": "GTA 6 Editionen: Standard oder Ultimate, was steckt drin?",
@@ -713,7 +753,7 @@
       }
     },
     {
-      "rang": 26,
+      "rang": 28,
       "aufrufe": 0,
       "titelEn": "Jason and Lucia: Who the GTA 6 Protagonists Are",
       "titelDe": "Jason und Lucia: Wer die Hauptfiguren von GTA 6 sind",
@@ -733,7 +773,7 @@
       }
     },
     {
-      "rang": 27,
+      "rang": 29,
       "aufrufe": 0,
       "titelEn": "GTA 6: Everything We Know (Release Date, Story, Map)",
       "titelDe": "GTA 6: Alles, was wir wissen (Release, Story, Map)",
@@ -753,7 +793,7 @@
       }
     },
     {
-      "rang": 28,
+      "rang": 30,
       "aufrufe": 0,
       "titelEn": "GTA 6 Launch Checklist: How to Get Ready for Release Day",
       "titelDe": "GTA 6 Launch-Checkliste: So bist du bereit für den Release",
@@ -776,39 +816,39 @@
   "seiten": [
     {
       "pfad": "/en/",
-      "aufrufe": 86,
+      "aufrufe": 84,
       "typ": "start",
       "sprache": "en"
     },
     {
       "pfad": "/en/news/2026-11-18-gta-6-story-world-spoiler-free-reviews/",
-      "aufrufe": 64,
+      "aufrufe": 57,
       "typ": "news",
       "sprache": "en"
     },
     {
       "pfad": "/",
-      "aufrufe": 43,
+      "aufrufe": 39,
       "typ": "start",
       "sprache": "de"
     },
     {
       "pfad": "/en/guides/gta-online-make-money/",
-      "aufrufe": 32,
+      "aufrufe": 30,
       "typ": "guide",
       "sprache": "en"
     },
     {
       "pfad": "/news/2026-11-18-gta-6-story-welt-spoilerfrei-tests/",
-      "aufrufe": 9,
+      "aufrufe": 8,
       "typ": "news",
       "sprache": "de"
     },
     {
-      "pfad": "/shop/",
+      "pfad": "/en/games/",
       "aufrufe": 8,
       "typ": "sonstiges",
-      "sprache": "de"
+      "sprache": "en"
     },
     {
       "pfad": "/en/news/2026-11-18-gta-6-criticism-weaknesses-reviews/",
@@ -821,6 +861,12 @@
       "aufrufe": 5,
       "typ": "guide",
       "sprache": "en"
+    },
+    {
+      "pfad": "/shop/",
+      "aufrufe": 5,
+      "typ": "sonstiges",
+      "sprache": "de"
     },
     {
       "pfad": "/en/radio/",
@@ -847,22 +893,10 @@
       "sprache": "en"
     },
     {
-      "pfad": "/en/games/",
-      "aufrufe": 4,
-      "typ": "sonstiges",
-      "sprache": "en"
-    },
-    {
       "pfad": "/en/shop/",
       "aufrufe": 4,
       "typ": "sonstiges",
       "sprache": "en"
-    },
-    {
-      "pfad": "/news/",
-      "aufrufe": 3,
-      "typ": "sonstiges",
-      "sprache": "de"
     },
     {
       "pfad": "/en/games/gta-6/",
@@ -895,18 +929,6 @@
       "sprache": "en"
     },
     {
-      "pfad": "/en/news/2026-11-20-gta-6-20-million-pre-orders-estimate/",
-      "aufrufe": 2,
-      "typ": "news",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/en/news/2026-11-20-gta-6-bigfoot-ufos-no-disney-world/",
-      "aufrufe": 2,
-      "typ": "news",
-      "sprache": "en"
-    },
-    {
       "pfad": "/en/news/",
       "aufrufe": 2,
       "typ": "sonstiges",
@@ -923,6 +945,18 @@
       "aufrufe": 2,
       "typ": "sonstiges",
       "sprache": "en"
+    },
+    {
+      "pfad": "/en/games/gta-5/",
+      "aufrufe": 2,
+      "typ": "sonstiges",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/news/",
+      "aufrufe": 2,
+      "typ": "sonstiges",
+      "sprache": "de"
     },
     {
       "pfad": "/en/community/",
@@ -973,16 +1007,10 @@
       "sprache": "de"
     },
     {
-      "pfad": "/news/2026-11-18-gta-6-spielzeit-laut-tests/",
-      "aufrufe": 1,
-      "typ": "news",
-      "sprache": "de"
-    },
-    {
-      "pfad": "/news/2026-11-20-gta-6-20-millionen-vorbestellungen-schaetzung/",
-      "aufrufe": 1,
-      "typ": "news",
-      "sprache": "de"
+      "pfad": "/en/guides/how-to-keep-stolen-cars-gta-6/",
+      "aufrufe": 2,
+      "typ": "guide",
+      "sprache": "en"
     },
     {
       "pfad": "/en/news/2026-11-10-gta-6-ps5-pro-30-fps-xbox-cloud-gaming-details/",
@@ -991,9 +1019,15 @@
       "sprache": "en"
     },
     {
-      "pfad": "/en/games/gta-5/",
+      "pfad": "/en/news/2026-11-20-gta-6-bigfoot-ufos-no-disney-world/",
       "aufrufe": 1,
-      "typ": "sonstiges",
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-11-20-gta-6-20-million-pre-orders-estimate/",
+      "aufrufe": 1,
+      "typ": "news",
       "sprache": "en"
     },
     {
@@ -1088,6 +1122,18 @@
     },
     {
       "pfad": "/en/news/2026-12-17-gta-online-weekly-update-december-17-christmas/",
+      "aufrufe": 1,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/games/gta-san-andreas/",
+      "aufrufe": 1,
+      "typ": "sonstiges",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-12-16-gta-5-steam-player-count-after-gta-6-launch/",
       "aufrufe": 1,
       "typ": "news",
       "sprache": "en"
