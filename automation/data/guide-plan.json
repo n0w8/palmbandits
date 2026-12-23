@@ -377,8 +377,11 @@
       ],
       "kategorie": "geld",
       "spiel": "gta-6",
-      "status": "offen",
-      "hinzugefuegt": "2026-12-23"
+      "status": "erledigt",
+      "hinzugefuegt": "2026-12-23",
+      "slugEn": "gta-6-rob-bank-vaults-how-to-open",
+      "slugDe": "gta-6-banktresor-ausrauben-so-geht-es",
+      "datum": "2026-12-23"
     }
   ]
 }
