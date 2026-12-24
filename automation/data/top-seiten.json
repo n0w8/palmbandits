@@ -1,10 +1,10 @@
 {
   "hinweis": "Automatisch erzeugt von automation/guide-desk/top-seiten.mjs (lokale Aufgabe palmbandits-newsdesk-lokal, taeglich). Nicht von Hand bearbeiten. Aufrufe = Seitenaufrufe der letzten 30 Tage laut eigenem Zaehler.",
-  "stand": "2026-12-24T08:30:57.183Z",
+  "stand": "2026-12-24T19:31:37.825Z",
   "zeitraumTage": 30,
   "quelle": "Agentic OS /api/analytics, Eintrag palmbandits",
-  "aufrufe30d": 290,
-  "besucher30d": 213,
+  "aufrufe30d": 292,
+  "besucher30d": 215,
   "verlauf": [
     {
       "datum": "2026-11-25",
@@ -124,7 +124,7 @@
     },
     {
       "datum": "2026-12-24",
-      "wert": 0
+      "wert": 2
     }
   ],
   "laender": [
@@ -150,7 +150,7 @@
     },
     {
       "label": "SG",
-      "wert": 7
+      "wert": 9
     },
     {
       "label": "PL",
@@ -180,7 +180,7 @@
     },
     {
       "label": "(direkt)",
-      "wert": 66
+      "wert": 68
     },
     {
       "label": "youtube.com",
@@ -234,6 +234,26 @@
     },
     {
       "rang": 2,
+      "aufrufe": 6,
+      "titelEn": "GTA Online Glitches: Why Money Glitches Can Cost You Your Account",
+      "titelDe": "GTA Online Glitches: Warum Money-Glitches dich den Account kosten",
+      "kategorie": "glitches",
+      "spiel": "gta-online",
+      "pubDate": "2026-11-16T16:00:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-online-glitches-ban-risiko/",
+        "datei": "src/content/guides/gta-online-glitches-ban-risiko.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-online-glitches-ban-risk/",
+        "datei": "src/content/en/guides/gta-online-glitches-ban-risk.md",
+        "aufrufe": 6
+      }
+    },
+    {
+      "rang": 3,
       "aufrufe": 5,
       "titelEn": "GTA 6 Vehicles: Cars, Boats, Planes and What You Need to Know",
       "titelDe": "GTA 6 Fahrzeuge: Autos, Boote, Flugzeuge und was du wissen musst",
@@ -249,26 +269,6 @@
       "en": {
         "pfad": "/en/guides/gta-6-vehicles-cars-boats-planes/",
         "datei": "src/content/en/guides/gta-6-vehicles-cars-boats-planes.md",
-        "aufrufe": 5
-      }
-    },
-    {
-      "rang": 3,
-      "aufrufe": 5,
-      "titelEn": "GTA Online Glitches: Why Money Glitches Can Cost You Your Account",
-      "titelDe": "GTA Online Glitches: Warum Money-Glitches dich den Account kosten",
-      "kategorie": "glitches",
-      "spiel": "gta-online",
-      "pubDate": "2026-11-16T16:00:00+01:00",
-      "updatedDate": null,
-      "de": {
-        "pfad": "/guides/gta-online-glitches-ban-risiko/",
-        "datei": "src/content/guides/gta-online-glitches-ban-risiko.md",
-        "aufrufe": 0
-      },
-      "en": {
-        "pfad": "/en/guides/gta-online-glitches-ban-risk/",
-        "datei": "src/content/en/guides/gta-online-glitches-ban-risk.md",
         "aufrufe": 5
       }
     },
@@ -911,6 +911,12 @@
       "sprache": "de"
     },
     {
+      "pfad": "/en/guides/gta-online-glitches-ban-risk/",
+      "aufrufe": 6,
+      "typ": "guide",
+      "sprache": "en"
+    },
+    {
       "pfad": "/en/radio/",
       "aufrufe": 5,
       "typ": "sonstiges",
@@ -918,12 +924,6 @@
     },
     {
       "pfad": "/en/guides/gta-6-vehicles-cars-boats-planes/",
-      "aufrufe": 5,
-      "typ": "guide",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/en/guides/gta-online-glitches-ban-risk/",
       "aufrufe": 5,
       "typ": "guide",
       "sprache": "en"
@@ -1188,6 +1188,12 @@
     },
     {
       "pfad": "/en/news/2026-12-16-gta-5-steam-player-count-after-gta-6-launch/",
+      "aufrufe": 1,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-12-05-gta-6-pc-port-14000-github-repos-taken-down/",
       "aufrufe": 1,
       "typ": "news",
       "sprache": "en"
