@@ -1,15 +1,11 @@
 {
   "hinweis": "Automatisch erzeugt von automation/guide-desk/top-seiten.mjs (lokale Aufgabe palmbandits-newsdesk-lokal, taeglich). Nicht von Hand bearbeiten. Aufrufe = Seitenaufrufe der letzten 30 Tage laut eigenem Zaehler.",
-  "stand": "2026-12-24T19:31:37.825Z",
+  "stand": "2026-12-24T23:34:41.044Z",
   "zeitraumTage": 30,
   "quelle": "Agentic OS /api/analytics, Eintrag palmbandits",
-  "aufrufe30d": 292,
-  "besucher30d": 215,
+  "aufrufe30d": 269,
+  "besucher30d": 199,
   "verlauf": [
-    {
-      "datum": "2026-11-25",
-      "wert": 23
-    },
     {
       "datum": "2026-11-26",
       "wert": 15
@@ -125,16 +121,20 @@
     {
       "datum": "2026-12-24",
       "wert": 2
+    },
+    {
+      "datum": "2026-12-25",
+      "wert": 0
     }
   ],
   "laender": [
     {
       "label": "US",
-      "wert": 86
+      "wert": 84
     },
     {
       "label": "DE",
-      "wert": 21
+      "wert": 18
     },
     {
       "label": "AT",
@@ -145,46 +145,42 @@
       "wert": 14
     },
     {
-      "label": "GB",
-      "wert": 9
-    },
-    {
       "label": "SG",
       "wert": 9
     },
     {
-      "label": "PL",
-      "wert": 6
-    },
-    {
-      "label": "IN",
-      "wert": 5
+      "label": "GB",
+      "wert": 8
     },
     {
       "label": "SE",
       "wert": 5
     },
     {
-      "label": "NL",
+      "label": "PL",
+      "wert": 5
+    },
+    {
+      "label": "FR",
+      "wert": 4
+    },
+    {
+      "label": "RO",
       "wert": 4
     }
   ],
   "referrer": [
     {
       "label": "palmbandits.com",
-      "wert": 136
+      "wert": 126
     },
     {
       "label": "google.com",
-      "wert": 76
+      "wert": 67
     },
     {
       "label": "(direkt)",
-      "wert": 68
-    },
-    {
-      "label": "youtube.com",
-      "wert": 3
+      "wert": 66
     },
     {
       "label": "ecosia.org",
@@ -195,8 +191,8 @@
       "wert": 2
     },
     {
-      "label": "google.es",
-      "wert": 1
+      "label": "youtube.com",
+      "wert": 2
     },
     {
       "label": "duck.ai",
@@ -214,7 +210,7 @@
   "guides": [
     {
       "rang": 1,
-      "aufrufe": 27,
+      "aufrufe": 26,
       "titelEn": "GTA Online Money Guide: Best Ways to Make Money in 2026",
       "titelDe": "GTA Online Geld verdienen: Die besten Methoden 2026",
       "kategorie": "geld",
@@ -229,7 +225,7 @@
       "en": {
         "pfad": "/en/guides/gta-online-make-money/",
         "datei": "src/content/en/guides/gta-online-make-money.md",
-        "aufrufe": 27
+        "aufrufe": 26
       }
     },
     {
@@ -294,26 +290,6 @@
     },
     {
       "rang": 5,
-      "aufrufe": 3,
-      "titelEn": "GTA 6 Map: Leonida and Vice City, Every Region Explained",
-      "titelDe": "GTA 6 Map: Leonida und Vice City, alle Regionen im Überblick",
-      "kategorie": "wissen",
-      "spiel": "gta-6",
-      "pubDate": "2026-11-18T00:30:00+01:00",
-      "updatedDate": null,
-      "de": {
-        "pfad": "/guides/gta-6-map-leonida-vice-city-regionen/",
-        "datei": "src/content/guides/gta-6-map-leonida-vice-city-regionen.md",
-        "aufrufe": 0
-      },
-      "en": {
-        "pfad": "/en/guides/gta-6-map-leonida-vice-city-regions/",
-        "datei": "src/content/en/guides/gta-6-map-leonida-vice-city-regions.md",
-        "aufrufe": 3
-      }
-    },
-    {
-      "rang": 6,
       "aufrufe": 2,
       "titelEn": "How to Keep Stolen Cars in GTA 6: Register and Garage Guide",
       "titelDe": "GTA 6 gestohlene Autos behalten: Registrieren und Garage",
@@ -333,7 +309,7 @@
       }
     },
     {
-      "rang": 7,
+      "rang": 6,
       "aufrufe": 2,
       "titelEn": "GTA 6 Troubleshooting: Fix Crashes, Error Codes and Connection Issues",
       "titelDe": "GTA 6 Fehler beheben: Abstürze, Fehlercodes, Verbindungsprobleme",
@@ -353,7 +329,7 @@
       }
     },
     {
-      "rang": 8,
+      "rang": 7,
       "aufrufe": 2,
       "titelEn": "GTA San Andreas Myths and Easter Eggs: Bigfoot, Ghost Cars and More",
       "titelDe": "GTA San Andreas Mythen und Easter Eggs: Bigfoot, Geisterautos & mehr",
@@ -373,7 +349,7 @@
       }
     },
     {
-      "rang": 9,
+      "rang": 8,
       "aufrufe": 2,
       "titelEn": "GTA 5 Easter Eggs: Secret Locations, UFOs, Ghost and Bigfoot",
       "titelDe": "GTA 5 Easter Eggs: Geheime Orte, UFOs, Geist und Bigfoot",
@@ -393,7 +369,7 @@
       }
     },
     {
-      "rang": 10,
+      "rang": 9,
       "aufrufe": 1,
       "titelEn": "GTA 6 File Size: How Much Storage You Need on PS5 and Xbox",
       "titelDe": "GTA 6 Speicherplatz: So viele GB brauchst du auf PS5 und Xbox",
@@ -413,6 +389,26 @@
       }
     },
     {
+      "rang": 10,
+      "aufrufe": 1,
+      "titelEn": "GTA 6 Map: Leonida and Vice City, Every Region Explained",
+      "titelDe": "GTA 6 Map: Leonida und Vice City, alle Regionen im Überblick",
+      "kategorie": "wissen",
+      "spiel": "gta-6",
+      "pubDate": "2026-11-18T00:30:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-6-map-leonida-vice-city-regionen/",
+        "datei": "src/content/guides/gta-6-map-leonida-vice-city-regionen.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-map-leonida-vice-city-regions/",
+        "datei": "src/content/en/guides/gta-6-map-leonida-vice-city-regions.md",
+        "aufrufe": 1
+      }
+    },
+    {
       "rang": 11,
       "aufrufe": 0,
       "titelEn": "GTA 6 Magazines, Books and Comics: How Many You Need",
@@ -420,7 +416,7 @@
       "kategorie": "fundorte",
       "spiel": "gta-6",
       "pubDate": "2026-12-24T07:02:00+01:00",
-      "updatedDate": null,
+      "updatedDate": "2026-12-25T00:27:00+01:00",
       "de": {
         "pfad": "/guides/gta-6-magazine-buecher-comics-wie-viele/",
         "datei": "src/content/guides/gta-6-magazine-buecher-comics-wie-viele.md",
@@ -440,7 +436,7 @@
       "kategorie": "geld",
       "spiel": "gta-6",
       "pubDate": "2026-12-23T18:58:00+01:00",
-      "updatedDate": null,
+      "updatedDate": "2026-12-25T00:27:00+01:00",
       "de": {
         "pfad": "/guides/gta-6-banktresor-ausrauben-so-geht-es/",
         "datei": "src/content/guides/gta-6-banktresor-ausrauben-so-geht-es.md",
@@ -455,12 +451,12 @@
     {
       "rang": 13,
       "aufrufe": 0,
-      "titelEn": "GTA 6 Collectible Cards: All 18 Sets, Prices and What 100% Needs",
+      "titelEn": "GTA 6 Collectible Cards: All 18 Sets, Prices and 100%",
       "titelDe": "GTA 6 Sammelkarten: Alle 18 Sets, Preise und 100 Prozent",
       "kategorie": "fundorte",
       "spiel": "gta-6",
       "pubDate": "2026-12-23T07:02:00+01:00",
-      "updatedDate": null,
+      "updatedDate": "2026-12-25T00:27:00+01:00",
       "de": {
         "pfad": "/guides/gta-6-sammelkarten-alle-sets-belohnungen/",
         "datei": "src/content/guides/gta-6-sammelkarten-alle-sets-belohnungen.md",
@@ -876,45 +872,45 @@
   "seiten": [
     {
       "pfad": "/en/",
-      "aufrufe": 78,
+      "aufrufe": 75,
       "typ": "start",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/en/news/2026-11-18-gta-6-story-world-spoiler-free-reviews/",
-      "aufrufe": 39,
-      "typ": "news",
       "sprache": "en"
     },
     {
       "pfad": "/",
-      "aufrufe": 38,
+      "aufrufe": 37,
       "typ": "start",
       "sprache": "de"
     },
     {
+      "pfad": "/en/news/2026-11-18-gta-6-story-world-spoiler-free-reviews/",
+      "aufrufe": 30,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
       "pfad": "/en/guides/gta-online-make-money/",
-      "aufrufe": 27,
+      "aufrufe": 26,
       "typ": "guide",
       "sprache": "en"
     },
     {
       "pfad": "/en/games/",
-      "aufrufe": 8,
+      "aufrufe": 7,
       "typ": "sonstiges",
       "sprache": "en"
-    },
-    {
-      "pfad": "/news/2026-11-18-gta-6-story-welt-spoilerfrei-tests/",
-      "aufrufe": 6,
-      "typ": "news",
-      "sprache": "de"
     },
     {
       "pfad": "/en/guides/gta-online-glitches-ban-risk/",
       "aufrufe": 6,
       "typ": "guide",
       "sprache": "en"
+    },
+    {
+      "pfad": "/news/2026-11-18-gta-6-story-welt-spoilerfrei-tests/",
+      "aufrufe": 5,
+      "typ": "news",
+      "sprache": "de"
     },
     {
       "pfad": "/en/radio/",
@@ -926,12 +922,6 @@
       "pfad": "/en/guides/gta-6-vehicles-cars-boats-planes/",
       "aufrufe": 5,
       "typ": "guide",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/en/news/2026-11-18-gta-6-length-according-to-reviews/",
-      "aufrufe": 4,
-      "typ": "news",
       "sprache": "en"
     },
     {
@@ -953,18 +943,6 @@
       "sprache": "en"
     },
     {
-      "pfad": "/en/guides/gta-6-map-leonida-vice-city-regions/",
-      "aufrufe": 3,
-      "typ": "guide",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/shop/",
-      "aufrufe": 3,
-      "typ": "sonstiges",
-      "sprache": "de"
-    },
-    {
       "pfad": "/en/guides/category/glitches/",
       "aufrufe": 3,
       "typ": "guide-kategorie",
@@ -983,15 +961,9 @@
       "sprache": "en"
     },
     {
-      "pfad": "/en/games/gta-4/",
-      "aufrufe": 2,
-      "typ": "sonstiges",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/en/games/gta-5/",
-      "aufrufe": 2,
-      "typ": "sonstiges",
+      "pfad": "/en/news/2026-11-18-gta-6-length-according-to-reviews/",
+      "aufrufe": 3,
+      "typ": "news",
       "sprache": "en"
     },
     {
@@ -1023,6 +995,12 @@
       "aufrufe": 2,
       "typ": "sonstiges",
       "sprache": "en"
+    },
+    {
+      "pfad": "/shop/",
+      "aufrufe": 2,
+      "typ": "sonstiges",
+      "sprache": "de"
     },
     {
       "pfad": "/en/guides/gta-5-secret-locations-easter-eggs/",
@@ -1070,6 +1048,12 @@
       "pfad": "/en/news/2026-11-20-gta-6-20-million-pre-orders-estimate/",
       "aufrufe": 1,
       "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/guides/gta-6-map-leonida-vice-city-regions/",
+      "aufrufe": 1,
+      "typ": "guide",
       "sprache": "en"
     },
     {
@@ -1182,6 +1166,12 @@
     },
     {
       "pfad": "/en/games/gta-san-andreas/",
+      "aufrufe": 1,
+      "typ": "sonstiges",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/games/gta-5/",
       "aufrufe": 1,
       "typ": "sonstiges",
       "sprache": "en"

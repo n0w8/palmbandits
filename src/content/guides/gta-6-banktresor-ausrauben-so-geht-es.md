@@ -2,6 +2,7 @@
 title: "GTA 6 Banktresor ausrauben: Freischalten, Beute, Flucht"
 description: "GTA 6 Banktresor ausrauben: So schaltest du Tresorjobs frei, folgst dem Geldtransporter, welche 8 Banken Tresore haben, bis 205.000 Dollar Beute und Flucht."
 pubDate: 2026-12-23T18:58:00+01:00
+updatedDate: 2026-12-25T00:27:00+01:00
 game: gta-6
 category: geld
 tags: ["GTA 6 Banktresor", "GTA 6 Bank ausrauben", "GTA 6 Geldtransporter", "GTA 6 markierte Scheine", "GTA 6 Maximum Withdrawal"]
@@ -13,57 +14,72 @@ faq:
   - q: "Wie viel Geld bringt ein Banktresor in GTA 6?"
     a: "Große Tresore bringen je nach Bank grob 65.000 bis 205.000 Dollar. Am meisten zahlen die Lombank-Filialen in Downtown und Ocean Beach. Kleine Banken bringen etwa 5.000 bis 45.000 Dollar."
   - q: "Ab wann kannst du Tresore in GTA 6 ausrauben?"
-    a: "Die meisten Guides nennen Yasmanis optionale Mission That's Where the Money Is in Kapitel 4. Dazu brauchst du den Dye Pack Jammer aus der Mission Credit Check in Kapitel 3."
+    a: "Nach Yasmanis optionaler Mission That's Where the Money Is. Sie wird spät in Kapitel 4 verfügbar, sobald du VCIA Takedown abgeschlossen hast."
   - q: "Musst du den Tipp zum Geldtransporter bei Yasmani kaufen?"
-    a: "Nein. Der Tipp kostet 10.000 Dollar und markiert dir einen Transporter. Laut Guides kannst du aber auch einen im Verkehr entdecken oder an einer großen Bank warten und ihm folgen."
+    a: "Nein. Der Tipp kostet 10.000 Dollar und markiert dir einen Transporter. Du kannst aber auch einen im Verkehr entdecken oder an einer großen Bank warten und ihm folgen."
   - q: "Wie viele Tresore brauchst du für Maximum Withdrawal in GTA 6?"
-    a: "Die Trophäe verlangt, dass du fünf Tresore ausraubst und jedes Mal entkommst. Es zählen nur die Tresore der großen Banken, und die Trophäe ist nicht verpassbar."
+    a: "Die Trophäe verlangt fünf Tresore, und du musst jedes Mal entkommen. Für 100 Prozent brauchst du alle acht."
+  - q: "Kannst du denselben Tresor in GTA 6 zweimal ausrauben?"
+    a: "Ja, du brauchst aber jedes Mal eine neue Lieferung per Geldtransporter. Nimm für die Trophäe fünf verschiedene Banken, denn ob Wiederholungen zählen, ist nicht bestätigt."
   - q: "Was sind markierte Scheine in GTA 6?"
-    a: "Markierte Scheine sind das Geld aus Bank-, Payday-Loan- und Geldautomaten-Jobs. Du kannst sie nicht direkt ausgeben, sondern verkaufst sie an einen Hehler. Yasmani in Little Cuba ist die übliche Wahl."
+    a: "Markierte Scheine sind die Beute aus Banken, Payday-Loan-Läden, Geldautomaten und Geldtransportern. Du kannst sie nicht direkt ausgeben, sondern verkaufst sie an einen Hehler. Am besten zahlt Yasmani in Little Cuba."
 sources:
-  - name: "Forbes: GTA 6 Has A Bank Vault That Pays Out More Than Any Other Score"
-    url: "https://www.forbes.com/sites/brianmazique/2026/12/03/gta-6-has-a-bank-vault-that-pays-out-more-than-any-other-score/"
-  - name: "Yahoo Tech: How to Survive the 4-Star Wanted Level After a Bank Heist in GTA 6"
-    url: "https://tech.yahoo.com/gaming/articles/survive-4-star-wanted-level-071313369.html"
-  - name: "PC Gamer: GTA 6 vault, how to open them during big bank jobs"
-    url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/"
-  - name: "GamesRadar: GTA 6 Dye-Pack Jammer, how to unlock"
-    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-dye-pack-jammer-how-to-unlock/"
-  - name: "Game Rant: Where to Get the Dye Pack Jammer in GTA 6"
-    url: "https://gamerant.com/gta-6-dye-pack-jammer-location/"
   - name: "PowerPyx: GTA 6 All Bank Jobs Locations (Bank Vaults)"
     url: "https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/"
+  - name: "PowerPyx: GTA 6 100% Completion Checklist & Guide"
+    url: "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+  - name: "PowerPyx: GTA 6 Trophy Guide & Roadmap"
+    url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vI-trophy-guide-roadmap/"
+  - name: "GTABoom: How to Rob Bank Vaults in GTA 6"
+    url: "https://www.gtaboom.com/how-to-rob-bank-vaults-in-gta-6-and-escape-the-cops-easily-e237"
+  - name: "iGeeksBlog: GTA 6 bank vaults, how to open and rob them"
+    url: "https://www.igeeksblog.com/gta-6-how-to-open-bank-vaults/"
+  - name: "games.gg: GTA 6 bank heists guide"
+    url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-bank-heists-guide-vault-access-clean-getaways/"
+  - name: "Magic Game World: That's Where the Money Is Walkthrough"
+    url: "https://www.magicgameworld.com/gta-6-thats-where-the-money-is-walkthrough-how-to-unlock-bank-vault-robberies/"
+  - name: "Game Rant: Where to Get the Dye Pack Jammer in GTA 6"
+    url: "https://gamerant.com/gta-6-dye-pack-jammer-location/"
+  - name: "The Click: GTA 6 Maximum Withdrawal Trophy"
+    url: "https://www.theclick.gg/gta-6-maximum-withdrawal-trophy/"
+  - name: "GTA 6 Heists: Robbery Trophies"
+    url: "https://www.gta6heists.com/robberies/robbery-trophies"
+  - name: "KeenGamer: GTA 6 All Safe Codes and Locations"
+    url: "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
 bot: true
 author: "Palm Bandits Redaktion"
 ---
 
 **Einen Banktresor in GTA 6 raubst du aus, indem du einem Geldtransporter zu einer der acht großen Banken folgst und hinter dem Wachmann hineingehst, solange der Tresor offen ist.** Bohren, Sprengen oder Knacken gibt es nicht. Ein Tresorjob bringt grob 65.000 bis 205.000 Dollar und gibt dir sofort vier Fahndungssterne.
 
-**Stand: 23. Dezember 2026.** Rockstar hat keinen Tresor-Guide veröffentlicht. Die Angaben unten stammen von Forbes, PC Gamer, Yahoo Tech, GamesRadar, Game Rant und PowerPyx. Wo sie sich widersprechen, sagen wir es.
+**Stand: 25. Dezember 2026.** Banken, Beträge und Freischaltung stammen von PowerPyx, die Einzelheiten zum Ablauf von GTABoom, iGeeksBlog und games.gg.
 
 ## Wie schaltest du Tresorjobs in GTA 6 frei?
 
-Zwei Dinge nennen die Guides immer wieder. Große Tresore öffnen sich nach Yasmanis optionaler Mission "That's Where the Money Is", die spät in Kapitel 4 liegt. Und du brauchst den Dye Pack Jammer, den du in der Mission "Credit Check" in Kapitel 3 bekommst.
+1. **Kapitel 3, Credit Check:** Diese Story-Mission gibt dir den Dye Pack Jammer und öffnet die 14 kleinen Banken.
+2. **Kapitel 4, VCIA Takedown:** Schließ die Mission ab und warte auf Yasmanis Nachricht.
+3. **That's Where the Money Is:** Geh ins Cafe Orquidea in Ocean Beach, warte am Fenster auf den Geldtransporter und folge ihm. Diese optionale Mission führt dich durch deinen ersten Tresor und bringt rund 80.000 Dollar.
 
-Der Jammer wirkt von selbst, du musst ihn nicht ausrüsten. Ohne ihn kann die Beute durch Farbpatronen unbrauchbar werden, und Hehler nehmen sie nicht an, so Guides mit Verweis auf GamesRadar und Game Rant. Credit Check ist eine Story-Mission, du überspringst sie also nicht aus Versehen.
+Danach stehen dir alle acht Tresore offen, auch nach dem Ende der Story. Der Jammer wirkt automatisch, du musst ihn nicht ausrüsten. Er verhindert, dass die Farbpatronen in der Beute losgehen, und erst mit ihm nehmen Hehler markierte Scheine an.
 
-Kleine Banken gehen früher. Sie haben eine Kasse und einen Safe, aber keinen Tresor, und bringen etwa 5.000 bis 45.000 Dollar.
+Kleine Banken haben eine Kasse und einen Safe, aber keinen Tresor, und bringen etwa 5.000 bis 45.000 Dollar. Am meisten holst du bei Lombank in Bayside, der kleinen Lombank in Ocean Beach und der Druthers State Bank: jeweils 15.000 bis 45.000 Dollar.
 
 ## Wie funktioniert die Methode mit dem Geldtransporter?
 
-Die Tresortür öffnet sich nur, während ein Geldtransporter liefert. Nur der Wachmann kann sie öffnen, du musst also im richtigen Moment da sein. So läuft es ab:
+Die Tresortür öffnet sich nur, während ein Geldtransporter liefert. Der Wachmann trägt einen Koffer hinein und schließt für dich auf.
 
-1. Finde einen Geldtransporter. Achte auf den Verkehr, warte an einer großen Bank oder kaufe einen Tipp.
-2. Folge ihm unauffällig. Bemerkt dich der Fahrer, hält er womöglich nicht an der Bank.
-3. Parkt er an einer großen Bank, geh direkt hinter dem Wachmann hinein.
-4. Nimm die Beute, solange der Tresor offen steht. Der Wachmann bleibt nicht lange.
-5. Hau ab und schüttle die Polizei ab.
+1. **Transporter finden.** Sie sind grün-weiß und tragen das Logo von Gruppe 6. Such in Downtown und Ocean Beach, warte an einer großen Bank oder kauf einen Tipp.
+2. **Abstand halten.** Rückst du dem Transporter zu nah oder verschreckst den Wachmann, bleibt der Tresor womöglich zu.
+3. **Auf den Koffer achten.** Parkt der Transporter an einer großen Bank, lass den Wachmann zuerst hineingehen und folge ihm. Bei manchen Banken kommst du mit der Snap Gun durch die Hintertür.
+4. **Zuerst den Safe im Büro öffnen,** falls du ihn mitnehmen willst. Beim Betreten des Tresors geht der Alarm los.
+5. **Den Wachmann ausschalten,** sobald der Tresor offen ist, und die markierten Scheine einpacken. Mit dem Fokus findest du danach Schließfächer, die du für weiteres Geld und Schmuck aufbrechen kannst.
+6. **Last verteilen.** Jede Figur trägt zwei Taschen. Füll deine, gib eine an den Partner ab und pack weiter ein.
 
-Den Tipp verkauft Yasmani in Little Cuba für 10.000 Dollar. Er markiert dir einen Transporter. Ob du ihn brauchst, sehen die Guides unterschiedlich, mehrere sagen, du kannst einfach jedem Transporter folgen, den du siehst. Ist die Tipp-Option ausgegraut, erledige zuerst mehr von Yasmanis Jobs.
+Yasmanis Tipp kostet 10.000 Dollar und setzt einen Transporter auf deine Karte. Es gibt ihn erst, wenn du zwei Payday-Loan-Läden für Yasmani ausgeraubt hast. Laut GTABoom dauert es bis zum nächsten Tipp 24 Stunden Spielzeit, die du verschlafen kannst.
 
 ## Welche Banken haben Tresore und was zahlen sie?
 
-Die meisten Guides zählen acht große Banktresore. PowerPyx und andere führen sie so auf. Die Beträge sind Spannen, keine festen Auszahlungen.
+Acht der 22 Banken haben einen Tresor, die Hälfte davon liegt in Ocean Beach. Die Beträge sind Spannen, keine festen Auszahlungen.
 
 | Bank | Gebiet | Gemeldete Beute |
 | --- | --- | --- |
@@ -76,42 +92,35 @@ Die meisten Guides zählen acht große Banktresore. PowerPyx und andere führen 
 | Fleeca | Tequesta | 65.000 bis 110.000 $ |
 | Fleeca | VCIA (Flughafen) | 100.000 bis 150.000 $ |
 
-Forbes nennt die beiden Top-Lombank-Filialen in Downtown und Ocean Beach den bislang besten Coup im Spiel. Ein Spielerbericht sah 217.600 Dollar aus dem Downtown-Tresor, das ist aber ein einzelner Durchlauf und keine bestätigte Obergrenze.
+Rechne mit weniger als dem Höchstwert, wenn du nicht jedes Fach leerst. GTABoom dokumentiert einen Lauf mit 117.750 Dollar: 106.200 in markierten Scheinen und 11.550 in Schmuck.
+
+## Kannst du Safe oder Tresor mit einem Code öffnen?
+
+Ein Code hilft nur beim Safe im Büro. Für den Tresor gibt es keinen. Die Safe-Codes in Banken sind zufällig und können beim nächsten Besuch anders lauten, auf eine Zahl aus einer Liste ist also kein Verlass. Durchsuch den Computer im Büro und die Notizen daneben oder hol dir den Code vom Personal. Sprengstoff öffnet den Safe auch, beschädigt aber die Beute darin.
 
 ## Was sind markierte Scheine und wie machst du sie zu Geld?
 
-Banktresore zahlen in markierten Scheinen aus. Du kannst sie nicht direkt ausgeben. Trag sie in einer Beutetasche oder im Kofferraum und verkaufe sie an einen Hehler. Die Guides nennen Yasmani in Little Cuba als besten Abnehmer. Frühe Hehler zahlen sehr wenig.
+Banktresore zahlen vor allem in markierten Scheinen aus. Ausgeben kannst du sie nicht, du musst sie an einen Hehler verkaufen. Yasmani in Little Cuba zahlt am besten, Tyrone in La Perle mittelmäßig. Bring die Taschen selbst vorbei: Verkauft dein Partner für dich, gibt es weniger.
 
-Die Trophäe Dime on the Dollar verlangt insgesamt 250.000 Dollar an markierten Scheinen, die du an Hehler verkauft hast. Zwei saubere Tresorläufe könnten weit reichen, das ist aber nur die Schätzung eines Guides.
+Die Bronze-Trophäe Dime on the Dollar verlangt insgesamt 250.000 Dollar aus solchen Verkäufen. Gezählt wird über alle Raubzüge hinweg.
 
 ## Wie entkommst du dem Vier-Sterne-Fahndungslevel?
 
-Die meisten Quellen sagen, ein Tresorjob löst sofort vier Sterne aus. Plane die Flucht also vor dem Betreten:
+Ein Tresorraub bringt dir sofort vier Sterne. Plane die Flucht also vor dem Betreten:
 
-- Parke das Fluchtauto nah am Ausgang und in Fahrtrichtung.
-- Nimm zuerst Kasse und Safe, wenn du etwas mehr Zeit willst, wie ein Guide rät.
-- Schieße Kameras früh aus, wenn du leiser hinein willst.
-- Kenne deine Route, bevor du losgehst. Unser [Fahndungssystem-Guide](/guides/gta-6-fahndungssystem-polizei-erklaert/) zeigt, wie du die Polizei abschüttelst.
+- Trag eine Maske und park das Fluchtauto nah am Ausgang, aber außer Sicht.
+- Schick deinen Partner mit "Distract the Law" los. Laut GTABoom sinkt die Fahndung dadurch um einen Stern.
+- Verschwinde aus dem Blickfeld, wechsle am Kofferraum das Outfit und steck die Waffe weg. Die Polizei achtet auf Gesicht, Kleidung, Waffe und Fahrzeug.
+- Wechsle das Auto. Gut eignet sich ein zweiter Wagen in einem Parkhaus nahe der Bank.
+- Verlass das Suchgebiet und bleib eine Weile weg. Die Gegend kann auch nach der Verfolgung noch heiß sein.
 
-Ein Videobericht beschreibt einen langsameren Anstieg, von zwei Sternen am Safe bis vier an den Schließfächern. Geh vorsichtshalber von sofort vier Sternen aus.
+Auf Kameras zu schießen lohnt sich kaum, denn Aufnahmen in der Cloud lassen sich nicht zerstören. Mehr dazu steht in unserem [Fahndungssystem-Guide](/guides/gta-6-fahndungssystem-polizei-erklaert/).
 
-## Welche Trophäe gehört zu den Banktresoren?
+## Wie viele Tresore brauchst du für die Trophäe und für 100 Prozent?
 
-Maximum Withdrawal verlangt, dass du fünf Tresore ausraubst und jedes Mal entkommst. Sie ist Silber auf PS5 und 40G auf Xbox. Es zählen nur die Tresore der großen Banken, und ein Raub zählt nicht, wenn du gefasst wirst oder stirbst. Die Trophäe ist nicht verpassbar, du kannst sie nach der Story holen. Weitere Trophäen findest du in unserem [Trophäen-Guide](/guides/gta-6-trophaeen-platin-guide/).
+**Fünf für die Trophäe, alle acht für 100 Prozent.** Maximum Withdrawal ist Silber auf PS5 und 40G auf Xbox, und ein Raub zählt nur, wenn du entkommst. Wirst du gefasst oder stirbst, war der Lauf umsonst. Denselben Tresor kannst du noch einmal ausrauben. Ob Wiederholungen für die Trophäe zählen, ist nicht bestätigt, nimm also fünf verschiedene Banken.
 
-## Tipps und typische Fehler
-
-- Such keine Safe-Codes im Netz. Laut Quellen ändern sich die Codes bei jedem Raub. Suche nach Zetteln, Bildschirmen oder E-Mails in der Bank.
-- Raub keinen Tresor aus, bevor du den Jammer hast, sonst kann die Beute unbrauchbar werden.
-- Fahr dem Transporter nicht zu dicht hinterher. Bemerkt dich der Fahrer, bleibt der Halt womöglich aus.
-- Schleppe markierte Scheine nicht lange mit. Verkaufe sie nach jedem Job.
-
-## Was noch unklar ist
-
-- **Der Freischaltpunkt.** Die meisten Guides nennen Kapitel 4 und That's Where the Money Is. Ein Guide sagt, du musst zusätzlich eine große Heist-Mission abschließen, ein anderer setzt den ersten Tresorjob in Kapitel 5.
-- **Die genauen Auszahlungen.** Die Spannen weichen je nach Guide etwas ab, vor allem bei Tequesta und am Flughafen.
-- **Hehler-Raten.** Ein Guide stuft Yasmani als hoch und Tyrone als mittel ein, ein anderer sagt, markierte Scheine zahlen überall sehr wenig.
-- **Maximum Withdrawal.** Spieler berichten, dass fünf Raube an nur drei Banken nicht zählten. Fünf verschiedene Tresore sind wohl sicherer. Bestätigt ist das nicht.
+Die 100-Prozent-Checkliste verlangt außerdem alle 22 Bankjobs. Eine große Bank ist erst erledigt, wenn du Tresor, Kasse und Safe geleert hast. Unter Karte > Robberies > Bank Jobs sind fertige Banken hellgrün und offene dunkelgrün. Weitere Trophäen findest du in unserem [Trophäen-Guide](/guides/gta-6-trophaeen-platin-guide/).
 
 ## Weiterlesen
 

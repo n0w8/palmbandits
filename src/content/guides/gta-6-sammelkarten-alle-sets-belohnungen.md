@@ -2,6 +2,7 @@
 title: "GTA 6 Sammelkarten: Alle 18 Sets, Preise und 100 Prozent"
 description: "GTA 6 Sammelkarten erklärt: 18 Sets, 480 Karten, wo du sie findest, was sie beim Pfandleiher bringen und wie viele Sets du für 100 Prozent brauchst."
 pubDate: 2026-12-23T07:02:00+01:00
+updatedDate: 2026-12-25T00:27:00+01:00
 game: gta-6
 category: fundorte
 tags: ["GTA 6 Sammelkarten", "GTA 6 Kartensets", "GTA 6 Sammelobjekte", "GTA 6 100 Prozent", "GTA 6 Karten verkaufen"]
@@ -9,41 +10,55 @@ difficulty: mittel
 featured: false
 faq:
   - q: "Wie viele Sammelkarten gibt es in GTA 6?"
-    a: "PowerPyx und GameSpot zählen 18 Sets mit insgesamt 480 verschiedenen Karten. Ein Set hat zwischen 12 und 36 Karten, und jede Farbvariante einer Karte zählt als eigene Karte."
+    a: "Es gibt 18 Sets mit insgesamt 480 verschiedenen Karten. Ein Set hat zwischen 12 und 36 Karten, und jede Farbvariante einer Karte zählt als eigene Karte."
   - q: "Wie viele Kartensets brauchst du für 100 Prozent in GTA 6?"
-    a: "Die 100-Prozent-Checkliste verlangt laut PowerPyx und Game Rant 15 der 18 Sets. Die Trophäe Don't Touch My Deck braucht nur 3 vollständige Sets."
+    a: "Die 100-Prozent-Checkliste verlangt 15 der 18 Sets, also mindestens 372 Karten. Die Trophäe Don't Touch My Deck braucht nur 3 vollständige Sets."
   - q: "Sollte man Sammelkarten in GTA 6 verkaufen?"
-    a: "Sportskeeda sagt ja, denn ein Verkauf entfernt die Karte nicht aus deiner Sammlung. Pfandleiher zahlen je nach Seltenheit etwa 20 Dollar bis über 1.000 Dollar."
+    a: "Ja, wenn du Geld brauchst. Eine verkaufte Karte fehlt in der Box in deinem Unterschlupf, zählt im Fortschrittsmenü aber weiter. Die meisten Standardkarten bringen 20 Dollar, seltene mehrere Tausend."
   - q: "Wo findet man Sammelkarten in GTA 6?"
     a: "Karten liegen in allen fünf Countys von Leonida: an öffentlichen Orten, in Privathäusern, in ausraubbaren Läden und in Missionen. Drinnen liegen sie auf Flächen oder hängen an Wänden, draußen stecken sie meist in gelben Telefonzellen oder Werkzeugkisten."
   - q: "Wie verfolgst du deinen Kartenfortschritt in GTA 6?"
     a: "Öffne die Karte, geh auf Fortschritt, dann Sammlungen, dann Sammelkarten. Der Fokusmodus zeigt außerdem ein gelbes Kartensymbol, wenn eine Karte in Reichweite ist."
   - q: "Kann man Sammelkarten in GTA 6 kaufen?"
-    a: "Nein. Laut Guides gibt es Karten nur als Fund in der Spielwelt. Die Menge ist also begrenzt und lässt sich nicht durch Käufe erweitern."
+    a: "Nein. Kartenpäckchen gibt es im Spiel nicht, du findest Karten nur in der Spielwelt."
+  - q: "Kann man Sammelkarten in GTA 6 verpassen?"
+    a: "Die Vicki-Karte im Starlet Motel ist nach Kapitel 2 weg, Game Rant nennt aber ein zweites Exemplar auf einem Dach in Southside. Laut PowerPyx ist nichts verpassbar, was du für 100 Prozent brauchst."
 sources:
   - name: "PowerPyx: GTA 6 All Collectible Card Sets Locations"
     url: "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/"
   - name: "PowerPyx: GTA 6 100% Completion Checklist & Guide"
     url: "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
-  - name: "GameSpot: All GTA 6 Collectible Cards In Mariana County"
-    url: "https://www.gamespot.com/articles/gta-6-collectible-cards-mariana-county/"
+  - name: "PowerPyx: GTA 6 Trophy Guide & Roadmap"
+    url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vI-trophy-guide-roadmap/"
+  - name: "PowerPyx: GTA 6 Delights Dancers Collectible Card Set Locations"
+    url: "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/"
   - name: "Game Rant: Collectible Cards in GTA 6, what they do and where to sell them"
     url: "https://gamerant.com/gta-6-what-do-collectible-cards-how-sell-where/"
-  - name: "Sportskeeda: Should you sell collectible cards in GTA 6?"
-    url: "https://www.sportskeeda.com/esports/should-sell-collectible-cards-gta-6"
-  - name: "Game Rant: GTA 6 100% Completion Checklist Guide"
-    url: "https://gamerant.com/gta-6-100-percent-checklist/"
+  - name: "Game Rant: All Delights Dancers Cards Locations in GTA 6"
+    url: "https://gamerant.com/gta-6-all-delights-dancers-cards-locations/"
+  - name: "KeenGamer: All Collectible Cards in GTA 6, Locations, Sets, Prices and Rewards"
+    url: "https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/"
+  - name: "AllThings.How: GTA 6, Should You Sell Collectible Cards?"
+    url: "https://allthings.how/gta-6-should-you-sell-collectible-cards/"
+  - name: "Red Bull: GTA 6 Collectible Card Sets"
+    url: "https://www.redbull.com/gb-en/gta-6-collectible-card-sets"
+  - name: "Gfinity: GTA 6 All Collectible Cards Guide"
+    url: "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+  - name: "Beebom: GTA 6 Chapter 2 Missables"
+    url: "https://beebom.com/gta-6-chapter-2-missables-items/"
+  - name: "Dexerto: Rockstar is turning GTA 6's in-game trading cards into real collectibles"
+    url: "https://www.dexerto.com/gta/rockstar-is-turning-gta-6s-in-game-trading-cards-into-real-collectibles-3431102/"
 bot: true
 author: "Palm Bandits Redaktion"
 ---
 
 **GTA 6 hat 18 Sammelkarten-Sets mit insgesamt 480 Karten, und für die 100-Prozent-Checkliste brauchst du 15 vollständige Sets.** Karten gibt es nur als Fund in der Spielwelt, du kannst sie bei jedem Pfandleiher verkaufen, ohne Fortschritt zu verlieren, und eine eigene Trophäe verlangt nur 3 Sets.
 
-**Stand: 23. Dezember 2026.** Rockstar hat keine offizielle Kartenliste veröffentlicht. Die Zahlen unten stammen von PowerPyx, GameSpot, Game Rant und Sportskeeda. Wo sie sich widersprechen, sagen wir es.
+**Stand: 25. Dezember 2026.** Setgrößen und Anforderungen stammen von PowerPyx, die Preise vor allem von KeenGamer und Game Rant.
 
 ## Wie viele Sammelkarten gibt es in GTA 6?
 
-PowerPyx zählt 18 Sets und 480 verschiedene Karten, GameSpot nennt in seinen County-Guides dieselben Summen. Die Sets sind unterschiedlich groß. So sieht die Aufteilung bei PowerPyx aus:
+Die 480 Karten verteilen sich ungleich: Das kleinste Set hat 12, die fünf größten haben je 36.
 
 | Set | Karten |
 | --- | --- |
@@ -75,56 +90,60 @@ Es gibt zwei Schwellen, die man leicht durcheinanderbringt:
 - **Don't Touch My Deck (Trophäe):** schließe beliebige 3 Sets ab.
 - **100-Prozent-Checkliste:** mindestens 15 der 18 Sets, du darfst also 3 auslassen.
 
-Ein Guide nennt Backyard Wrestling (12 Karten), Delights Dancers (18) und Vice City Flamingos (24) als günstigsten Weg zur Trophäe, weil das die kleinsten Sets der Liste sind. Für die Checkliste sind die fünf Sets mit 36 Karten der größte Zeitfresser. Wenn du Aufwand sparen willst, lässt du am besten diese aus.
+Der kürzeste Weg zur Trophäe sind 54 Karten: Backyard Wrestling (12), Delights Dancers (18) und ein beliebiges Set mit 24. Für die Checkliste lässt du am besten drei der fünf Sets mit 36 Karten aus. Dann brauchst du 372 statt 480 Karten.
 
-Doppelte Karten helfen nicht. Laut PowerPyx zählt jede Farbvariante einer Karte als eigene Karte im Set. Du brauchst also jede Variante, nicht mehrere Exemplare derselben.
+Doppelte Karten helfen nicht. Jede Farbvariante zählt als eigene Karte im Set. Du brauchst also jede Variante, nicht mehrere Exemplare derselben.
 
 ## Wo findest du Sammelkarten?
 
-Laut GameSpot sind die Karten über alle fünf Countys von Leonida verteilt. Du findest sie an öffentlichen Orten, in Privathäusern, in Läden, die du ausrauben kannst, und in Missionen.
+Die Karten sind über alle fünf Countys von Leonida verteilt. Du findest sie an öffentlichen Orten, in Privathäusern, in Läden, die du ausrauben kannst, und in Missionen.
 
 - **Drinnen:** Karten liegen meist auf Flächen wie Regalen und Schreibtischen oder kleben an Wänden.
 - **Draußen:** schau in gelbe Telefonzellen an Wänden und in Werkzeugkisten.
 - **Fokusmodus:** Ein gelbes Kartensymbol erscheint, wenn eine Karte in Reichweite ist. Nutze den Fokusmodus also in jedem neuen Raum.
 - **Verschlossene Türen:** Manche Gebäude kannst du erst aufbrechen, nachdem du die Mission Yasmani's Jewelry Jobs aus Kapitel 3 abgeschlossen hast. Einige Karten müssen deshalb warten.
+- **Safes:** Ein paar Karten liegen in Safes. Such den Code in der Nähe, denn beim Aufsprengen kann die Karte Schaden nehmen.
 
-Kaufen kannst du Karten nicht. Anders als in Red Dead Redemption 2 gibt es sie laut den Guides nur als Fund, die Menge ist also fest.
-
-Für genaue Fundorte hat GameSpot einen Guide pro County (Mariana, Lummox, Kelly, Leonard und Vice-Dale mit Vice City), und PowerPyx hat eine Seite pro Set. Dort schlägst du einzelne fehlende Karten nach.
+Kaufen kannst du Karten nicht, auch Päckchen gibt es nicht. Für die genaue Stelle einer einzelnen fehlenden Karte hat PowerPyx [eine Seite pro Set](https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/).
 
 ## Wie verfolgst du deinen Fortschritt?
 
-Öffne die Karte, geh auf Fortschritt, dann Sammlungen, dann Sammelkarten. Dort siehst du, welche Sets fertig sind und welche Karten fehlen. Wirf vor einer langen Suche einen Blick darauf.
+Öffne die Karte, geh auf Fortschritt, dann Sammlungen, dann Sammelkarten. Dort sind die Karten je Set durchnummeriert. PowerPyx nutzt dieselben Nummern, so ordnest du jede Lücke ihrem Fundort zu.
 
 ## Sollst du Sammelkarten verkaufen?
 
-Meistens ja. Sportskeeda weist darauf hin, dass ein Verkauf deinen Sammlungsfortschritt nicht zurücksetzt, und PowerPyx sagt, verkaufte Karten bleiben in der Sammlungsliste. Jeder Pfandleiher in Leonida kauft sie an.
+Ja, wenn du das Geld brauchst. Eine verkaufte Karte verschwindet aus der Sammelbox in deinem Unterschlupf, bleibt aber im Fortschrittsmenü erfasst und zählt weiter fürs Set. Pfandleiher kaufen sie an, zum Beispiel Down Town Pawn oder Avery Pawn in Port Gellhorn. Auf der Karte findest du die Läden unter Exploration > Collectors.
 
-Der Preis hängt von der Seltenheit ab:
+Was eine Karte bringt, hängt von der Figur ebenso ab wie von der Farbe:
 
-| Was | Berichteter Wert |
-| --- | --- |
-| Billigste Karten | ab etwa 20 Dollar (Marquise Bernard) |
-| Nine1Nine-Dancers-Set | von 100 Dollar für Rosa bis 650 Dollar für Gold |
-| Karte Leroy Rook (nördlich von Key Lento) | etwa 6.000 Dollar |
-| Wertvollste Karten insgesamt | über 1.000 Dollar laut PowerPyx |
+| Karte | Variante | Berichteter Preis |
+| --- | --- | --- |
+| Marquise Bernard (Los Santos Panic) | Standard | 20 $ |
+| Aimie (Nine1Nine) | Rosa | 100 $ |
+| Georgia (Nine1Nine) | Lila | 175 $ |
+| Jesenia (Nine1Nine) | Silber | 350 $ |
+| Monali$a (Jack of Hearts) | Gold | 650 $ |
+| Mateo Caballero (Vice City Flamingos) | Gold | 2.700 $ |
+| Noah Marcus (Liberty City Penetrators) | Gold | 3.150 $ |
+| Leroy Rook (Vice City Narcos) | Bronze | 4.800 $ |
 
-Sportskeeda nennt fünf Seltenheitsstufen: Standard, Teal, Dusky Pink, Silber und Gold. Auf den Nine1Nine- und Jack-of-Hearts-Seiten von Game Rant stehen dagegen sechs Farben (Rosa, Rot, Lila, Bronze, Silber und Gold). Die Stufen scheinen also je nach Set zu variieren. Höhere Stufen zahlen mehr.
+Game Rant meldet etwa 6.000 Dollar für eine Leroy-Rook-Karte nördlich von Key Lento, nennt die Variante aber nicht. Gold ist nicht automatisch am teuersten: Leroy Rook in Bronze schlägt die Goldkarten in dieser Tabelle.
 
-## Tipps und typische Fehler
+## Kann man Karten verpassen?
 
-- **Horte nicht.** Da der Verkauf deinen Fortschritt behält, verkaufst du Karten am besten sofort und nutzt das Geld.
-- **Prüfe nach dem Verkauf die Sammlungsseite.** Die Karte sollte weiter als gefunden erscheinen. Falls nicht, hör auf zu verkaufen und melde es dem Rockstar-Support.
-- **Gib Türen Zeit.** Geht ein Raum nicht auf, komm nach der Juwelier-Mission aus Kapitel 3 zurück.
-- **Achte auf Kapitel 2.** Game Rant führt Bücher und Karten im Motel als Dinge auf, die du vor dem Umzug mitnehmen solltest. Guides berichten, dass Sammelobjekte nach einer Story-Grenze an neuen Orten wieder auftauchen, nichts geht also dauerhaft verloren, aber es kann einen zweiten Weg bedeuten. Mehr dazu in unserem [Guide zu verpassbaren Inhalten](/guides/gta-6-verpassbare-inhalte-point-of-no-return/).
-- **Jag nicht allem hinterher.** Die Checkliste will nur 15 von 18 Sets, nimm also zuerst die nächstgelegenen.
+Einzelne Exemplare schon. Laut PowerPyx geht nichts dauerhaft verloren, was für die 100 Prozent zählt. Drei Karten im Starlet Motel holst du trotzdem am bequemsten, bevor du Checking Out startest, die letzte Mission von Kapitel 2:
 
-## Was noch unklar ist
+- **Vicki (Delights Dancers):** neben der Toilette im Bad des Motelbüros. Game Rant nennt ein zweites Exemplar neben einem blauen Stuhl auf dem höchsten Dach eines Hauses in Southside, südlich vom VCIA.
+- **Victor Maravilla (Los Santos Corkers):** am Kühlschrank im Gemeinschaftsraum. PowerPyx führt die Karte auf einer Bank vor den Toiletten in Ambrosia.
+- **Bryson Powers (Vice City Narcos):** auf der Waschmaschine in der Waschküche.
 
-- **Genaue Setnamen und Zahlen.** Die Corkers-Zahl weicht zwischen den Medien ab, und mindestens eine Liste schreibt Narcos falsch.
-- **Seltenheitsnamen.** Die Quellen nennen fünf oder sechs Farbstufen, eine vollständige Liste je Set haben wir nicht gesehen.
-- **Die Trophäenliste.** Ein Guide behauptet, drei Karten in jedem der fünf Countys schalten einen Erfolg frei. Das passt nicht zu den 3 oder 15 Sets der anderen Guides, prüfe also die Trophäenliste im Spiel.
-- **Echte Karten.** Dexerto und Game Rant berichten, dass Rockstar die Spielkarten als echte Sammelkarten herausbringt. Das ist unabhängig von den Karten im Spiel und ändert nichts an diesem Guide.
+Bei der Jason-Karte aus dem Delights-Set ist es umgekehrt. Sie taucht erst nach der Mission Afternoon Delight auf, in Kapitel 3, neben den Waschbecken im Bad des Clubs. Weitere Grenzen stehen in unserem [Guide zu verpassbaren Inhalten](/guides/gta-6-verpassbare-inhalte-point-of-no-return/).
+
+## Gibt es eine Belohnung für volle Sets?
+
+Drei Sets bringen die Silber-Trophäe Don't Touch My Deck, 15 Sets zählen für A Long Road, die Gold-Trophäe für 100 Prozent. Manche Guides erwähnen einen Erfolg für drei Karten in jedem County. Im Trophäen-Guide von PowerPyx gibt es keinen solchen Eintrag.
+
+Die gedruckten Karten sind ein eigenes Produkt: Panini hat die GTA VI: Sports Trading Card Collection für Dezember 2026 angekündigt. Auf deine Sets im Spiel hat sie keinen Einfluss.
 
 ## Weiterlesen
 
