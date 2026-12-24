@@ -228,8 +228,9 @@
       ],
       "kategorie": "tipps",
       "spiel": "gta-6",
-      "status": "offen",
-      "hinzugefuegt": "2026-12-19"
+      "status": "zurueckgestellt",
+      "hinzugefuegt": "2026-12-19",
+      "grund": "Schon durch Missables- und Speichern-Guide abgedeckt, Kapitel 4 Quellen widerspruechlich (2026-12-24)"
     },
     {
       "keywordEn": "how to fast travel in GTA 6",
@@ -364,8 +365,11 @@
       ],
       "kategorie": "fundorte",
       "spiel": "gta-6",
-      "status": "offen",
-      "hinzugefuegt": "2026-12-23"
+      "status": "erledigt",
+      "hinzugefuegt": "2026-12-23",
+      "slugEn": "gta-6-magazines-books-comics-how-many",
+      "slugDe": "gta-6-magazine-buecher-comics-wie-viele",
+      "datum": "2026-12-24"
     },
     {
       "keywordEn": "GTA 6 how to rob bank vaults",
