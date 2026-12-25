@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:29:10.301Z",
+  "updated": "2026-12-25T00:06:30.591Z",
   "pins": [
     {
       "id": "guide-gta-online-geld-verdienen",
@@ -367,19 +367,19 @@
       "type": "guide",
       "board": "guides",
       "title": "GTA 6 Magazine, Bücher und Comics: Wie viele du brauchst",
-      "description": "GTA 6 Magazine, Bücher und Comics: So viele gibt es, so viele zählen für 100 Prozent, was Book Swaps sind und was du in Kapitel 1 früh mitnehmen solltest. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
+      "description": "In GTA 6 gibt es 27 Magazine, Bücher und Comics plus 7 Book Swaps, 30 brauchst du für 100 Prozent. Alle Fundorte, auch für verpasste Exemplare. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
       "link": "https://palmbandits.com/guides/gta-6-magazine-buecher-comics-wie-viele/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-magazine-buecher-comics-wie-viele",
       "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 Magazine, Bücher und Comics\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
       "design": {
         "type": "guide",
         "headline": "GTA 6 Magazine, Bücher und Comics",
-        "text": "GTA 6 Magazine, Bücher und Comics: So viele gibt es, so viele zählen für 100 Prozent, was Book Swaps sind und was du in Kapitel 1 früh mitnehmen solltest.",
+        "text": "In GTA 6 gibt es 27 Magazine, Bücher und Comics plus 7 Book Swaps, 30 brauchst du für 100 Prozent. Alle Fundorte, auch für verpasste Exemplare.",
         "bullets": [
           "Wie viele Magazine, Bücher und Comics gibt es in GTA 6?",
           "Wie viele brauchst du für 100 Prozent?",
+          "Wo liegen alle 27 Magazine, Bücher und Comics?",
           "Was sind Book Swaps und wie funktionieren sie?",
-          "Welche Magazine und Bücher kannst du verpassen?",
-          "Gibt es für Magazine und Bücher eine Belohnung?"
+          "Welche Magazine und Bücher kannst du verpassen?"
         ],
         "gameName": "GTA 6",
         "difficulty": "Leicht",
@@ -415,19 +415,19 @@
       "type": "tips",
       "board": "tipps",
       "title": "GTA 6 Magazine, Bücher und Comics: 6 versteckte Orte auf einen Blick",
-      "description": "6 versteckte Orte für GTA 6 kompakt zusammengefasst: Wie viele Magazine, Bücher und Comics gibt es in GTA 6?, Wie viele brauchst du für 100 Prozent?, Was sind Book Swaps und wie funktionieren sie? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
+      "description": "6 versteckte Orte für GTA 6 kompakt zusammengefasst: Wie viele Magazine, Bücher und Comics gibt es in GTA 6?, Wie viele brauchst du für 100 Prozent?, Wo liegen alle 27 Magazine, Bücher und Comics? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
       "link": "https://palmbandits.com/guides/gta-6-magazine-buecher-comics-wie-viele/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-magazine-buecher-comics-wie-viele",
-      "altText": "Liste mit 6 versteckte Orte für GTA 6: Wie viele Magazine, Bücher und Comics gibt es in GTA 6?, Wie viele brauchst du für 100 Prozent?, Was sind Book Swaps und wie funktionieren sie?, Welche Magazine und Bücher kannst du verpassen?, Gibt es für Magazine und Bücher eine Belohnung?, Tipps und typische Fehler.",
+      "altText": "Liste mit 6 versteckte Orte für GTA 6: Wie viele Magazine, Bücher und Comics gibt es in GTA 6?, Wie viele brauchst du für 100 Prozent?, Wo liegen alle 27 Magazine, Bücher und Comics?, Was sind Book Swaps und wie funktionieren sie?, Welche Magazine und Bücher kannst du verpassen?, Gibt es für Magazine und Bücher eine Belohnung?.",
       "design": {
         "type": "tips",
         "headline": "GTA 6 Magazine, Bücher und Comics",
         "bullets": [
           "Wie viele Magazine, Bücher und Comics gibt es in GTA 6?",
           "Wie viele brauchst du für 100 Prozent?",
+          "Wo liegen alle 27 Magazine, Bücher und Comics?",
           "Was sind Book Swaps und wie funktionieren sie?",
           "Welche Magazine und Bücher kannst du verpassen?",
-          "Gibt es für Magazine und Bücher eine Belohnung?",
-          "Tipps und typische Fehler"
+          "Gibt es für Magazine und Bücher eine Belohnung?"
         ],
         "count": 6,
         "word": "ORTE",
@@ -474,8 +474,8 @@
           "Wie schaltest du Tresorjobs in GTA 6 frei?",
           "Wie funktioniert die Methode mit dem Geldtransporter?",
           "Welche Banken haben Tresore und was zahlen sie?",
-          "Was sind markierte Scheine und wie machst du sie zu Geld?",
-          "Wie entkommst du dem Vier-Sterne-Fahndungslevel?"
+          "Kannst du Safe oder Tresor mit einem Code öffnen?",
+          "Was sind markierte Scheine und wie machst du sie zu Geld?"
         ],
         "gameName": "GTA 6",
         "difficulty": "Mittel",
@@ -513,7 +513,7 @@
       "title": "GTA 6 Banktresor ausrauben: 6 Geld-Tipps auf einen Blick",
       "description": "6 Geld-Tipps für GTA 6 kompakt zusammengefasst: Wie schaltest du Tresorjobs in GTA 6 frei?, Wie funktioniert die Methode mit dem Geldtransporter?, Welche Banken haben Tresore und was zahlen sie? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
       "link": "https://palmbandits.com/guides/gta-6-banktresor-ausrauben-so-geht-es/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-banktresor-ausrauben-so-geht-es",
-      "altText": "Liste mit 6 Geld-Tipps für GTA 6: Wie schaltest du Tresorjobs in GTA 6 frei?, Wie funktioniert die Methode mit dem Geldtransporter?, Welche Banken haben Tresore und was zahlen sie?, Was sind markierte Scheine und wie machst du sie zu Geld?, Wie entkommst du dem Vier-Sterne-Fahndungslevel?, Welche Trophäe gehört zu den Banktresoren?.",
+      "altText": "Liste mit 6 Geld-Tipps für GTA 6: Wie schaltest du Tresorjobs in GTA 6 frei?, Wie funktioniert die Methode mit dem Geldtransporter?, Welche Banken haben Tresore und was zahlen sie?, Kannst du Safe oder Tresor mit einem Code öffnen?, Was sind markierte Scheine und wie machst du sie zu Geld?, Wie entkommst du dem Vier-Sterne-Fahndungslevel?.",
       "design": {
         "type": "tips",
         "headline": "GTA 6 Banktresor ausrauben",
@@ -521,9 +521,9 @@
           "Wie schaltest du Tresorjobs in GTA 6 frei?",
           "Wie funktioniert die Methode mit dem Geldtransporter?",
           "Welche Banken haben Tresore und was zahlen sie?",
+          "Kannst du Safe oder Tresor mit einem Code öffnen?",
           "Was sind markierte Scheine und wie machst du sie zu Geld?",
-          "Wie entkommst du dem Vier-Sterne-Fahndungslevel?",
-          "Welche Trophäe gehört zu den Banktresoren?"
+          "Wie entkommst du dem Vier-Sterne-Fahndungslevel?"
         ],
         "count": 6,
         "word": "GELD-TIPPS",
@@ -645,7 +645,7 @@
       "title": "GTA 6 Sammelkarten: 6 versteckte Orte auf einen Blick",
       "description": "6 versteckte Orte für GTA 6 kompakt zusammengefasst: Wie viele Sammelkarten gibt es in GTA 6?, Wie viele Sets brauchst du?, Wo findest du Sammelkarten? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
       "link": "https://palmbandits.com/guides/gta-6-sammelkarten-alle-sets-belohnungen/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-sammelkarten-alle-sets-belohnungen",
-      "altText": "Liste mit 6 versteckte Orte für GTA 6: Wie viele Sammelkarten gibt es in GTA 6?, Wie viele Sets brauchst du?, Wo findest du Sammelkarten?, Wie verfolgst du deinen Fortschritt?, Sollst du Sammelkarten verkaufen?, Tipps und typische Fehler.",
+      "altText": "Liste mit 6 versteckte Orte für GTA 6: Wie viele Sammelkarten gibt es in GTA 6?, Wie viele Sets brauchst du?, Wo findest du Sammelkarten?, Wie verfolgst du deinen Fortschritt?, Sollst du Sammelkarten verkaufen?, Kann man Karten verpassen?.",
       "design": {
         "type": "tips",
         "headline": "GTA 6 Sammelkarten",
@@ -655,7 +655,7 @@
           "Wo findest du Sammelkarten?",
           "Wie verfolgst du deinen Fortschritt?",
           "Sollst du Sammelkarten verkaufen?",
-          "Tipps und typische Fehler"
+          "Kann man Karten verpassen?"
         ],
         "count": 6,
         "word": "ORTE",
