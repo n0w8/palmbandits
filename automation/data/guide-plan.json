@@ -339,8 +339,11 @@
       ],
       "kategorie": "fundorte",
       "spiel": "gta-6",
-      "status": "offen",
-      "hinzugefuegt": "2026-12-23"
+      "status": "erledigt",
+      "hinzugefuegt": "2026-12-23",
+      "slugEn": "gta-6-cocaine-flamingos-locations-how-many",
+      "slugDe": "gta-6-kokain-flamingos-wie-viele-fundorte",
+      "datum": "2026-12-25"
     },
     {
       "keywordEn": "GTA 6 WAiNK scans how many trophy",
@@ -386,6 +389,57 @@
       "slugEn": "gta-6-rob-bank-vaults-how-to-open",
       "slugDe": "gta-6-banktresor-ausrauben-so-geht-es",
       "datum": "2026-12-23"
+    },
+    {
+      "keywordEn": "GTA 6 endings how many",
+      "keywordDe": "GTA 6 Enden wie viele",
+      "frage": "How many endings does GTA 6 have and how do you get each one?",
+      "warum": "Haeufige Frage, Fan-Guides nennen 5 bis 14 Enden, Mehrfachbelege und Widersprueche klaeren",
+      "konkurrenz": [
+        "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+        "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/"
+      ],
+      "kategorie": "wissen",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-25"
+    },
+    {
+      "keywordEn": "GTA 6 switch between Jason and Lucia",
+      "keywordDe": "GTA 6 zwischen Jason und Lucia wechseln",
+      "frage": "How do you switch between Jason and Lucia in GTA 6?",
+      "warum": "Steuerungsfrage, ab Kapitel 2 laut Guides, mit starken Medien belegen",
+      "konkurrenz": [
+        "https://www.xboxygen.com/en/news-en/377155-gta-6-guide-walkthrough"
+      ],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-25"
+    },
+    {
+      "keywordEn": "GTA 6 fences Tyrone best place to sell loot",
+      "keywordDe": "GTA 6 Hehler Tyrone beste Verkaufspreise",
+      "frage": "Which fence pays the most in GTA 6 and where do you sell drugs, jewelry and cars?",
+      "warum": "Ergaenzt Geld-Guide, Hehler-Raten nur mit mehreren Belegen",
+      "konkurrenz": [
+        "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+      ],
+      "kategorie": "geld",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-25"
+    },
+    {
+      "keywordEn": "GTA 6 Waink app QR codes hidden radio stations",
+      "keywordDe": "GTA 6 Waink App QR Codes versteckte Radiosender",
+      "frage": "How do you unlock the hidden radio stations with Waink QR codes in GTA 6?",
+      "warum": "Aus Suche 25.12.: Guide nennt zwei versteckte Sender per QR-Scan, Belege pruefen, nicht aus Tabu-Bereich",
+      "konkurrenz": [],
+      "kategorie": "fundorte",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-25"
     }
   ]
 }
