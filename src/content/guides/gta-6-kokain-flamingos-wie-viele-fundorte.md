@@ -1,7 +1,8 @@
 ---
-title: "GTA 6 Kokain-Flamingos: Wie viele es gibt und wo du sie findest"
-description: "GTA 6 Kokain-Flamingos: Es gibt 125, für 100 Prozent brauchst du 100. Anzahl pro County, echte Flamingos erkennen, Startorte und Kokain verkaufen."
+title: "GTA 6 Kokain-Flamingos: Anzahl und genaue Fundorte"
+description: "In GTA 6 gibt es 125 Kokain-Flamingos, für 100 Prozent reichen 100. Genaue Fundorte in neun Gebieten, Anzahl pro County, Schnabel-Check und beste Hehler."
 pubDate: 2026-12-25T07:02:00+01:00
+updatedDate: 2026-12-25T14:10:00+01:00
 game: gta-6
 category: fundorte
 tags: ["GTA 6 Kokain-Flamingos", "GTA 6 Flamingos Fundorte", "GTA 6 Sammelobjekte", "GTA 6 100 Prozent", "GTA 6 Flamingos wie viele"]
@@ -9,37 +10,37 @@ difficulty: mittel
 featured: false
 faq:
   - q: "Wie viele Kokain-Flamingos gibt es in GTA 6?"
-    a: "Guides zählen 125 Kokain-Flamingos in Leonida. Nur 100 davon zählen für die 100 Prozent, du kannst also 25 auslassen."
+    a: "In Leonida stehen 125. Für die 100 Prozent reichen beliebige 100 davon, du kannst also 25 auslassen."
   - q: "Was bekommst du für einen zerstörten Kokain-Flamingo in GTA 6?"
-    a: "Jeder echte Flamingo lässt ein Päckchen Kokain fallen, das du bei einem Hehler verkaufen kannst. Einen festen Dollarwert nennen die Guides nicht."
+    a: "Ein Päckchen Kokain, das du bei einem Hehler verkaufen kannst. Am besten zahlt ab Kapitel 3 Tyrone in La Perle. Der Verkauf zählt außerdem für das eigene Ziel, Drogen für 100.000 $ zu verkaufen."
   - q: "Woran erkennst du einen Kokain-Flamingo in GTA 6?"
-    a: "Am Schnabel. Laut Guides haben zerstörbare Flamingos einen schwarz-weißen Schnabel, Deko-Flamingos mit schwarz-gelbem Schnabel lassen sich nicht zerstören. Ein Guide nennt nur einen weißen Schnabel."
+    a: "Am Schnabel. Kokain-Flamingos haben einen schwarz-weißen. Flamingos mit schwarz-gelbem Schnabel sind Deko und lassen sich nicht zerstören."
   - q: "Wo findest du den Flamingo-Tracker in GTA 6?"
-    a: "Laut Guides im Fortschrittsmenü unter Sammlungen und dann Erkundung. Der Eintrag erscheint erst, nachdem du den ersten Flamingo zerstört hast."
+    a: "Im Fortschrittsmenü unter Sammlungen und dann Erkundung (englisch: Progress, Collections, Exploration). Der Eintrag erscheint erst nach dem ersten Flamingo und zeigt keine Fundorte an."
   - q: "Kannst du Kokain-Flamingos in GTA 6 verpassen?"
-    a: "Guides nennen keinen als verpassbar, und mit 25 Reserve bei 125 Flamingos hast du Spielraum. Eine Fanseite nennt eine Ausnahme, die wir sonst nirgends bestätigt fanden."
+    a: "Nein. Sie bleiben auch nach dem Ende der Story in der offenen Welt, du kannst sie dir also bis zuletzt aufheben."
 sources:
-  - name: "Push Square: GTA 6 Cocaine Flamingo Locations (in Arbeit)"
-    url: "https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations"
   - name: "PowerPyx: GTA 6 All Cocaine Flamingo Locations"
     url: "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
-  - name: "GTABase: All GTA 6 Cocaine Flamingo Locations (125)"
-    url: "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos"
   - name: "Games.gg: GTA 6 Cocaine Flamingo Locations by County"
     url: "https://games.gg/grand-theft-auto-vi/guides/all-cocaine-flamingo-locations-in-gta-6/"
+  - name: "eGamers: GTA 6 Cocaine Flamingos, Total Count and Which Ones Count"
+    url: "https://egamers.io/gta-6-cocaine-flamingos-total-count-which-ones-count-and-where-to-find-them/"
+  - name: "RaidDex: Where to Sell Drugs, Every Fence and Price"
+    url: "https://raiddex.com/en/gta-6/guides/sell-drugs"
+  - name: "GTA6Heists: Fence Locations, What Each Fence Buys and Pays"
+    url: "https://www.gta6heists.com/robberies/fences"
 bot: true
 author: "Palm Bandits Redaktion"
 ---
 
 **In GTA 6 gibt es 125 Kokain-Flamingos, und für 100 Prozent musst du nur 100 davon zerstören.** Es sind pinke Plastikflamingos mit einem Päckchen Kokain darin. Schieß auf einen, dann fällt das Päckchen heraus, das du bei einem Hehler verkaufen kannst.
 
-**Stand: 25. Dezember 2026.** Rockstar hat keine Liste veröffentlicht, die Zahlen stammen aus Community-Guides wie PowerPyx und GTABase. Die Seite von Push Square ist noch als Arbeitsstand markiert. Wo sich Guides widersprechen, sagen wir es.
+**Stand: 25. Dezember 2026.** Zahlen und Fundorte stammen von PowerPyx und Games.gg, nicht von Rockstar. Beide Guides decken inzwischen alle 125 ab.
 
 ## Wie viele Kokain-Flamingos gibt es in GTA 6?
 
-Die Guides sind sich bei 125 Flamingos einig. Für die 100-Prozent-Checkliste reichen beliebige 100. Du hast also 25 Reserve für entlegene Inseln oder knifflige Innenräume.
-
-Die Guides verteilen die Flamingos so auf die Countys:
+Für die 100-Prozent-Checkliste reichen beliebige 100 der 125. Du hast also 25 Reserve für entlegene Inseln oder knifflige Innenräume. So verteilen sie sich auf die Countys:
 
 | County | Flamingos |
 | --- | --- |
@@ -50,62 +51,64 @@ Die Guides verteilen die Flamingos so auf die Countys:
 | Leonard | 13 |
 | **Gesamt** | **125** |
 
-Die Zahlen ergeben zusammen 125 und stimmen in mehreren Guides überein. Bei einzelnen Gebieten weichen die Angaben leicht ab.
+**So kommst du am einfachsten auf 100:** Mariana, Vice-Dale und Kelly ergeben zusammen 95. Nimm die sechs in Waning Sands (Leonard County) dazu, dann bist du bei 101 und musst gar nicht erst nach Lummox.
 
 ## Woran erkennst du einen echten Kokain-Flamingo?
 
-Nicht jeder Flamingo ist ein Sammelobjekt. Laut Guides verrät der Schnabel den Unterschied:
+Am Schnabel:
 
-- Zerstörbare Flamingos haben einen schwarz-weißen Schnabel.
+- Kokain-Flamingos haben einen schwarz-weißen Schnabel.
 - Deko-Flamingos haben einen schwarz-gelben Schnabel und lassen sich nicht zerstören.
 
-Ein Guide beschreibt die echten nur mit weißem Schnabel, die genaue Farbangabe ist also nicht geklärt. Passiert nach einem Schuss nichts, ist es vermutlich nur Deko.
+In großen Gruppen hilft der Fokus-Modus. Er hebt den zerstörbaren Flamingo hervor, besonders praktisch in der Flamingo-Höhle auf den Saint Attaway Islands.
 
 ## Wie zerstörst du einen Kokain-Flamingo?
 
-Ziel auf den Körper, mit einer beliebigen Schusswaffe. Ein Kopftreffer ist nicht nötig, und laut Guides reicht meist ein Schuss. Manche Flamingos stehen auf Dächern, in Gärten oder in Gebäuden, schau dich also kurz um.
+Schieß auf den Körper, eine Pistole reicht. Sobald das Päckchen zum Vorschein kommt, zählt der Flamingo. Mitnehmen musst du das Kokain dafür nicht.
 
-Ist einer schwer zu sehen, kann der Fokus-Modus ihn hervorheben. Ein Guide nutzte das für einen Flamingo nahe Mount Kalaga.
+## Wo sind die Kokain-Flamingos in GTA 6?
 
-## Wo findest du die ersten Flamingos?
+In diesen neun Gebieten stehen 62 der 125 Flamingos. Hier lohnt sich der Anfang am meisten.
 
-Guides empfehlen, dort anzufangen, wo mehrere Flamingos dicht beieinander stehen:
-
-| Gebiet | Flamingos | Hinweise |
+| Gebiet (County) | Flamingos | Genaue Fundorte |
 | --- | --- | --- |
-| Belpoint | etwa 10 | Mariana County, einer steht laut Berichten auf der oberen Plattform des Leuchtturms |
-| Port Gellhorn | 10 | Berichte nennen ein gelbes Bungalow-Dach an der Gellhorn Ave und einen Wohnwagenpark gegenüber dem Hotel La Cascara |
-| Featherstone Islands | 8 | Einer steht an einem Strand voller Plastikflamingos |
-| Waning Sands | 6 | Als kleinere Gruppe genannt |
+| Belpoint (Mariana) | 10 | Steg im Südosten; vor dem großen weißen Haus und an der Ecke des kleinen weißen Hauses im Südosten; oben auf dem Leuchtturm; neben dem umgekippten Boot in der Bucht nordwestlich der Häuser; drei am Weststrand (am brennenden Haufen, in einem offenen Container, auf einem gelben Container im Wasser); zwei am Steg im Norden |
+| Port Gellhorn (Kelly) | 10 | Rosa Haus nordwestlich von Dirt Merchants; grünes Haus nördlich von Moses' Laden; Büro des Avery Inn; lila Trailer westlich von Dunk's Trailer; Pool gegenüber dem Haus mit den Ballons; weiße Hütte an der Eisenbahnbrücke, östlich vom La Cascara Motel; langes Gebäude am Autokino, nördlich von Cash Flow; blaues Haus südwestlich von Wasteland Off-Road; gelbes Hausdach nördlich davon, neben einem Sofa; schlammiges Flussufer an der Nordostspitze |
+| Featherstone Islands (Lummox) | 8 | Drei am Wrack der Meerwunder (am Metallarm auf der Ostseite, auf einem Container, zwischen zwei Containern im Wasser); zwei am Strand westlich der Container; zwei auf der nächsten Insel im Nordwesten (Flamingo-Strand und die Bucht nördlich davon); einer im flachen Wasser an der Nordostspitze der großen Insel |
+| Capri (Mariana) | 6 | Halloween House nördlich von Capri Classic; Hotelrasen südwestlich von Hair by Clair; Vorgarten westlich von Volcano Coffee Co.; drei westlich von LTD Gas (geschlossene Läden, unter der Nordostecke der Brücke, bunt bemaltes Haus) |
+| Watson Bay (Mariana) | 6 | Vermülltes Motel; Grube hinter dem vernagelten Haus südöstlich von Globe Oil; Holzdeck westlich von Pay 'n' Spray; Haus mit Flaggen am Balkon nördlich von Jim's Mini Mart; zwei im Norden (Ecke eines heruntergekommenen Hauses, Deck eines kleinen weißen Hauses) |
+| Ambrosia (Kelly) | 6 | Betonfläche unter der Brücke im Süden; blaues Farmhaus östlich von Top Fun Drones; Markthalle voller Flaggen westlich von The Thirsty Wolf; Haus neben der Buddy-Krever-Flagge südöstlich von Captain Starling's; Vorgarten südlich von Biff's Gun Supply; grünes Reihenhaus südwestlich von Biff's |
+| Waning Sands (Leonard) | 6 | Schlammige Stelle im Fluss südlich der Siedlung; zwei im Garten südwestlich des Teichs mit dem abgedeckten Pool; Mitte der Häuserreihe oben rechts, südöstlich von Alpha Sports; Garage des rosa Hauses an der Südostspitze; rosa Blumenbüsche hinter diesem Haus |
+| Key Lento (Mariana) | 5 | Haus mit Tierdeko südlich von The Wonder Whale; Uferfelsen nordwestlich davon; Vorgarten mit Vogelbad westlich von Nifty Threads; Haus südlich von Key Lento Kahuna; Straßenrand östlich von The Rusty Anchor |
+| Balsero (Vice-Dale) | 5 | Vier rund um den Flohmarkt (Stromkasten am Südzaun, Gang westlich von Crown Jewels, Regal im Durchgang zur Außenmauer, Betonsperre südlich von Zotico's Bar); Holzsteg unter der Brücke westlich von Drip Drops |
 
-PowerPyx nummeriert nach County. Frühe Einträge sind Key Lento (Nummer 10), Corsair Key (11) und Grassrivers (12). Push Square listet bisher nur einige wenige bei Key Lento und Port Gellhorn.
-
-Vorsicht bei den Nummern: Eine andere Redaktion sortiert ihre Flamingos nach Route, Nummer 73 ist dort also nicht Nummer 73 in einem anderen Guide.
+Die übrigen 63 stehen verstreut, höchstens zu viert pro Gebiet. PowerPyx (in den Quellen verlinkt) beschreibt jeden einzelnen.
 
 ## Wo siehst du deinen Fortschritt?
 
-Öffne das Fortschrittsmenü, geh zu Sammlungen, dann zu Erkundung und such Cocaine Flamingos. Laut Guides taucht der Eintrag erst auf, wenn du den ersten Flamingo zerstört hast. Interaktive Karten mit Häkchen, etwa bei GTABase, helfen beim Abhaken der übrigen.
+Öffne das Fortschrittsmenü, geh zu Sammlungen, dann zu Erkundung und such die Kokain-Flamingos (englisch: Progress, Collections, Exploration, Cocaine Flamingos). Der Eintrag taucht nach dem ersten Fund auf.
 
-## Was bringt das Kokain?
+Viel hilft er nicht: Das Menü nennt keine Fundorte, und auf der Karte gibt es weder vor noch nach dem Einsammeln ein Symbol. Ob du einen Flamingo schon hast, siehst du nur vor Ort. Arbeite dich deshalb Gebiet für Gebiet vor und notier dir, was erledigt ist.
 
-Jeder echte Flamingo lässt einen halben Block Kokain fallen. Verkaufen musst du es nicht, damit der Flamingo zählt, aber so wird das Sammelobjekt zu Geld. Die Grundlagen zu Hehlern findest du in unserem [GTA 6 Geld-Guide](/guides/gta-6-geld-verdienen-story-modus/).
+## Wer zahlt am meisten für das Kokain?
 
-Ein Guide berichtet, dass der Hehler Tyrone den besten Preis für Drogen zahlt, sobald er in Kapitel 3 verfügbar ist, während frühe Hehler wenig zahlen. Das fanden wir nur in dieser einen Quelle, und keiner der Guides nennt einen Dollarwert pro Päckchen.
+Tyrone in La Perle, ab Kapitel 3. RaidDex hat dieselbe Ware im Wert von rund 3.300 $ verglichen: Dunk bot 1.120 $, Tyrone 3.320 $. Wenn du warten kannst, heb dir die Päckchen bis dahin auf.
 
-## Tipps und typische Fehler
+| Hehler | Ort | Verfügbar | Preis für Drogen |
+| --- | --- | --- | --- |
+| Brian | Key Lento | nur Kapitel 1 | sehr niedrig |
+| Donnie | Key Lento | Kapitel 1, bis zur Mission Swamped | niedrig |
+| Dunk | Port Gellhorn | ab Kapitel 2 | niedrig |
+| Yasmani | Little Cuba, Vice City | ab Kapitel 3 | mittel |
+| Tyrone | La Perle, Vice City | ab Kapitel 3 | hoch |
 
-- Prüf den Schnabel, bevor du Munition an Deko verschwendest.
-- Zähl im Tracker, nicht im Kopf, dann weißt du, wann du bei 100 bist.
-- Lass die schwersten Orte zuerst aus. Du hast 25 Reserve.
-- Verlass dich nicht auf die Nummerierung eines Guides. Vergleiche die Gebietsnamen.
-- Behalte die Story im Blick: Guides nennen die Flamingos nicht verpassbar, aber unser [Guide zu verpassbaren Inhalten](/guides/gta-6-verpassbare-inhalte-point-of-no-return/) zeigt, was sich sperren kann.
+Fahr auf der Karte mit dem Cursor über ein Hehler-Symbol, dann siehst du, was du für deine aktuelle Ware bekommst. Einen Preis für ein einzelnes Flamingo-Päckchen nennt keiner der Guides, die wir gelesen haben.
 
-## Was noch unklar ist
+Damit der Flamingo zählt, musst du nichts verkaufen. Es lohnt sich trotzdem: Für 100 Prozent musst du auch Drogen für 100.000 $ an Hehler verkaufen, und diese Verkäufe zählen mit. Mehr zum Geldverdienen steht in unserem [GTA 6 Geld-Guide](/guides/gta-6-geld-verdienen-story-modus/).
 
-- Rockstar hat die Gesamtzahl 125 und die Verteilung auf die Countys nicht bestätigt. Die Zahlen stammen aus der Community.
-- Eine Fanseite nennt eine verpassbare Ausnahme, die kein anderer Guide stützt.
-- Der Verkaufswert eines Kokain-Päckchens steht in keinem der Guides, die wir fanden.
-- Die Beschreibung des Schnabels unterscheidet sich zwischen den Guides.
+## Kannst du Kokain-Flamingos verpassen?
+
+Nein. Sie bleiben nach der Story in der offenen Welt, es gibt also keine Frist. Was du dagegen endgültig verlieren kannst, steht in unserem [Guide zu verpassbaren Inhalten](/guides/gta-6-verpassbare-inhalte-point-of-no-return/).
 
 ## Weiterlesen
 

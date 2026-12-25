@@ -1,10 +1,10 @@
 {
   "hinweis": "Automatisch erzeugt von automation/guide-desk/top-seiten.mjs (lokale Aufgabe palmbandits-newsdesk-lokal, taeglich). Nicht von Hand bearbeiten. Aufrufe = Seitenaufrufe der letzten 30 Tage laut eigenem Zaehler.",
-  "stand": "2026-12-24T23:34:41.044Z",
+  "stand": "2026-12-25T13:21:00.561Z",
   "zeitraumTage": 30,
   "quelle": "Agentic OS /api/analytics, Eintrag palmbandits",
-  "aufrufe30d": 269,
-  "besucher30d": 199,
+  "aufrufe30d": 276,
+  "besucher30d": 204,
   "verlauf": [
     {
       "datum": "2026-11-26",
@@ -124,13 +124,13 @@
     },
     {
       "datum": "2026-12-25",
-      "wert": 0
+      "wert": 7
     }
   ],
   "laender": [
     {
       "label": "US",
-      "wert": 84
+      "wert": 87
     },
     {
       "label": "DE",
@@ -146,18 +146,18 @@
     },
     {
       "label": "SG",
-      "wert": 9
+      "wert": 10
     },
     {
       "label": "GB",
       "wert": 8
     },
     {
-      "label": "SE",
-      "wert": 5
+      "label": "PL",
+      "wert": 6
     },
     {
-      "label": "PL",
+      "label": "SE",
       "wert": 5
     },
     {
@@ -172,15 +172,15 @@
   "referrer": [
     {
       "label": "palmbandits.com",
-      "wert": 126
+      "wert": 130
     },
     {
       "label": "google.com",
-      "wert": 67
+      "wert": 68
     },
     {
       "label": "(direkt)",
-      "wert": 66
+      "wert": 68
     },
     {
       "label": "ecosia.org",
@@ -411,6 +411,26 @@
     {
       "rang": 11,
       "aufrufe": 0,
+      "titelEn": "GTA 6 Cocaine Flamingos: How Many and Where to Find Them",
+      "titelDe": "GTA 6 Kokain-Flamingos: Anzahl und genaue Fundorte",
+      "kategorie": "fundorte",
+      "spiel": "gta-6",
+      "pubDate": "2026-12-25T07:02:00+01:00",
+      "updatedDate": "2026-12-25T14:10:00+01:00",
+      "de": {
+        "pfad": "/guides/gta-6-kokain-flamingos-wie-viele-fundorte/",
+        "datei": "src/content/guides/gta-6-kokain-flamingos-wie-viele-fundorte.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-cocaine-flamingos-locations-how-many/",
+        "datei": "src/content/en/guides/gta-6-cocaine-flamingos-locations-how-many.md",
+        "aufrufe": 0
+      }
+    },
+    {
+      "rang": 12,
+      "aufrufe": 0,
       "titelEn": "GTA 6 Magazines, Books and Comics: How Many You Need",
       "titelDe": "GTA 6 Magazine, Bücher und Comics: Wie viele du brauchst",
       "kategorie": "fundorte",
@@ -429,7 +449,7 @@
       }
     },
     {
-      "rang": 12,
+      "rang": 13,
       "aufrufe": 0,
       "titelEn": "How to Rob Bank Vaults in GTA 6: Unlock, Payouts, Escape",
       "titelDe": "GTA 6 Banktresor ausrauben: Freischalten, Beute, Flucht",
@@ -449,7 +469,7 @@
       }
     },
     {
-      "rang": 13,
+      "rang": 14,
       "aufrufe": 0,
       "titelEn": "GTA 6 Collectible Cards: All 18 Sets, Prices and 100%",
       "titelDe": "GTA 6 Sammelkarten: Alle 18 Sets, Preise und 100 Prozent",
@@ -469,7 +489,7 @@
       }
     },
     {
-      "rang": 14,
+      "rang": 15,
       "aufrufe": 0,
       "titelEn": "GTA 6 Best Settings for PS5 and Xbox: What to Change First",
       "titelDe": "GTA 6 beste Einstellungen für PS5 und Xbox im Überblick",
@@ -489,7 +509,7 @@
       }
     },
     {
-      "rang": 15,
+      "rang": 16,
       "aufrufe": 0,
       "titelEn": "GTA 6 Aim Assist: Lock-On, Partial and Free Aim Explained",
       "titelDe": "GTA 6 Zielhilfe: Lock-On, Partial und Free Aim erklärt",
@@ -509,7 +529,7 @@
       }
     },
     {
-      "rang": 16,
+      "rang": 17,
       "aufrufe": 0,
       "titelEn": "How to Change Clothes in GTA 6: Wardrobe, Trunk, Haircuts",
       "titelDe": "GTA 6 Kleidung ändern: Garderobe, Kofferraum, Friseur",
@@ -529,7 +549,7 @@
       }
     },
     {
-      "rang": 17,
+      "rang": 18,
       "aufrufe": 0,
       "titelEn": "How to Fast Travel in GTA 6: Taxis, RydeMe and Costs",
       "titelDe": "GTA 6 Schnellreise: Taxi, RydeMe und Kosten erklärt",
@@ -549,7 +569,7 @@
       }
     },
     {
-      "rang": 18,
+      "rang": 19,
       "aufrufe": 0,
       "titelEn": "Best GTA 6 Controller Settings: Aim, Sensitivity, Deadzone",
       "titelDe": "Beste GTA 6 Controller-Einstellungen: Zielhilfe, Empfindlichkeit",
@@ -569,7 +589,7 @@
       }
     },
     {
-      "rang": 19,
+      "rang": 20,
       "aufrufe": 0,
       "titelEn": "GTA 6 Missables and Points of No Return by Chapter",
       "titelDe": "GTA 6 Verpassbares: Point of No Return pro Kapitel",
@@ -589,7 +609,7 @@
       }
     },
     {
-      "rang": 20,
+      "rang": 21,
       "aufrufe": 0,
       "titelEn": "GTA 6 Mission List: How Many Missions and Chapters Are There?",
       "titelDe": "GTA 6 Missionsliste: Wie viele Missionen und Kapitel gibt es?",
@@ -609,7 +629,7 @@
       }
     },
     {
-      "rang": 21,
+      "rang": 22,
       "aufrufe": 0,
       "titelEn": "GTA 6 Hidden Controls: Secret Moves the Game Never Explains",
       "titelDe": "GTA 6 versteckte Steuerung: Geheime Moves, die das Spiel nie erklärt",
@@ -629,7 +649,7 @@
       }
     },
     {
-      "rang": 22,
+      "rang": 23,
       "aufrufe": 0,
       "titelEn": "Can You Replay Missions in GTA 6? Retry, Restart, Saves",
       "titelDe": "GTA 6 Missionen wiederholen: Checkpoint, Neustart, Speicher",
@@ -649,7 +669,7 @@
       }
     },
     {
-      "rang": 23,
+      "rang": 24,
       "aufrufe": 0,
       "titelEn": "How to Save in GTA 6: Manual Saves, Autosave and Slots",
       "titelDe": "GTA 6 speichern: Manuell, Autosave und Speicherplätze erklärt",
@@ -669,7 +689,7 @@
       }
     },
     {
-      "rang": 24,
+      "rang": 25,
       "aufrufe": 0,
       "titelEn": "GTA 6 Trophy List: All 55 Trophies and Platinum Guide",
       "titelDe": "GTA 6 Trophäen: Alle 55 Trophäen und Platin Guide",
@@ -689,7 +709,7 @@
       }
     },
     {
-      "rang": 25,
+      "rang": 26,
       "aufrufe": 0,
       "titelEn": "How Long to Beat GTA 6: Story Length and Completion Time",
       "titelDe": "GTA 6 Spielzeit: Wie lange dauert die Story und 100 Prozent?",
@@ -709,7 +729,7 @@
       }
     },
     {
-      "rang": 26,
+      "rang": 27,
       "aufrufe": 0,
       "titelEn": "GTA 6 Radio Stations: Every Confirmed Station, Host and Song",
       "titelDe": "GTA 6 Radiosender: Alle bestätigten Sender, Moderatoren und Songs",
@@ -729,7 +749,7 @@
       }
     },
     {
-      "rang": 27,
+      "rang": 28,
       "aufrufe": 0,
       "titelEn": "GTA 6 Money Guide: Robberies, Fences and Early Cash Tips",
       "titelDe": "GTA 6 Geld verdienen: Raubzüge, Hehler und Tipps für den Start",
@@ -749,7 +769,7 @@
       }
     },
     {
-      "rang": 28,
+      "rang": 29,
       "aufrufe": 0,
       "titelEn": "GTA 6 Graphics and FPS: PS5, PS5 Pro and Xbox Tech Check",
       "titelDe": "GTA 6 Grafik und FPS: PS5, PS5 Pro und Xbox im Technik-Check",
@@ -769,7 +789,7 @@
       }
     },
     {
-      "rang": 29,
+      "rang": 30,
       "aufrufe": 0,
       "titelEn": "GTA 6 Tips for Your First Hours: The Gameplay Systems You Should Know",
       "titelDe": "GTA 6 Tipps für die ersten Stunden: Diese Spielsysteme solltest du kennen",
@@ -789,7 +809,7 @@
       }
     },
     {
-      "rang": 30,
+      "rang": 31,
       "aufrufe": 0,
       "titelEn": "GTA 6 Editions: Standard or Ultimate, What's Inside?",
       "titelDe": "GTA 6 Editionen: Standard oder Ultimate, was steckt drin?",
@@ -809,7 +829,7 @@
       }
     },
     {
-      "rang": 31,
+      "rang": 32,
       "aufrufe": 0,
       "titelEn": "Jason and Lucia: Who the GTA 6 Protagonists Are",
       "titelDe": "Jason und Lucia: Wer die Hauptfiguren von GTA 6 sind",
@@ -829,7 +849,7 @@
       }
     },
     {
-      "rang": 32,
+      "rang": 33,
       "aufrufe": 0,
       "titelEn": "GTA 6: Everything We Know (Release Date, Story, Map)",
       "titelDe": "GTA 6: Alles, was wir wissen (Release, Story, Map)",
@@ -849,7 +869,7 @@
       }
     },
     {
-      "rang": 33,
+      "rang": 34,
       "aufrufe": 0,
       "titelEn": "GTA 6 Launch Checklist: How to Get Ready for Release Day",
       "titelDe": "GTA 6 Launch-Checkliste: So bist du bereit für den Release",
@@ -872,7 +892,7 @@
   "seiten": [
     {
       "pfad": "/en/",
-      "aufrufe": 75,
+      "aufrufe": 79,
       "typ": "start",
       "sprache": "en"
     },
@@ -913,6 +933,12 @@
       "sprache": "de"
     },
     {
+      "pfad": "/en/shop/",
+      "aufrufe": 5,
+      "typ": "sonstiges",
+      "sprache": "en"
+    },
+    {
       "pfad": "/en/radio/",
       "aufrufe": 5,
       "typ": "sonstiges",
@@ -928,12 +954,6 @@
       "pfad": "/en/guides/gta-6-wanted-system-police-explained/",
       "aufrufe": 4,
       "typ": "guide",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/en/shop/",
-      "aufrufe": 4,
-      "typ": "sonstiges",
       "sprache": "en"
     },
     {
@@ -1036,6 +1056,12 @@
       "pfad": "/en/guides/how-to-keep-stolen-cars-gta-6/",
       "aufrufe": 2,
       "typ": "guide",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-12-16-gta-5-steam-player-count-after-gta-6-launch/",
+      "aufrufe": 2,
+      "typ": "news",
       "sprache": "en"
     },
     {
@@ -1177,13 +1203,13 @@
       "sprache": "en"
     },
     {
-      "pfad": "/en/news/2026-12-16-gta-5-steam-player-count-after-gta-6-launch/",
+      "pfad": "/en/news/2026-12-05-gta-6-pc-port-14000-github-repos-taken-down/",
       "aufrufe": 1,
       "typ": "news",
       "sprache": "en"
     },
     {
-      "pfad": "/en/news/2026-12-05-gta-6-pc-port-14000-github-repos-taken-down/",
+      "pfad": "/en/news/2026-12-08-gta-6-angry-npcs-rockstar-explains-why/",
       "aufrufe": 1,
       "typ": "news",
       "sprache": "en"
