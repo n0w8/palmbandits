@@ -356,8 +356,11 @@
       ],
       "kategorie": "fundorte",
       "spiel": "gta-6",
-      "status": "offen",
-      "hinzugefuegt": "2026-12-23"
+      "status": "erledigt",
+      "hinzugefuegt": "2026-12-23",
+      "slugEn": "gta-6-waink-scans-locations-how-many",
+      "slugDe": "gta-6-waink-scans-fundorte-wie-viele",
+      "datum": "2026-12-28"
     },
     {
       "keywordEn": "GTA 6 magazines books comics locations",
