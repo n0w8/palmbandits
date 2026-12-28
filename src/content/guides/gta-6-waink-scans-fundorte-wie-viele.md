@@ -2,6 +2,7 @@
 title: "GTA 6 WAiNK Scans: Alle Fundorte und wie viele du brauchst"
 description: "Für die Trophäe und 100 Prozent brauchst du 100 von 108 GTA 6 WAiNK Scans. Hier findest du alle Fundorte nach County und was nicht mitzählt."
 pubDate: 2026-12-28T20:10:00+01:00
+updatedDate: 2026-12-28T21:30:00+01:00
 game: gta-6
 category: fundorte
 tags: ["GTA 6 WAiNK Scans", "GTA 6 WAiNK Fundorte", "Du WAiNKer Trophäe", "GTA 6 Nichtspüler-Tags", "GTA 6 Sammelobjekte", "GTA 6 100 Prozent"]
@@ -11,13 +12,13 @@ faq:
   - q: "Wie bekommt man die Trophäe Du WAiNKer! in GTA 6?"
     a: "Du erfasst 100 verschiedene Orte aus der Sammlung WAiNK-Locations. Es ist eine Silbertrophäe, und jede Mischung aus den fünf Sets ist erlaubt."
   - q: "Zählen Autos als WAiNK Scans in GTA 6?"
-    a: "Für diese Trophäe nicht. Fahrzeuge haben einen eigenen Zähler, der zur Trophäe Whip It Good und zu einem anderen Punkt der 100-Prozent-Liste gehört."
+    a: "Für diese Trophäe nicht. Fahrzeuge haben einen eigenen Zähler, der zur Trophäe Von 0 auf 100 (englisch Whip It Good) und zu einem anderen Punkt der 100-Prozent-Liste gehört."
   - q: "Zählen Wandbilder und Street Art für Du WAiNKer!?"
     a: "Nein. AHOL Street Art und 1010 Murals scannst du zwar mit derselben App, sie haben aber eigene Einträge bei den Sammlungen."
   - q: "Kann man WAiNK Scans in GTA 6 verpassen?"
     a: "Laut PowerPyx ist für 100 Prozent nichts verpassbar, du kannst alles nach der Story im freien Spiel nachholen. Offen ist nur, was mit übrigen Nichtspüler-Tags passiert."
   - q: "Was bringen die Nichtspüler-Tags in GTA 6?"
-    a: "Zehn Tags bringen eine Nebenquest voran, die zu Andrew Nodes Thrax auf Starfish Island führt. Die Registrierung des Autos kostet laut Guides 70.000 Dollar."
+    a: "Zehn Tags bringen eine Nebenquest voran, die zu Andrew Nodes Thrax auf Starfish Island führt. Die Registrierung kostet 70.000 Dollar, außer du hast laut Hold to Reset deine kostenlose erste Registrierung bei Moses noch übrig."
 sources:
   - name: "PowerPyx: All WAiNK scan locations"
     url: "https://www.powerpyx.com/gta-6-all-waink-scan-locations/"
@@ -142,7 +143,7 @@ Es sind vier, und du musst sie von der richtigen Seite scannen:
 - **Leonard:** in Waning Sands, östlich der SR-27. Nordseite scannen.
 - **Lummox:** westlich der US-628, südöstlich von Grayson. Nordseite scannen.
 
-Hast du alle vier, sprich im Peewees in Belville mit dem Manager. Dafür gibt es eine Cap und ein T-Shirt.
+Auf jeder Tafel sind Buchstaben durchgestrichen, zusammen ergeben sie Belville. Sprich dort im Peewees mit dem Manager, dann bekommst du eine Cap und ein T-Shirt. Trägst du beides, isst du laut GIGA in jedem Peewees gratis.
 
 ## Wo findest du die Nichtspüler-Tags?
 
@@ -152,15 +153,16 @@ Alle 15 sind in Vice Beach auf den Boden gemalt, verteilt auf Ocean Beach, Washi
 - Bean Machine, Portside Lane, Maritime Court, Tootsie Katz, Fuji Kitchen
 - Sea Scoop Cafe, High Tide Hotel, Hotel Sapphire, Wash Haus, Mariposa Avenue
 
-Nach dem ersten Tag holt dich Cal in den NoFlush-Gruppenchat. Für die Quest reichen zehn, für die Trophäe zählen alle 15.
+Nach dem ersten Tag holt dich Cal in den NoFlush-Gruppenchat, laut GTA Boss ab Kapitel 3. Für die Quest reichen zehn, für die Trophäe zählen alle 15.
 
 ## Tipps und typische Fehler
 
 - **Fang in Vice-Dale an.** Dort liegen 38 der 108 Scans, und die Tags sind nah beieinander.
-- **Plane die Inseln ein.** Für Hovercraft Crash, Desert Island Piano, Riquezas Keys Radome, Unidentified Building und die Wracks der Featherstone Islands brauchst du Boot oder Hubschrauber. Sie eignen sich gut als Streichliste.
+- **Plane die Inseln ein.** Für Hovercraft Crash, Desert Island Piano, Riquezas Keys Radome, die zwei Wahrzeichen bei Little Hardin Island und die drei Scans der Featherstone Islands brauchst du Boot oder Hubschrauber. Das sind genau acht, also so viele, wie du auslassen darfst. Dann brauchst du aber jedes Tag und jede Werbetafel.
 - **Scanne Thicc Herbie von Abismo Key aus.** Das Luftschiff erfasst du dort vom Aussichtspunkt an der Straße.
 - **Such das Schild.** Bei Vibrant Pond, Sahara Arena und Fleeca Field ist ein Schild das Ziel, nicht der Teich oder das Gebäude.
 - **Geh bei Plunge Masters nach hinten.** Gescannt wird das Wandbild an der Rückseite.
+- **Achte bei Türmen auf deinen Standort.** Die Imperial Spanish Ruins scannst du von innen am Fuß des Turms mit Blick nach oben, den Pelican Valley Observation Tower auf halber Höhe des Aufgangs.
 - **Verlass dich nicht auf Autos.** Die gehören zu einem anderen Ziel: 200 von 277 Modellen für 100 Prozent.
 
 ## Was noch unklar ist

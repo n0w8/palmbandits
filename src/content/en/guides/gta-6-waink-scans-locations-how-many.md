@@ -2,6 +2,7 @@
 title: "GTA 6 WAiNK Scans: All Locations and How Many You Need"
 description: "You need 100 of 108 GTA 6 WAiNK scans for the You WAiNKer! trophy and 100%. See every location by county, how scanning works and what does not count."
 pubDate: 2026-12-28T20:10:00+01:00
+updatedDate: 2026-12-28T21:30:00+01:00
 game: gta-6
 category: fundorte
 tags: ["GTA 6 WAiNK scans", "GTA 6 WAiNK locations", "You WAiNKer trophy", "GTA 6 No Flusher Tags", "GTA 6 collectibles", "GTA 6 100% completion"]
@@ -17,7 +18,7 @@ faq:
   - q: "Are WAiNK scans missable in GTA 6?"
     a: "PowerPyx says nothing on the 100% checklist is missable and that you can finish it in free roam after the story. The one open question concerns leftover No Flusher Tags."
   - q: "What do you get for scanning the No Flusher Tags in GTA 6?"
-    a: "Ten tags move a side quest forward that leads to Andrew Node's Thrax on Starfish Island. Guides put the cost of registering the car at $70,000."
+    a: "Ten tags move a side quest forward that leads to Andrew Node's Thrax on Starfish Island. Registering the car costs $70,000, unless you still have your free first registration with Moses, according to Hold to Reset."
 sources:
   - name: "PowerPyx: All WAiNK scan locations"
     url: "https://www.powerpyx.com/gta-6-all-waink-scan-locations/"
@@ -141,7 +142,7 @@ There are four, and the side you scan from matters:
 - **Leonard:** in Waning Sands, east of SR-27. Scan the north side.
 - **Lummox:** west of US-628, southeast of Grayson. Scan the north side.
 
-With all four done, talk to the manager at the Peewees in Belville. You get a cap and a T-shirt.
+Each billboard crosses out letters that together spell Belville. Go to the Peewees there and talk to the manager for a cap and a T-shirt. GIGA reports that wearing them gets you free food at every Peewees.
 
 ## Where are the No Flusher Tags?
 
@@ -151,15 +152,16 @@ All 15 are painted on the ground in Vice Beach: Ocean Beach, Washington Beach an
 - Bean Machine, Portside Lane, Maritime Court, Tootsie Katz, Fuji Kitchen
 - Sea Scoop Cafe, High Tide Hotel, Hotel Sapphire, Wash Haus, Mariposa Avenue
 
-The first tag gets you into the NoFlush group chat through Cal. Ten are enough for the quest, but all 15 count toward the trophy.
+The first tag gets you into the NoFlush group chat through Cal, from Chapter 3 onward according to GTA Boss. Ten are enough for the quest, but all 15 count toward the trophy.
 
 ## Tips and common mistakes
 
 - **Start in Vice-Dale.** It holds 38 of the 108 scans, and the tags sit close together.
-- **Plan for the islands.** You need a boat or helicopter for the Hovercraft Crash, Desert Island Piano, Riquezas Keys Radome, Unidentified Building and the Featherstone wrecks. Those are good candidates for your eight skips.
+- **Plan for the islands.** You need a boat or helicopter for the Hovercraft Crash, Desert Island Piano, Riquezas Keys Radome, both Little Hardin Island landmarks and the three Featherstone scans. That is exactly eight, the number you can skip, but then you need every single tag and billboard.
 - **Scan Thicc Herbie from Abismo Key.** The blimp registers from the roadside viewpoint there.
 - **Look for the sign.** At Vibrant Pond, Sahara Arena and Fleeca Field, the target is a sign, not the pond or the building.
 - **Go around the back at Plunge Masters.** You scan the mural on the rear wall.
+- **Mind your position at the towers.** The Imperial Spanish Ruins scan from inside the base, looking up. The Pelican Valley Observation Tower scans from partway up its walkway.
 - **Don't rely on traffic.** Cars belong to a different goal: 200 of 277 models for 100%.
 
 ## What is still unclear

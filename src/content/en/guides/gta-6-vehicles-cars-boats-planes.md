@@ -1,7 +1,8 @@
 ---
-title: "GTA 6 Vehicles: Cars, Boats, Planes and What You Need to Know"
-description: "How many vehicles does GTA 6 have? Cars, bikes, boats, planes and helicopters per the reviews, plus fuel, damage, tuning and the editions' bonus vehicles."
+title: "GTA 6 Vehicles: How Many Cars, Boats and Planes?"
+description: "GTA 6 has 277 base vehicles, including 157 cars, 28 boats and 16 aircraft. See every class, the fastest car, where to find planes, plus fuel and theft tools."
 pubDate: 2026-11-18T17:01:00+01:00
+updatedDate: 2026-12-28T21:30:00+01:00
 game: gta-6
 category: wissen
 tags: ["GTA 6", "Vehicles", "Cars", "Boats", "Planes", "Customization"]
@@ -9,34 +10,54 @@ difficulty: leicht
 featured: false
 faq:
   - q: "How many cars are in GTA 6?"
-    a: "Rockstar hasn't given an official number. Shacknews counts more than 100 unique cars, not including planes, helicopters, boats, bikes and service vehicles."
+    a: "157 base-model cars in nine classes. With bikes, boats, aircraft and service vehicles, the in-game list has 277 base models, plus 281 Standout Vehicles according to PowerPyx."
   - q: "Can you fly planes and helicopters in GTA 6?"
-    a: "Yes. Kotaku says Jason and Lucia can pilot boats, planes and helicopters. Shacknews used a plane to uncover the whole map in about five hours."
+    a: "Yes, right from Chapter 1. A Buckingham Maverick helicopter and Dodo seaplanes are at Sherwin Boatworks in Southwind."
+  - q: "What is the fastest car in GTA 6?"
+    a: "Andrew Node's Thrax. It has the highest WAiNK speed rating at 9.2 out of 10, according to GameLeap. You get it through the No Flusher Tags quest. The game does not show real top speeds."
+  - q: "Can you keep planes and helicopters in GTA 6?"
+    a: "Stolen ones, no. They cannot be registered or stored in a garage. Pete's Dodo, a quest reward, is an exception and respawns in its hangar at Sundown Private Airfield."
   - q: "Do you need to refuel cars in GTA 6?"
-    a: "Yes. Cars need fuel and EVs need charging. PlayStation Universe says a car with an empty tank sputters out. Shacknews describes the system as fairly lenient, though."
+    a: "Yes. A full tank lasts roughly 18 to 29 minutes of nonstop highway driving in KeenGamer's examples, and filling up takes about 10 seconds. Electric cars need a charger."
   - q: "Which vehicles are exclusive to the Ultimate Edition?"
     a: "Among others, the '95 Grotti Cheetah, a Dinka Enduro motorcycle, a Crest kayak, the '67 Vapid Dominator Buggy with a garage, the Shitzu Squalo boat and the Ganado Retro Build for Jason's Vapid Ganado."
 sources:
+  - name: "PowerPyx: All vehicles, base models and standouts"
+    url: "https://www.powerpyx.com/?p=380595"
+  - name: "GTA Wiki: Vehicles in GTA VI"
+    url: "https://gta.wiki/wiki/Vehicles_in_GTA_VI"
+  - name: "KeenGamer: Complete car list and standout variants"
+    url: "https://www.keengamer.com/articles/guides/gta-6-complete-car-list-all-cars-and-standout-variants/"
+  - name: "PowerPyx: Helicopter and plane locations"
+    url: "https://www.powerpyx.com/gta-6-helicopter-plane-locations/"
+  - name: "KeenGamer: How to get a fighter jet, plane and helicopter"
+    url: "https://www.keengamer.com/articles/guides/gta-6-how-to-get-a-fighter-jet-plane-and-helicopter/"
+  - name: "Spawning Point: Planes, helicopters, boats and military base"
+    url: "https://spawningpoint.com/article/gta-6-planes-helicopters-boats-military-base-guide-2026"
+  - name: "XboxPlay: How to keep planes"
+    url: "https://xboxplay.games/gta-6/gta-6-how-to-keep-planes-hangars-pegasus-storage-guide-77756"
+  - name: "GameLeap: The 30 fastest cars by speed stat"
+    url: "https://www.gameleap.com/articles/gta-6-fastest-cars-top-speed"
+  - name: "Hold to Reset: No Flusher Tags and Andrew Node's Thrax"
+    url: "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+  - name: "PowerPyx: How to get the Key Cloner"
+    url: "https://www.powerpyx.com/gta-6-how-to-get-key-cloner/"
+  - name: "KeenGamer: How to refuel your car"
+    url: "https://www.keengamer.com/articles/guides/how-to-refuel-your-car-in-gta-6-gas-stations-and-fuel-gauge/"
+  - name: "Games.gg: How to refuel cars"
+    url: "https://games.gg/grand-theft-auto-vi/guides/how-to-refuel-cars-in-gta-6/"
   - name: "Shacknews: GTA 6 review"
     url: "https://www.shacknews.com/article/151380/gta-6-review-score"
   - name: "Kotaku: GTA 6 review"
     url: "https://kotaku.com/grand-theft-auto-6-the-kotaku-review-2000757842"
-  - name: "PlayStation Universe: GTA 6 review"
-    url: "https://www.psu.com/reviews/grand-theft-auto-vi-review-ps5/"
   - name: "GamingTrend: GTA 6 review"
     url: "https://gamingtrend.com/reviews/grand-theft-auto-vi-review/"
   - name: "TheGamer: GTA 6 review"
     url: "https://www.thegamer.com/grand-theft-auto-6-review/"
-  - name: "Red Bull: GTA 6 gameplay details from the Extended Look and previews"
-    url: "https://www.redbull.com/de-de/gta-6-gameplay-neuerungen"
-  - name: "Red Bull: Every drivable vehicle teased so far"
-    url: "https://www.redbull.com/int-en/gta-6-driveable-vehicles"
   - name: "Vice: New details from the Extended Look and previews"
     url: "https://www.vice.com/en/article/gta-6-new-details-netflix-extended-look-previews/"
   - name: "Vice: Pre-order bonus and Ultimate Edition contents"
     url: "https://www.vice.com/en/article/gta-6-pre-order-bonuses-ultimate-edition/"
-  - name: "VGC: Ultimate Edition contents"
-    url: "https://www.videogameschronicle.com/news/rockstar-confirms-grand-theft-auto-6-ultimate-edition-and-pre-order-bonuses-but-still-no-price/"
   - name: "PlayStation: Grand Theft Auto VI features and editions"
     url: "https://www.playstation.com/GTAVIfeatures/"
 bot: false
@@ -44,71 +65,82 @@ author: "Palm Bandits Editorial"
 translationOf: "gta-6-fahrzeuge-autos-boote-flugzeuge"
 ---
 
-Cars have always been half of what GTA is about. In GTA 6, though, they carry a lot more weight: they have security tiers, need fuel, take damage with real consequences, and can be registered and customized. Here's everything known about vehicles in GTA 6, from the reviews, the previews and the official editions.
+**GTA 6 has 277 base vehicles: 157 cars, 29 bikes, 28 boats, 16 aircraft and 47 service and military vehicles.** On top of that come 281 Standout Vehicles, special versions of existing models. You can fly from Chapter 1, but stolen planes and helicopters can't be kept.
 
-**As of November 18, 2026, 5 p.m. CET.** Rockstar hasn't published a full vehicle list. After launch we'll check the numbers and fill in what's missing.
+**Last updated: December 28, 2026.** The class counts match between PowerPyx and the GTA Wiki. Some guides are one vehicle lower and give 280 standouts.
 
-## The short answer
+## How many vehicles are in GTA 6?
 
-- **More than 100 unique cars**, according to Shacknews, plus bikes, boats, planes, helicopters and service vehicles.
-- **You can drive and fly all of it:** Kotaku says Jason and Lucia can take the wheel of cars, boats, planes and helicopters.
-- **What's new:** security tiers for theft, refueling and charging, damage that matters, paid registration and separate mod shops for each vehicle type.
-
-## How many vehicles are there?
-
-There's no official number. Shacknews counts more than 100 unique cars and leaves out planes, helicopters, boats, bikes and service vehicles. GamingTrend talks about several hundred vehicles that all handle differently. Fan databases already list more than 300 entries, but those come from trailers, screenshots and leaks, not a confirmed list.
-
-## What you can drive, fly and pilot
-
-| Type | What's known | Source |
+| Group | Classes | Models |
 |---|---|---|
-| Cars | from rust buckets to supercars, EVs included | reviews |
-| Motorcycles | dirt bikes, choppers, enduros | Kotaku, Red Bull, Ultimate Edition |
-| Boats | speedboats, jet skis, kayaks, airboats in the swamps, diving for treasure | Extended Look, Kotaku, Shacknews |
-| Planes | flyable, used for drug runs per GamingTrend | Shacknews, GamingTrend |
-| Helicopters | flyable | Kotaku |
-| Bus and rail | full bus and train routes | PlayStation Universe |
+| Cars | Sedans 29, Muscle Cars 26, SUVs 23, Coupes 18, Pickups 17, Vans 14, Sports Cars 13, Supercars 9, Off-Road 8 | 157 |
+| Bikes | motorcycles and bicycles | 29 |
+| Watercraft | speedboats, jet skis, airboats, kayak | 28 |
+| Aircraft | planes and helicopters | 16 |
+| Service | Trucks 11, Utility 9, Military 8, Emergency 7, Industrial 6, Transport 6 | 47 |
+| **Total** | **18 classes** | **277** |
 
-Kotaku describes a chase where he took a speedboat instead of the suggested dirt bike, and the game adjusted the mission objective to match.
+For 100% you need any 200 of the 277. Scan them with WAiNK, or drive each one once. Standouts don't count toward it. The quickest method is to stand at a busy road and scan the traffic. The Whip It Good trophy already unlocks at 100 vehicles.
 
-## Spotted in the trailers
+## Which planes and helicopters are there?
 
-In August, Red Bull rounded up the vehicles visible in trailers and screenshots. Plenty of old favorites are in there, such as the Sultan and Tempesta among the cars, the Maverick and Buzzard helicopters, the Shamal and Nimbus planes, and the Squalo and Marquis boats. Airboats and ATVs are new. These names are Red Bull's identifications, not an official list from Rockstar.
+The GTA Wiki lists these 16 aircraft: 015A, 020, Crake, Dodo, Duster, Duster 300-H, Mallard, Mammatus, Maverick, Nimbus, Sea Sparrow, Shamal, Streamer 216-C, SuperVolito, Swift and Volatus. The P-996 LAZER jet, Buzzard, Cargobob and Valkyrie count as military vehicles.
 
-## Stealing cars: tools by security tier
+| What | Where |
+|---|---|
+| First helicopter (Maverick) and Dodo seaplane | Sherwin Boatworks in Southwind, available after the opening mission Gone Fishing |
+| First plane near home | airstrip at Key Lento, close to Jason's house |
+| Helicopters in Vice City | rooftops with an H icon on the map, often reached by the lobby elevator |
+| Plane and helicopter together | Flamingo Island north of Vice City, or the airstrip south of Port Gellhorn |
+| P-996 LAZER fighter jet | Mile Zero Air Station, brings five wanted stars |
 
-The basics are in our [tips for your first hours](/en/guides/gta-6-first-hours-tips-gameplay-systems/). The short version:
+Stay away from the jets at Vice City International Airport at first. PowerPyx warns that they have trackers and that fighter jets come after you. Shacknews needed about five hours to uncover the whole map by plane.
 
-- **WAINK app:** Before a theft, it shows the security tier, the tool you need, tracker status, registration cost and resale value.
-- **Tools:** smashing a window, a slim jim, and later a key cloner for expensive cars. Previews say you get that by doing jobs for fences.
-- **Trackers:** High-end cars report your location to the police. Kotaku says they're also harder to modify and sell.
-- **The result:** Kotaku spent a lot of time in rust buckets and unlocked sedans.
+## Can you keep planes and boats?
 
-## Handling, damage and fuel
+No, not the ones you steal. Aircraft and boats can't be registered as personal vehicles, so treat them as loans. One exception is Pete's Dodo: finish the Chapter 3 mission Company Property and Pete's five package deliveries, and the plane is yours. It respawns in hangar 3 at Sundown Private Airfield in Leonard County.
 
-According to TheGamer, the driving sits somewhere between GTA 5 and GTA 4: more weight, more physics, more damage. Streets are narrower and busier, so you have to pay attention.
+Most boats are at the Vice City harbor. Older ones can be hotwired, while Spawning Point says yachts and modern speedboats need the Key Cloner.
 
-- **Damage that matters:** After a hard crash, GamingTrend says your car starts pulling left or right. PlayStation Universe reports tires coming off and drivers flying through the windshield.
-- **Details:** Sports car brakes glow after high speed, and small bumps leave visible scratches.
-- **Fuel and charging:** Cars need gas, EVs need power. Run dry and the car sputters to a stop. Previews say you hold R2 or RT for about ten seconds at the pump.
-- **Repairs:** Gas stations and Pay 'n' Spray fix damaged cars.
-- **Not too strict:** Shacknews calls fuel and engine damage fairly lenient.
-- **Partner at the wheel:** GamingTrend says your partner's driving AI is dramatically better than in earlier games.
+## What is the fastest car in GTA 6?
 
-## Owning, registering, customizing
+Andrew Node's Thrax leads with a speed rating of 9.2 out of 10. The regular Truffade Thrax gets 8.7. These are the values WAiNK shows, since the game never gives a real top speed. The special version is free: scan ten [No Flusher Tags](/en/guides/gta-6-waink-scans-locations-how-many/) and follow the quest to Starfish Island. Registering it costs $70,000.
 
-- **Registration:** You can register stolen street cars for a fee. Shacknews says this happens at Pay 'n' Spray, and previews say high-end models only become available later.
-- **Garages:** You park your own cars at home or in garages.
-- **Trunk:** Room for weapons, bags and clothes. Shacknews says you can even save outfits to a vehicle, and previews say you can hide in the trunk.
-- **Customization:** Shacknews describes mod shops for each vehicle type, with upgrades inside and out. TheGamer talks about a ridiculous amount of modding options.
+## Stealing cars: which tool do you need?
+
+- **WAiNK app:** Before a theft, it shows the security level, the tool you need, the tracker, the registration cost and the resale value.
+- **Window or slim jim:** Enough for simpler cars. You start by smashing the window, the slim jim follows later.
+- **Key Cloner:** Needed for many supercars. You get it in Chapter 3 at the start of the mission Clonin' Keys, Makin' Gs.
+- **Trackers:** They report your position to the police. Kotaku says those cars are also harder to modify and sell.
+
+## Fuel: how often do you need to fill up?
+
+Not often. KeenGamer's examples of nonstop highway driving run from about 18 minutes for a Banshee to 29 minutes for a pickup. An electric sedan managed about 20.
+
+1. Press Down on the D-pad to see the gauge. Yellow means low, red means almost empty.
+2. Park next to a pump and open Services with X on PS5 or A on Xbox.
+3. Choose Refuel and hold R2 or RT for about 10 seconds. Games.gg saw prices between $29 and $48.
+
+Electric cars need an Electric Charger, which you find in the map index under Vehicles. If you run dry, the engine cuts out, but you can push the car to a nearby station.
+
+## Handling and damage
+
+TheGamer places the driving between GTA 4 and GTA 5: heavier and more physical than GTA 5, but still responsive. Streets are narrower and busier, so you have to pay attention.
+
+After a hard crash, your car pulls to one side. GamingTrend adds that front-end damage can knock out the headlights, which hurts because nights are properly dark. Gas stations fix minor damage. For anything serious, go to a Pay 'n' Spray or a mod shop.
+
+## Registering and customizing
+
+- **Registration:** A stolen car only becomes yours once you pay to register it. Our guide on [how to keep stolen cars](/en/guides/how-to-keep-stolen-cars-gta-6/) covers Moses, trackers and garage slots.
+- **Trunk:** Room for extra weapons and a change of clothes. Shacknews says you can even save outfits to a vehicle.
+- **Customization:** Shacknews describes mod shops for each vehicle type, with upgrades inside and out.
 
 ## Bonus vehicles from the editions
 
-Rockstar officially named these vehicles for the editions:
-
 | Vehicle | Type | Edition |
 |---|---|---|
-| '55 Vapid Stanier with a garage near Ocean Beach | classic | Vintage Vice City Pack, purchase before Nov 20 |
+| '55 Vapid Stanier with a Shore Court garage in Ocean Beach | classic | Vintage Vice City Pack, now €4.99 on its own in the PlayStation Store |
+| '90 Annis Elegy | sports car | GTA+ |
 | '95 Grotti Cheetah | sports car | Ultimate |
 | Dinka Enduro and Crest kayak | bike and boat for Jason's safehouse | Ultimate |
 | '67 Vapid Dominator Buggy with Paradise Garage | buggy | Ultimate |
@@ -116,11 +148,11 @@ Rockstar officially named these vehicles for the editions:
 | Ganado Retro Build | custom kit for Jason's Vapid Ganado | Ultimate |
 | Classic Car Collection | special job from Wyman | Ultimate |
 
-Vice says Ultimate content unlocks as you progress through the story, so the Cheetah, for example, only shows up later. Whether the upgrade is worth it is covered in our [editions comparison](/en/guides/gta-6-editions-standard-vs-ultimate/).
+Not everything is there from the start: Vice says the Cheetah only becomes available later in the game. Whether the upgrade is worth it is covered in our [editions comparison](/en/guides/gta-6-editions-standard-vs-ultimate/).
 
 ## Our tip
 
-Don't get greedy early on. Older cars without trackers are easier to steal, easier to sell and give the police less to work with. Scan every car with WAINK first, get it to the fence in one piece and keep an eye on the tank. Once you get your hands on a plane, use it for long trips, especially if you want to uncover the map. And keep spare clothes in the trunk, because they help with every getaway.
+Don't get greedy early on. Cars without trackers are easier to steal and easier to sell. Scan first and deliver the car in one piece, because damage lowers the price. For the map, grab the plane at Key Lento: PowerPyx recommends it for clearing the fog because its fuel lasts a long time.
 
 ## Keep reading
 
