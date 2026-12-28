@@ -291,8 +291,9 @@
         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-make-money-fast/"
       ],
       "spiel": "gta-6",
-      "status": "offen",
-      "hinzugefuegt": "2026-12-20"
+      "status": "zurueckgestellt",
+      "hinzugefuegt": "2026-12-20",
+      "grund": "Bestehender Guide gta-6-make-money-story-mode deckt das Thema ab (2026-12-28)"
     },
     {
       "keywordEn": "how to keep stolen cars GTA 6",
@@ -441,8 +442,70 @@
       "konkurrenz": [],
       "kategorie": "fundorte",
       "spiel": "gta-6",
+      "status": "erledigt",
+      "hinzugefuegt": "2026-12-25",
+      "slugEn": "gta-6-secret-radio-stations-how-to-unlock",
+      "slugDe": "gta-6-geheime-radiosender-freischalten",
+      "datum": "2026-12-28"
+    },
+    {
+      "keywordEn": "GTA 6 fastest cars best cars to steal",
+      "keywordDe": "GTA 6 schnellste Autos",
+      "frage": "What are the fastest and best cars to steal in GTA 6 and where to find them?",
+      "warum": "PC Gamer und viele Fan-Seiten ranken; Thrax, Emerus, Tracker und Registrierungskosten, Zahlen uneinheitlich, Belege pruefen",
+      "konkurrenz": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/"
+      ],
+      "kategorie": "fundorte",
+      "spiel": "gta-6",
       "status": "offen",
-      "hinzugefuegt": "2026-12-25"
+      "hinzugefuegt": "2026-12-28"
+    },
+    {
+      "keywordEn": "GTA 6 endings how to get the best ending",
+      "keywordDe": "GTA 6 Enden",
+      "frage": "How many endings does GTA 6 have and what decides them?",
+      "warum": "Zahl der Enden je Quelle 2 bis 14, vorherige Zurueckstellung am 25.12., nur mit starken Medien neu pruefen",
+      "konkurrenz": [
+        "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/"
+      ],
+      "kategorie": "wissen",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-28"
+    },
+    {
+      "keywordEn": "GTA 6 what to do after beating the story",
+      "keywordDe": "GTA 6 nach der Story was tun",
+      "frage": "What can you do after finishing the GTA 6 story?",
+      "warum": "Viele Post-Game-Guides (Fan-Seiten), Bankzahlen widerspruechlich, starke Medien suchen",
+      "konkurrenz": [],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-28"
+    },
+    {
+      "keywordEn": "GTA 6 key cloner tracker how to steal cars",
+      "keywordDe": "GTA 6 Autos stehlen Tracker Key Cloner",
+      "frage": "How does car theft work in GTA 6 with key cloners and trackers?",
+      "warum": "Game8 und Vice Vaulted ranken; bestehender Guide how-to-keep-stolen-cars pruefen, nur neuer Winkel",
+      "konkurrenz": [],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-28"
+    },
+    {
+      "keywordEn": "GTA 6 robberies how to",
+      "keywordDe": "GTA 6 Raubueberfaelle",
+      "frage": "How do robberies work in GTA 6 and what pays best?",
+      "warum": "Red Bull Beginner-Guide listet Robberies, Abgrenzung zu Bank-Guide und Geld-Guide pruefen",
+      "konkurrenz": [],
+      "kategorie": "geld",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-28"
     }
   ]
 }
