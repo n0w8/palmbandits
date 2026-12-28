@@ -24,25 +24,25 @@ Laut Vice und VGTimes hat der Dataminer Tex2 am 26. Dezember 2026 in den Spielda
 
 ## Was ist die Option "Reduce Vignetting" in GTA 6?
 
-Vignettierung ist der abgedunkelte Bildrand. Die Beschreibung der Option sagt laut Vice, dass sie diesen Effekt der Kamera abschwächt. Mehrere Medien weisen darauf hin, dass der Wortlaut nach einer Abschwächung klingt und nicht nach einem kompletten Abschalten. Das schreibt auch PlanetGTA6.
+Vignettierung ist der abgedunkelte Bildrand. Die Beschreibung der Option sagt laut Vice, dass sie diesen Effekt der Kamera abschwächt. Ganz verschwinden würde er nicht: Laut VGTimes und SixShore hat Tex2 später klargestellt, dass die Einstellung die Vignette nur schwächer macht und nicht abschalten kann.
 
 ## Ist die Option schon im Spiel nutzbar?
 
-Nach den Berichten nein. Laut VGTimes ist sie im Menü versteckt. SixShore berichtet, Tex2 halte es für möglich, dass Rockstar sie serverseitig freischaltet, ein Download wäre dann vielleicht nicht nötig. Das ist eine Vermutung des Dataminers.
+Nach den Berichten nein. Laut VGTimes ist sie im Menü versteckt. SixShore berichtet, Rockstar könne sie laut Tex2 serverseitig freischalten, ein Download wäre dann vielleicht nicht nötig. Das sagt der Dataminer, nicht Rockstar.
+
+## Was sagt Rockstar zur Vignette?
+
+Zur versteckten Option nichts. Vor dem Release nannte Michael Kane, Vice President of Dynamic Art bei Rockstar, die Vignette eine künstlerische Entscheidung und sagte, es gebe keinen Schalter dafür. Außerdem habe das Team einen Fehler behoben, durch den sie in manchen Situationen stärker ausfiel als gewollt. SixShore datiert die Aussage auf den 18. November und nennt Wccftech als Gesprächspartner.
 
 ## Was ist unklar?
 
 - Rockstar hat die Option nicht bestätigt und nennt keinen Termin (laut Vice).
-- Tex2 nennt keinen bestimmten Patch. PlanetGTA6 schreibt, die Berichte zu den Updates vom 30. November und 8. Dezember erwähnten keine Vignetten-Option.
+- Kein Bericht nennt den Patch, mit dem sie ins Spiel kam. SixShore hat die Patchnotes vom 30. November und 8. Dezember geprüft und nichts zur Vignette gefunden.
 - Ob die Option später sichtbar wird und wie stark sie wirkt, ist offen.
 
-## Wie ist die Lage bei den Patches?
+## Kann man die Vignette jetzt schon abschwächen?
 
-Rockstar liefert GTA 6 seit dem Start in regelmäßigen Updates nach. Laut Berichten gab es zuletzt die Patches vom 30. November und 8. Dezember, die vor allem Fehler im Missionsfortschritt behoben. Die Vignetten-Option stand in keinen offiziellen Patchnotes, die uns vorliegen. Deshalb bleibt sie vorerst ein Fund aus den Dateien und keine angekündigte Funktion.
-
-## Was das für dich heißt
-
-Du musst nichts tun. Mit der Vignette im Bild kommst du aktuell nur über die vorhandenen Anzeige-Einstellungen. Wie du Bild und Steuerung jetzt am besten einstellst, steht in unseren Guides. Wir melden uns, wenn Rockstar die Option offiziell macht.
+Nicht zuverlässig. VGTimes rät, unter Settings > Display > Visual Effects die drei Regler für Bildschirmeffekte zu senken, die ab Werk auf 5 stehen. Sie steuern Effekte für den Zustand deiner Figur, für Treffer und für Gefahr in der Nähe. SixShore sah bei niedrigeren Werten keinen klaren Unterschied. Finger weg von Downloads, die angeblich die versteckte Option freischalten.
 
 ## Weiterlesen
 

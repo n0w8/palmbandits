@@ -1,23 +1,11 @@
 {
   "hinweis": "Automatisch erzeugt von automation/guide-desk/top-seiten.mjs (lokale Aufgabe palmbandits-newsdesk-lokal, taeglich). Nicht von Hand bearbeiten. Aufrufe = Seitenaufrufe der letzten 30 Tage laut eigenem Zaehler.",
-  "stand": "2026-12-25T13:21:00.561Z",
+  "stand": "2026-12-28T13:22:33.577Z",
   "zeitraumTage": 30,
   "quelle": "Agentic OS /api/analytics, Eintrag palmbandits",
-  "aufrufe30d": 276,
-  "besucher30d": 204,
+  "aufrufe30d": 255,
+  "besucher30d": 192,
   "verlauf": [
-    {
-      "datum": "2026-11-26",
-      "wert": 15
-    },
-    {
-      "datum": "2026-11-27",
-      "wert": 14
-    },
-    {
-      "datum": "2026-11-28",
-      "wert": 15
-    },
     {
       "datum": "2026-11-29",
       "wert": 16
@@ -124,71 +112,79 @@
     },
     {
       "datum": "2026-12-25",
-      "wert": 7
+      "wert": 8
+    },
+    {
+      "datum": "2026-12-26",
+      "wert": 11
+    },
+    {
+      "datum": "2026-12-27",
+      "wert": 10
+    },
+    {
+      "datum": "2026-12-28",
+      "wert": 1
     }
   ],
   "laender": [
     {
       "label": "US",
-      "wert": 87
-    },
-    {
-      "label": "DE",
-      "wert": 18
+      "wert": 88
     },
     {
       "label": "AT",
-      "wert": 17
+      "wert": 15
     },
     {
-      "label": "CA",
+      "label": "DE",
       "wert": 14
     },
     {
-      "label": "SG",
-      "wert": 10
+      "label": "CA",
+      "wert": 13
     },
     {
-      "label": "GB",
-      "wert": 8
+      "label": "SG",
+      "wert": 12
     },
     {
       "label": "PL",
-      "wert": 6
+      "wert": 8
     },
     {
       "label": "SE",
-      "wert": 5
+      "wert": 4
     },
     {
       "label": "FR",
       "wert": 4
     },
     {
-      "label": "RO",
-      "wert": 4
+      "label": "CN",
+      "wert": 3
+    },
+    {
+      "label": "NL",
+      "wert": 3
     }
   ],
   "referrer": [
     {
       "label": "palmbandits.com",
-      "wert": 130
-    },
-    {
-      "label": "google.com",
-      "wert": 68
+      "wert": 127
     },
     {
       "label": "(direkt)",
       "wert": 68
     },
     {
-      "label": "ecosia.org",
-      "wert": 3
+      "label": "google.com",
+      "wert": 51
     },
     {
-      "label": "fuchsmedia.at",
-      "wert": 2
+      "label": "ecosia.org",
+      "wert": 3
     },
     {
       "label": "youtube.com",
@@ -205,18 +201,22 @@
     {
       "label": "duckduckgo.com",
       "wert": 1
+    },
+    {
+      "label": "fuchsmedia.at",
+      "wert": 1
     }
   ],
   "guides": [
     {
       "rang": 1,
-      "aufrufe": 26,
+      "aufrufe": 23,
       "titelEn": "GTA Online Money Guide: Best Ways to Make Money in 2026",
       "titelDe": "GTA Online Geld verdienen: Die besten Methoden 2026",
       "kategorie": "geld",
       "spiel": "gta-online",
       "pubDate": "2026-11-17T10:00:00+01:00",
-      "updatedDate": "2026-12-20T13:10:00+01:00",
+      "updatedDate": "2026-12-28T14:15:00+01:00",
       "de": {
         "pfad": "/guides/gta-online-geld-verdienen/",
         "datei": "src/content/guides/gta-online-geld-verdienen.md",
@@ -225,18 +225,18 @@
       "en": {
         "pfad": "/en/guides/gta-online-make-money/",
         "datei": "src/content/en/guides/gta-online-make-money.md",
-        "aufrufe": 26
+        "aufrufe": 23
       }
     },
     {
       "rang": 2,
       "aufrufe": 6,
-      "titelEn": "GTA Online Glitches: Why Money Glitches Can Cost You Your Account",
-      "titelDe": "GTA Online Glitches: Warum Money-Glitches dich den Account kosten",
+      "titelEn": "GTA Online Glitches: Ban Risk, Penalties and Appeals",
+      "titelDe": "GTA Online Glitches: Ban-Risiko, Strafen und Einspruch",
       "kategorie": "glitches",
       "spiel": "gta-online",
       "pubDate": "2026-11-16T16:00:00+01:00",
-      "updatedDate": null,
+      "updatedDate": "2026-12-28T14:15:00+01:00",
       "de": {
         "pfad": "/guides/gta-online-glitches-ban-risiko/",
         "datei": "src/content/guides/gta-online-glitches-ban-risiko.md",
@@ -390,26 +390,6 @@
     },
     {
       "rang": 10,
-      "aufrufe": 1,
-      "titelEn": "GTA 6 Map: Leonida and Vice City, Every Region Explained",
-      "titelDe": "GTA 6 Map: Leonida und Vice City, alle Regionen im Überblick",
-      "kategorie": "wissen",
-      "spiel": "gta-6",
-      "pubDate": "2026-11-18T00:30:00+01:00",
-      "updatedDate": null,
-      "de": {
-        "pfad": "/guides/gta-6-map-leonida-vice-city-regionen/",
-        "datei": "src/content/guides/gta-6-map-leonida-vice-city-regionen.md",
-        "aufrufe": 0
-      },
-      "en": {
-        "pfad": "/en/guides/gta-6-map-leonida-vice-city-regions/",
-        "datei": "src/content/en/guides/gta-6-map-leonida-vice-city-regions.md",
-        "aufrufe": 1
-      }
-    },
-    {
-      "rang": 11,
       "aufrufe": 0,
       "titelEn": "GTA 6 Cocaine Flamingos: How Many and Where to Find Them",
       "titelDe": "GTA 6 Kokain-Flamingos: Anzahl und genaue Fundorte",
@@ -429,7 +409,7 @@
       }
     },
     {
-      "rang": 12,
+      "rang": 11,
       "aufrufe": 0,
       "titelEn": "GTA 6 Magazines, Books and Comics: How Many You Need",
       "titelDe": "GTA 6 Magazine, Bücher und Comics: Wie viele du brauchst",
@@ -449,7 +429,7 @@
       }
     },
     {
-      "rang": 13,
+      "rang": 12,
       "aufrufe": 0,
       "titelEn": "How to Rob Bank Vaults in GTA 6: Unlock, Payouts, Escape",
       "titelDe": "GTA 6 Banktresor ausrauben: Freischalten, Beute, Flucht",
@@ -469,7 +449,7 @@
       }
     },
     {
-      "rang": 14,
+      "rang": 13,
       "aufrufe": 0,
       "titelEn": "GTA 6 Collectible Cards: All 18 Sets, Prices and 100%",
       "titelDe": "GTA 6 Sammelkarten: Alle 18 Sets, Preise und 100 Prozent",
@@ -489,7 +469,7 @@
       }
     },
     {
-      "rang": 15,
+      "rang": 14,
       "aufrufe": 0,
       "titelEn": "GTA 6 Best Settings for PS5 and Xbox: What to Change First",
       "titelDe": "GTA 6 beste Einstellungen für PS5 und Xbox im Überblick",
@@ -509,7 +489,7 @@
       }
     },
     {
-      "rang": 16,
+      "rang": 15,
       "aufrufe": 0,
       "titelEn": "GTA 6 Aim Assist: Lock-On, Partial and Free Aim Explained",
       "titelDe": "GTA 6 Zielhilfe: Lock-On, Partial und Free Aim erklärt",
@@ -529,7 +509,7 @@
       }
     },
     {
-      "rang": 17,
+      "rang": 16,
       "aufrufe": 0,
       "titelEn": "How to Change Clothes in GTA 6: Wardrobe, Trunk, Haircuts",
       "titelDe": "GTA 6 Kleidung ändern: Garderobe, Kofferraum, Friseur",
@@ -549,7 +529,7 @@
       }
     },
     {
-      "rang": 18,
+      "rang": 17,
       "aufrufe": 0,
       "titelEn": "How to Fast Travel in GTA 6: Taxis, RydeMe and Costs",
       "titelDe": "GTA 6 Schnellreise: Taxi, RydeMe und Kosten erklärt",
@@ -569,7 +549,7 @@
       }
     },
     {
-      "rang": 19,
+      "rang": 18,
       "aufrufe": 0,
       "titelEn": "Best GTA 6 Controller Settings: Aim, Sensitivity, Deadzone",
       "titelDe": "Beste GTA 6 Controller-Einstellungen: Zielhilfe, Empfindlichkeit",
@@ -589,7 +569,7 @@
       }
     },
     {
-      "rang": 20,
+      "rang": 19,
       "aufrufe": 0,
       "titelEn": "GTA 6 Missables and Points of No Return by Chapter",
       "titelDe": "GTA 6 Verpassbares: Point of No Return pro Kapitel",
@@ -609,7 +589,7 @@
       }
     },
     {
-      "rang": 21,
+      "rang": 20,
       "aufrufe": 0,
       "titelEn": "GTA 6 Mission List: How Many Missions and Chapters Are There?",
       "titelDe": "GTA 6 Missionsliste: Wie viele Missionen und Kapitel gibt es?",
@@ -629,7 +609,7 @@
       }
     },
     {
-      "rang": 22,
+      "rang": 21,
       "aufrufe": 0,
       "titelEn": "GTA 6 Hidden Controls: Secret Moves the Game Never Explains",
       "titelDe": "GTA 6 versteckte Steuerung: Geheime Moves, die das Spiel nie erklärt",
@@ -649,7 +629,7 @@
       }
     },
     {
-      "rang": 23,
+      "rang": 22,
       "aufrufe": 0,
       "titelEn": "Can You Replay Missions in GTA 6? Retry, Restart, Saves",
       "titelDe": "GTA 6 Missionen wiederholen: Checkpoint, Neustart, Speicher",
@@ -669,7 +649,7 @@
       }
     },
     {
-      "rang": 24,
+      "rang": 23,
       "aufrufe": 0,
       "titelEn": "How to Save in GTA 6: Manual Saves, Autosave and Slots",
       "titelDe": "GTA 6 speichern: Manuell, Autosave und Speicherplätze erklärt",
@@ -689,7 +669,7 @@
       }
     },
     {
-      "rang": 25,
+      "rang": 24,
       "aufrufe": 0,
       "titelEn": "GTA 6 Trophy List: All 55 Trophies and Platinum Guide",
       "titelDe": "GTA 6 Trophäen: Alle 55 Trophäen und Platin Guide",
@@ -709,7 +689,7 @@
       }
     },
     {
-      "rang": 26,
+      "rang": 25,
       "aufrufe": 0,
       "titelEn": "How Long to Beat GTA 6: Story Length and Completion Time",
       "titelDe": "GTA 6 Spielzeit: Wie lange dauert die Story und 100 Prozent?",
@@ -729,7 +709,7 @@
       }
     },
     {
-      "rang": 27,
+      "rang": 26,
       "aufrufe": 0,
       "titelEn": "GTA 6 Radio Stations: Every Confirmed Station, Host and Song",
       "titelDe": "GTA 6 Radiosender: Alle bestätigten Sender, Moderatoren und Songs",
@@ -749,7 +729,7 @@
       }
     },
     {
-      "rang": 28,
+      "rang": 27,
       "aufrufe": 0,
       "titelEn": "GTA 6 Money Guide: Robberies, Fences and Early Cash Tips",
       "titelDe": "GTA 6 Geld verdienen: Raubzüge, Hehler und Tipps für den Start",
@@ -769,7 +749,7 @@
       }
     },
     {
-      "rang": 29,
+      "rang": 28,
       "aufrufe": 0,
       "titelEn": "GTA 6 Graphics and FPS: PS5, PS5 Pro and Xbox Tech Check",
       "titelDe": "GTA 6 Grafik und FPS: PS5, PS5 Pro und Xbox im Technik-Check",
@@ -789,7 +769,7 @@
       }
     },
     {
-      "rang": 30,
+      "rang": 29,
       "aufrufe": 0,
       "titelEn": "GTA 6 Tips for Your First Hours: The Gameplay Systems You Should Know",
       "titelDe": "GTA 6 Tipps für die ersten Stunden: Diese Spielsysteme solltest du kennen",
@@ -809,7 +789,7 @@
       }
     },
     {
-      "rang": 31,
+      "rang": 30,
       "aufrufe": 0,
       "titelEn": "GTA 6 Editions: Standard or Ultimate, What's Inside?",
       "titelDe": "GTA 6 Editionen: Standard oder Ultimate, was steckt drin?",
@@ -829,7 +809,7 @@
       }
     },
     {
-      "rang": 32,
+      "rang": 31,
       "aufrufe": 0,
       "titelEn": "Jason and Lucia: Who the GTA 6 Protagonists Are",
       "titelDe": "Jason und Lucia: Wer die Hauptfiguren von GTA 6 sind",
@@ -845,6 +825,26 @@
       "en": {
         "pfad": "/en/guides/gta-6-jason-lucia-characters-guide/",
         "datei": "src/content/en/guides/gta-6-jason-lucia-characters-guide.md",
+        "aufrufe": 0
+      }
+    },
+    {
+      "rang": 32,
+      "aufrufe": 0,
+      "titelEn": "GTA 6 Map: Leonida and Vice City, Every Region Explained",
+      "titelDe": "GTA 6 Map: Leonida und Vice City, alle Regionen im Überblick",
+      "kategorie": "wissen",
+      "spiel": "gta-6",
+      "pubDate": "2026-11-18T00:30:00+01:00",
+      "updatedDate": null,
+      "de": {
+        "pfad": "/guides/gta-6-map-leonida-vice-city-regionen/",
+        "datei": "src/content/guides/gta-6-map-leonida-vice-city-regionen.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-map-leonida-vice-city-regions/",
+        "datei": "src/content/en/guides/gta-6-map-leonida-vice-city-regions.md",
         "aufrufe": 0
       }
     },
@@ -892,26 +892,32 @@
   "seiten": [
     {
       "pfad": "/en/",
-      "aufrufe": 79,
+      "aufrufe": 83,
       "typ": "start",
       "sprache": "en"
     },
     {
       "pfad": "/",
-      "aufrufe": 37,
+      "aufrufe": 31,
       "typ": "start",
       "sprache": "de"
     },
     {
+      "pfad": "/en/guides/gta-online-make-money/",
+      "aufrufe": 23,
+      "typ": "guide",
+      "sprache": "en"
+    },
+    {
       "pfad": "/en/news/2026-11-18-gta-6-story-world-spoiler-free-reviews/",
-      "aufrufe": 30,
+      "aufrufe": 15,
       "typ": "news",
       "sprache": "en"
     },
     {
-      "pfad": "/en/guides/gta-online-make-money/",
-      "aufrufe": 26,
-      "typ": "guide",
+      "pfad": "/en/radio/",
+      "aufrufe": 10,
+      "typ": "sonstiges",
       "sprache": "en"
     },
     {
@@ -927,19 +933,7 @@
       "sprache": "en"
     },
     {
-      "pfad": "/news/2026-11-18-gta-6-story-welt-spoilerfrei-tests/",
-      "aufrufe": 5,
-      "typ": "news",
-      "sprache": "de"
-    },
-    {
       "pfad": "/en/shop/",
-      "aufrufe": 5,
-      "typ": "sonstiges",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/en/radio/",
       "aufrufe": 5,
       "typ": "sonstiges",
       "sprache": "en"
@@ -957,15 +951,21 @@
       "sprache": "en"
     },
     {
+      "pfad": "/news/2026-11-18-gta-6-story-welt-spoilerfrei-tests/",
+      "aufrufe": 4,
+      "typ": "news",
+      "sprache": "de"
+    },
+    {
       "pfad": "/en/news/2026-11-18-gta-6-criticism-weaknesses-reviews/",
       "aufrufe": 4,
       "typ": "news",
       "sprache": "en"
     },
     {
-      "pfad": "/en/guides/category/glitches/",
+      "pfad": "/en/news/",
       "aufrufe": 3,
-      "typ": "guide-kategorie",
+      "typ": "sonstiges",
       "sprache": "en"
     },
     {
@@ -984,18 +984,6 @@
       "pfad": "/en/news/2026-11-18-gta-6-length-according-to-reviews/",
       "aufrufe": 3,
       "typ": "news",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/news/",
-      "aufrufe": 2,
-      "typ": "sonstiges",
-      "sprache": "de"
-    },
-    {
-      "pfad": "/en/community/",
-      "aufrufe": 2,
-      "typ": "sonstiges",
       "sprache": "en"
     },
     {
@@ -1041,6 +1029,12 @@
       "sprache": "en"
     },
     {
+      "pfad": "/en/news/2026-12-08-gta-6-snow-found-in-game-files-modder/",
+      "aufrufe": 2,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
       "pfad": "/en/news/2026-12-06-gta-6-playtime-40-percent-console-circana/",
       "aufrufe": 2,
       "typ": "news",
@@ -1065,45 +1059,9 @@
       "sprache": "en"
     },
     {
-      "pfad": "/en/news/2026-11-20-gta-6-bigfoot-ufos-no-disney-world/",
-      "aufrufe": 1,
-      "typ": "news",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/en/news/2026-11-20-gta-6-20-million-pre-orders-estimate/",
-      "aufrufe": 1,
-      "typ": "news",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/en/guides/gta-6-map-leonida-vice-city-regions/",
-      "aufrufe": 1,
-      "typ": "guide",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/guides/kategorie/glitches/",
-      "aufrufe": 1,
-      "typ": "guide-kategorie",
-      "sprache": "de"
-    },
-    {
-      "pfad": "/news/2026-11-20-gta-6-ultimate-edition-boni-nur-kapitel-1/",
-      "aufrufe": 1,
-      "typ": "news",
-      "sprache": "de"
-    },
-    {
       "pfad": "/en/news/2026-11-20-gta-6-ultimate-edition-bonuses-chapter-1-only/",
       "aufrufe": 1,
       "typ": "news",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/en/news/",
-      "aufrufe": 1,
-      "typ": "sonstiges",
       "sprache": "en"
     },
     {
@@ -1137,9 +1095,9 @@
       "sprache": "de"
     },
     {
-      "pfad": "/en/news/2026-12-08-gta-6-snow-found-in-game-files-modder/",
+      "pfad": "/en/community/",
       "aufrufe": 1,
-      "typ": "news",
+      "typ": "sonstiges",
       "sprache": "en"
     },
     {
@@ -1210,6 +1168,24 @@
     },
     {
       "pfad": "/en/news/2026-12-08-gta-6-angry-npcs-rockstar-explains-why/",
+      "aufrufe": 1,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-12-23-gta-6-story-expansion-five-chapters-rumor/",
+      "aufrufe": 1,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-12-18-gta-6-collectible-figures-sideshow-rockstar/",
+      "aufrufe": 1,
+      "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-12-25-gta-online-christmas-week-two-snow-update/",
       "aufrufe": 1,
       "typ": "news",
       "sprache": "en"

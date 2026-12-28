@@ -25,25 +25,25 @@ According to Vice and VGTimes, the dataminer Tex2 found an option called "Reduce
 
 ## What is the Reduce Vignetting option in GTA 6?
 
-Vignetting is the darkened edge of the screen. Per Vice, the option's in-game description says it softens this camera effect. Several outlets point out that the wording suggests a reduction rather than switching the effect off completely, PlanetGTA6 among them.
+Vignetting is the darkened edge of the screen. Per Vice, the option's description says it softens this camera effect. It would not remove it: according to VGTimes and SixShore, Tex2 later clarified that the setting only weakens the vignette and cannot switch it off.
 
 ## Can you use the option in GTA 6 yet?
 
-Based on the reports, no. VGTimes says it is hidden from the menu. SixShore reports that Tex2 thinks Rockstar could enable it server-side, which might mean no download is needed. That is the dataminer's guess.
+Based on the reports, no. VGTimes says it is hidden from the menu. SixShore reports that Tex2 says Rockstar could enable it server-side, which might mean no download is needed. That is the dataminer's claim, not Rockstar's.
+
+## What has Rockstar said about the vignette?
+
+Nothing about the hidden option. Before launch, Michael Kane, Rockstar's Vice President of Dynamic Art, called the vignette an artistic choice and said there was no toggle. He also said the team had fixed a bug that made it stronger than intended in some situations. SixShore dates the statement to November 18 and names Wccftech as the outlet he spoke to.
 
 ## What is still unclear?
 
 - Rockstar has not confirmed the option or given a date (per Vice).
-- Tex2 does not name a specific patch. PlanetGTA6 says coverage of the November 30 and December 8 updates mentions no vignette option.
+- None of the reports names the patch that added it. SixShore checked the notes for the November 30 and December 8 updates and found no mention of the vignette.
 - Whether the option becomes visible later, and how strong it is, is open.
 
-## Where do the patches stand?
+## Can you reduce the vignette right now?
 
-Rockstar has shipped regular GTA 6 updates since launch. Reports name patches on November 30 and December 8, mainly fixing mission progress bugs. The vignette option appears in no official patch notes we have seen. That is why it remains a find in the files and not an announced feature for now.
-
-## What this means for you
-
-You do not need to do anything. For now, the existing display settings are all you have. Our guides cover the best picture and control setup today. We will update this if Rockstar makes the option official.
+Not reliably. VGTimes suggests lowering the three screen effect sliders under Settings > Display > Visual Effects, which are set to 5 by default. They control effects tied to your character's condition, incoming hits and nearby threats. SixShore saw no clear difference when it tried lower values. Stay away from downloads that claim to unlock the hidden option.
 
 ## Read on
 
