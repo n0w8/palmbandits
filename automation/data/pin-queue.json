@@ -1,40 +1,18 @@
 {
-  "updated": "2026-12-27T22:07:46.825Z",
+  "updated": "2026-12-28T14:06:37.783Z",
   "pins": [
-    {
-      "id": "news-2026-12-25-gta-online-weihnachtswoche-zwei-schnee-update",
-      "type": "news",
-      "board": "news",
-      "title": "GTA Online Weihnachtswoche 2: Schnee, 5x Pizza, 200.000 GTA$",
-      "description": "Das GTA Online Update vom 23. bis 29. Dezember bringt Schnee, 5x Pizza-Lieferungen und 200.000 GTA$ für die Weekly Challenge. Der MonstroCiti bleibt gratis. Alle bestätigten Fakten und was das für dich heißt, liest du auf Palm Bandits. #gtaonline #gtanews #gaming",
-      "link": "https://palmbandits.com/news/2026-12-25-gta-online-weihnachtswoche-zwei-schnee-update/?utm_source=pinterest&utm_medium=social&utm_campaign=news&utm_content=news-2026-12-25-gta-online-weihnachtswoche-zwei-schnee-update",
-      "altText": "News-Grafik zu GTA Online: \"GTA Online Weihnachtswoche 2: Schnee, 5x Pizza, 200.000 GTA$\" in großer Schrift, darunter eine kurze Zusammenfassung und das Hype-Level als Sterne.",
-      "design": {
-        "type": "news",
-        "headline": "GTA Online Weihnachtswoche 2: Schnee, 5x Pizza, 200.000 GTA$",
-        "text": "Das GTA Online Update vom 23. bis 29. Dezember bringt Schnee, 5x Pizza-Lieferungen und 200.000 GTA$ für die Weekly Challenge. Der MonstroCiti bleibt gratis.",
-        "hype": 3,
-        "breaking": false,
-        "rumor": false,
-        "date": "25.12.2026",
-        "cta": "Alle Infos lesen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/news-2026-12-25-gta-online-weihnachtswoche-zwei-schnee-update.png",
-      "createdAt": "2026-12-25T12:05:41.303Z"
-    },
     {
       "id": "guide-gta-online-geld-verdienen",
       "type": "guide",
       "board": "guides",
       "title": "GTA Online Geld verdienen: Die besten Methoden 2026",
-      "description": "GTA Online Geld verdienen im November 2026: Heists, Verträge, Geschäfte und Wochen-Boni im Vergleich. So holst du nach den Kürzungen das meiste raus. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gtaonline #gtaguide #gtageld",
+      "description": "GTA Online Geld verdienen im Dezember 2026: Auszahlungen, Kosten und Wartezeiten für Heists, Verträge und Geschäfte nach den Kürzungen vom Juli. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gtaonline #gtaguide #gtageld",
       "link": "https://palmbandits.com/guides/gta-online-geld-verdienen/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-online-geld-verdienen",
       "altText": "Pin-Grafik zum GTA Online Guide \"GTA Online Geld verdienen\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
       "design": {
         "type": "guide",
         "headline": "GTA Online Geld verdienen",
-        "text": "GTA Online Geld verdienen im November 2026: Heists, Verträge, Geschäfte und Wochen-Boni im Vergleich. So holst du nach den Kürzungen das meiste raus.",
+        "text": "GTA Online Geld verdienen im Dezember 2026: Auszahlungen, Kosten und Wartezeiten für Heists, Verträge und Geschäfte nach den Kürzungen vom Juli.",
         "bullets": [
           "Die besten Methoden im Vergleich",
           "Ohne Startkapital: die ersten Millionen",
@@ -2951,7 +2929,7 @@
       "id": "guide-gta-online-glitches-ban-risiko",
       "type": "guide",
       "board": "guides",
-      "title": "GTA Online Glitches: Warum Money-Glitches dich den Account kosten",
+      "title": "GTA Online Glitches: Ban-Risiko, Strafen und Einspruch",
       "description": "GTA Online Glitches und Ban-Risiko: Was Rockstar bei Money- und Dupe-Glitches macht, welche Strafen drohen und wie du stattdessen sicher Geld verdienst. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gtaonline #gtaguide #gtatipps",
       "link": "https://palmbandits.com/guides/gta-online-glitches-ban-risiko/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-online-glitches-ban-risiko",
       "altText": "Pin-Grafik zum GTA Online Guide \"GTA Online Glitches\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
@@ -3204,7 +3182,7 @@
       "title": "GTA Online Glitches: 7 Glitches auf einen Blick",
       "description": "7 Glitches für GTA Online kompakt zusammengefasst: Was ist überhaupt ein Glitch?, Was Rockstar bei Exploits typischerweise macht, Echte Fälle aus der Vergangenheit und mehr. Alle Details stehen im Guide auf Palm Bandits. #gtaonline #gtatipps #gaming",
       "link": "https://palmbandits.com/guides/gta-online-glitches-ban-risiko/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-online-glitches-ban-risiko",
-      "altText": "Liste mit 7 Glitches für GTA Online: Was ist überhaupt ein Glitch?, Was Rockstar bei Exploits typischerweise macht, Echte Fälle aus der Vergangenheit, Woran du einen riskanten Trick erkennst, Fake-Generatoren und Phishing, Mod-Menüs und \"Recovery\"-Angebote, Wenn du doch erwischt wurdest.",
+      "altText": "Liste mit 7 Glitches für GTA Online: Was ist überhaupt ein Glitch?, Was Rockstar bei Exploits typischerweise macht, Echte Fälle aus der Vergangenheit, Woran du einen riskanten Trick erkennst, Fake-Generatoren und Phishing, Mod-Menüs und \"Recovery\"-Angebote, In GTA Online gebannt: Kann man Einspruch einlegen?.",
       "design": {
         "type": "tips",
         "headline": "GTA Online Glitches",
@@ -3215,7 +3193,7 @@
           "Woran du einen riskanten Trick erkennst",
           "Fake-Generatoren und Phishing",
           "Mod-Menüs und \"Recovery\"-Angebote",
-          "Wenn du doch erwischt wurdest"
+          "In GTA Online gebannt: Kann man Einspruch einlegen?"
         ],
         "count": 7,
         "word": "GLITCHES",
