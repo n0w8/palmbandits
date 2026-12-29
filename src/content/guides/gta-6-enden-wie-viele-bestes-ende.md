@@ -1,7 +1,8 @@
 ---
 title: "GTA 6 Enden: Alle 8 erklärt und so bekommst du das beste"
-description: "GTA 6 Enden erklärt: So löst du alle acht Varianten aus, bekommst das beste Ende und weißt, was du vor Protective Custody vorbereiten musst."
+description: "GTA 6 Enden erklärt: So löst du alle acht Varianten aus, bekommst das beste Ende und weißt, was du vor der Mission Protective Custody erledigen musst."
 pubDate: 2026-12-29T20:11:00+01:00
+updatedDate: 2026-12-29T21:31:00+01:00
 game: gta-6
 category: wissen
 tags: ["GTA 6 Enden", "GTA 6 bestes Ende", "GTA 6 geheimes Ende", "GTA 6 Swim for It", "GTA 6 Méndez", "GTA 6 Finale"]
@@ -45,6 +46,16 @@ sources:
     url: "https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/"
   - name: "AllThings.How: GTA 6 relationship levels"
     url: "https://allthings.how/gta-6-relationship-levels-hot-together/"
+  - name: "XboxPlay: How to lock Hot Together in GTA 6"
+    url: "https://xboxplay.games/gta-6/gta-6-how-to-stop-relationship-decay-lock-hot-together-77908"
+  - name: "KeenGamer: GTA 6 Protective Custody walkthrough"
+    url: "https://www.keengamer.com/articles/guides/gta-6-protective-custody-walkthrough/"
+  - name: "PowerPyx: GTA 6 all endings guide"
+    url: "https://www.powerpyx.com/gta-6-all-endings-guide/"
+  - name: "GTA Wiki: Endings in Grand Theft Auto VI"
+    url: "https://gta.wiki/w/GTA_VI_Endings"
+  - name: "Beebom: GTA 6 Hey Arnold mission"
+    url: "https://beebom.com/gta-6-hey-arnold-mission/amp/"
 bot: true
 author: "Palm Bandits Redaktion"
 ---
@@ -60,7 +71,7 @@ The Loadout, KeenGamer und NiaDB kommen jeweils auf acht. Die Namen in der Tabel
 | Ende | Ort | So löst du es aus | Wer überlebt |
 | --- | --- | --- | --- |
 | Two Years Later (bestes) | Brücke | Höchste Beziehungsstufe, saubere Profile, 2.000.000 Dollar gespart, Swim for It, Exit | Beide, wieder vereint |
-| Jason Takes the Fall | Brücke | Gleiche Entscheidungen, aber weniger als 2.000.000 Dollar gespart | Beide, Jason im Gefängnis |
+| Jason Takes the Fall | Brücke | Gleiche Entscheidungen, Profile auf Professional oder Hardened, weniger als 2.000.000 Dollar gespart | Beide, Jason im Gefängnis |
 | Failed Escape | Brücke | Swim for It mit brutalem Profil oder Exit verpasst | Niemand |
 | No Surrender | Brücke | An der Straßensperre No Surrender wählen | Niemand |
 | Jason Escapes with Rocco (geheim) | Turm | Paar getrennt, beide Professional, mindestens 500.000 Dollar gespart | Beide, getrennt |
@@ -74,9 +85,9 @@ Andere Seiten zählen anders: SVG und Digit beschreiben sechs Enden, Gfinity sie
 
 Erledige die Vorbereitung, solange du noch frei spielen kannst. Die Grenze ist Protective Custody in Kapitel 5.
 
-1. **Bring die Beziehung auf Hot Together (4/4).** Mit Beginn der letzten Etappe ist die Stufe gesperrt.
+1. **Bring die Beziehung auf Hot Together (4/4).** Sobald du die Abfrage vor den letzten Missionen bestätigst, ist die Stufe gesperrt.
 2. **Bring Jason und Lucia auf Professional.** Beide haben ein eigenes Criminal Profile, prüfe also jedes einzeln.
-3. **Zahle 2.000.000 Dollar in die Family Savings ein.** Nur dieses BuckMe-Konto zählt, Bargeld nicht.
+3. **Zahle 2.000.000 Dollar in die Family Savings ein.** Nur dieses BuckMe-Konto zählt, Bargeld nicht. Behalte zusätzlich 150.000 Dollar zurück: So viel verlangt Abe, und erst nach der Zahlung wird Protective Custody freigeschaltet.
 4. **Speichere manuell** auf einen eigenen Platz.
 5. **Triff Abe und wähle Proceed.** Fehlt noch etwas, nimm Postpone.
 6. **Erschieße Méndez** am Ende von Protective Custody.
@@ -149,11 +160,12 @@ Praktisch ist deshalb diese Reihenfolge:
 
 ## Was noch unklar ist
 
-- **Das Sparziel:** Die meisten Guides nennen 2.000.000 Dollar, SVG 2,5 Millionen und Digit 3 Millionen. Im Epilog taucht eine Zahlung über 2,5 Millionen auf, das könnte einen Teil der Verwirrung erklären.
 - **Ob Hardened für das beste Ende reicht:** Digit sagt ja, games.gg zweifelt daran. Mit Professional gehst du sicher.
-- **Ab wann Failed Escape droht:** The Loadout, KeenGamer und games.gg sagen ab Violent, Beebom und Gfinity erst ab Psycho.
-- **Der genaue Auslöser für das Rocco-Ende:** Laut The Loadout sind sich Spieler uneins, was mit Méndez passieren muss. NiaDB hatte noch kein Video mit dem ganzen Weg gefunden.
-- **Wie das Spiel die Werte gewichtet:** Rockstar hat keine Bedingungen veröffentlicht, und Patches könnten sie ändern.
+- **Ab wann Failed Escape droht:** The Loadout, KeenGamer, games.gg und das GTA Wiki sagen ab Violent. Beebom, Gfinity und Digit sagen erst ab Psycho, und laut Red Bull kann sich eine Figur mit Violent noch ergeben. Bleibst du unter Violent, kann es dir egal sein.
+- **Was vor dem Turm mit Méndez passieren muss:** Bei PowerPyx und GameLeap führt Take Deal zum Turm. KeenGamer, TechWiser und das GTA Wiki sagen, du erschießt ihn und landest wegen der schwachen Beziehung dort. Klappt ein Weg nicht, lade neu und nimm den anderen. Das rät The Loadout auch für das Rocco-Ende.
+- **Wie das Spiel die Werte gewichtet:** Rockstar hat die Bedingungen nicht veröffentlicht. Laut The Loadout hat Rob Nelson von Rockstar North gesagt, das sei Absicht.
+
+Beim Sparziel ist die Lage ziemlich klar. SVG nennt zwar 2,5 Millionen und Digit 3 Millionen Dollar, die meisten Guides aber 2.000.000. games.gg erklärt die höhere Zahl: Das Ersparte wächst, deshalb werden im Epilog 2.500.000 Dollar ausgezahlt.
 
 ## Weiterlesen
 

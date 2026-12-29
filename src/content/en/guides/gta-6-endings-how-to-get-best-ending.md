@@ -2,6 +2,7 @@
 title: "GTA 6 Endings: All 8 Explained and How to Get the Best One"
 description: "GTA 6 endings explained: what triggers all eight finales, how to get the best ending, and which choices and stats you need before Protective Custody."
 pubDate: 2026-12-29T20:11:00+01:00
+updatedDate: 2026-12-29T21:31:00+01:00
 game: gta-6
 category: wissen
 tags: ["GTA 6 endings", "GTA 6 best ending", "GTA 6 secret ending", "GTA 6 Swim for It", "GTA 6 Take Deal", "GTA 6 Protective Custody"]
@@ -45,6 +46,16 @@ sources:
     url: "https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/"
   - name: "AllThings.How: GTA 6 relationship levels"
     url: "https://allthings.how/gta-6-relationship-levels-hot-together/"
+  - name: "XboxPlay: How to lock Hot Together in GTA 6"
+    url: "https://xboxplay.games/gta-6/gta-6-how-to-stop-relationship-decay-lock-hot-together-77908"
+  - name: "KeenGamer: GTA 6 Protective Custody walkthrough"
+    url: "https://www.keengamer.com/articles/guides/gta-6-protective-custody-walkthrough/"
+  - name: "PowerPyx: GTA 6 all endings guide"
+    url: "https://www.powerpyx.com/gta-6-all-endings-guide/"
+  - name: "GTA Wiki: Endings in Grand Theft Auto VI"
+    url: "https://gta.wiki/w/GTA_VI_Endings"
+  - name: "Beebom: GTA 6 Hey Arnold mission"
+    url: "https://beebom.com/gta-6-hey-arnold-mission/amp/"
 bot: true
 author: "Palm Bandits Editorial"
 translationOf: "gta-6-enden-wie-viele-bestes-ende"
@@ -61,7 +72,7 @@ The Loadout, KeenGamer and NiaDB each arrive at eight. The names below are label
 | Ending | Where | How you get it | Who survives |
 | --- | --- | --- | --- |
 | Two Years Later (best) | Bridge | Top relationship, clean profiles, $2,000,000 saved, Swim for It, Exit | Both, reunited |
-| Jason Takes the Fall | Bridge | Same choices, but less than $2,000,000 saved | Both, Jason in prison |
+| Jason Takes the Fall | Bridge | Same choices, profiles at Professional or Hardened, less than $2,000,000 saved | Both, Jason in prison |
 | Failed Escape | Bridge | Swim for It with a violent profile, or missing the Exit prompt | Nobody |
 | No Surrender | Bridge | Choose No Surrender at the roadblock | Nobody |
 | Jason Escapes with Rocco (secret) | Tower | Couple split up, both Professional, at least $500,000 saved | Both, apart |
@@ -75,9 +86,9 @@ Other sites count differently. SVG and Digit describe six endings, Gfinity seven
 
 Get the preparation done while you are still in free roam. Protective Custody in Chapter 5 is the cutoff.
 
-1. **Raise the relationship to Hot Together (4/4).** It locks once the final stretch begins.
+1. **Raise the relationship to Hot Together (4/4).** It locks as soon as you confirm the prompt that starts the final missions.
 2. **Get Jason and Lucia to Professional.** Each has a separate Criminal Profile, so check both.
-3. **Deposit $2,000,000 in Family Savings.** Only money in this BuckMe account counts, not your cash.
+3. **Deposit $2,000,000 in Family Savings.** Only money in this BuckMe account counts, not your cash. Keep another $150,000 back: that is Abe's fee, and Protective Custody only unlocks once you pay it.
 4. **Make a manual save** in its own slot.
 5. **Meet Abe and choose Proceed.** If something is missing, choose Postpone.
 6. **Shoot Méndez** at the end of Protective Custody.
@@ -150,11 +161,12 @@ That makes this order practical:
 
 ## What is still unclear
 
-- **The savings target:** most guides say $2,000,000. SVG names $2.5 million and Digit $3 million. A $2.5 million payment appears in the epilogue, which may explain part of the confusion.
 - **Whether Hardened is enough for the best ending:** Digit says yes, while games.gg doubts it. Professional is the safe choice.
-- **Where the limit for Failed Escape lies:** The Loadout, KeenGamer and games.gg start at Violent, Beebom and Gfinity only at Psycho.
-- **The exact trigger for the Rocco ending:** The Loadout reports that players disagree on what to do with Méndez, and NiaDB had not found a video of the full route.
-- **How the game weighs each value:** Rockstar has not published any conditions, and patches could change them.
+- **Where the limit for Failed Escape lies:** The Loadout, KeenGamer, games.gg and the GTA Wiki start at Violent. Beebom, Gfinity and Digit start at Psycho, and Red Bull says a Violent character can still surrender. Stay below Violent and it does not matter.
+- **What you do with Méndez before the tower:** PowerPyx and GameLeap put the tower behind Take Deal. KeenGamer, TechWiser and the GTA Wiki say you shoot him and the weak relationship sends you there. If one route fails, reload and try the other, as The Loadout suggests for the Rocco ending.
+- **How the game weighs each value:** Rockstar has not published the conditions. According to The Loadout, Rob Nelson of Rockstar North has said that is deliberate.
+
+The savings target looks settled. SVG names $2.5 million and Digit $3 million, but most guides say $2,000,000, and games.gg explains the higher figure: the deposit grows, so the epilogue pays out $2,500,000.
 
 ## Read on
 
