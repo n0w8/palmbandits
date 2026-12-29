@@ -461,8 +461,9 @@
       ],
       "kategorie": "fundorte",
       "spiel": "gta-6",
-      "status": "offen",
-      "hinzugefuegt": "2026-12-28"
+      "status": "zurueckgestellt",
+      "hinzugefuegt": "2026-12-28",
+      "grund": "Schon im Vehicles-Guide (Thrax 9.2, 70.000 Registrierung) beantwortet, Ranglisten und Emerus/Vitello-Details widerspruechlich (2026-12-29)"
     },
     {
       "keywordEn": "GTA 6 endings how to get the best ending",
@@ -485,8 +486,11 @@
       "konkurrenz": [],
       "kategorie": "tipps",
       "spiel": "gta-6",
-      "status": "offen",
-      "hinzugefuegt": "2026-12-28"
+      "status": "erledigt",
+      "hinzugefuegt": "2026-12-28",
+      "slugEn": "gta-6-what-to-do-after-beating-the-story",
+      "slugDe": "gta-6-nach-der-story-was-tun-freies-spiel",
+      "datum": "2026-12-29"
     },
     {
       "keywordEn": "GTA 6 key cloner tracker how to steal cars",
