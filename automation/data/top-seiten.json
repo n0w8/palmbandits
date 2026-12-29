@@ -1,15 +1,11 @@
 {
   "hinweis": "Automatisch erzeugt von automation/guide-desk/top-seiten.mjs (lokale Aufgabe palmbandits-newsdesk-lokal, taeglich). Nicht von Hand bearbeiten. Aufrufe = Seitenaufrufe der letzten 30 Tage laut eigenem Zaehler.",
-  "stand": "2026-12-28T20:37:58.468Z",
+  "stand": "2026-12-29T13:25:31.470Z",
   "zeitraumTage": 30,
   "quelle": "Agentic OS /api/analytics, Eintrag palmbandits",
-  "aufrufe30d": 255,
-  "besucher30d": 192,
+  "aufrufe30d": 244,
+  "besucher30d": 184,
   "verlauf": [
-    {
-      "datum": "2026-11-29",
-      "wert": 16
-    },
     {
       "datum": "2026-11-30",
       "wert": 23
@@ -125,27 +121,31 @@
     {
       "datum": "2026-12-28",
       "wert": 1
+    },
+    {
+      "datum": "2026-12-29",
+      "wert": 5
     }
   ],
   "laender": [
     {
       "label": "US",
-      "wert": 88
+      "wert": 85
     },
     {
       "label": "AT",
-      "wert": 15
-    },
-    {
-      "label": "DE",
       "wert": 14
     },
     {
-      "label": "CA",
+      "label": "DE",
       "wert": 13
     },
     {
       "label": "SG",
+      "wert": 13
+    },
+    {
+      "label": "CA",
       "wert": 12
     },
     {
@@ -161,26 +161,26 @@
       "wert": 4
     },
     {
-      "label": "CN",
+      "label": "NL",
       "wert": 3
     },
     {
-      "label": "NL",
+      "label": "IN",
       "wert": 3
     }
   ],
   "referrer": [
     {
       "label": "palmbandits.com",
-      "wert": 127
+      "wert": 122
     },
     {
       "label": "(direkt)",
-      "wert": 68
+      "wert": 66
     },
     {
       "label": "google.com",
-      "wert": 51
+      "wert": 47
     },
     {
       "label": "ecosia.org",
@@ -210,7 +210,7 @@
   "guides": [
     {
       "rang": 1,
-      "aufrufe": 23,
+      "aufrufe": 22,
       "titelEn": "GTA Online Money Guide: Best Ways to Make Money in 2026",
       "titelDe": "GTA Online Geld verdienen: Die besten Methoden 2026",
       "kategorie": "geld",
@@ -225,7 +225,7 @@
       "en": {
         "pfad": "/en/guides/gta-online-make-money/",
         "datei": "src/content/en/guides/gta-online-make-money.md",
-        "aufrufe": 23
+        "aufrufe": 22
       }
     },
     {
@@ -270,13 +270,13 @@
     },
     {
       "rang": 4,
-      "aufrufe": 4,
-      "titelEn": "GTA 6 Wanted System Explained: Stars, Heat and Losing the Cops",
-      "titelDe": "GTA 6 Fahndungssystem erklärt: Sterne, Heat und Polizei abhängen",
+      "aufrufe": 3,
+      "titelEn": "GTA 6 Wanted System: Stars, Heat and How to Lose the Cops",
+      "titelDe": "GTA 6 Fahndungssystem: Sterne, Heat und Polizei abhängen",
       "kategorie": "tipps",
       "spiel": "gta-6",
       "pubDate": "2026-11-18T17:00:00+01:00",
-      "updatedDate": null,
+      "updatedDate": "2026-12-29T14:16:00+01:00",
       "de": {
         "pfad": "/guides/gta-6-fahndungssystem-polizei-erklaert/",
         "datei": "src/content/guides/gta-6-fahndungssystem-polizei-erklaert.md",
@@ -285,7 +285,7 @@
       "en": {
         "pfad": "/en/guides/gta-6-wanted-system-police-explained/",
         "datei": "src/content/en/guides/gta-6-wanted-system-police-explained.md",
-        "aufrufe": 4
+        "aufrufe": 3
       }
     },
     {
@@ -296,7 +296,7 @@
       "kategorie": "tipps",
       "spiel": "gta-6",
       "pubDate": "2026-12-22T07:02:55+01:00",
-      "updatedDate": null,
+      "updatedDate": "2026-12-29T14:16:00+01:00",
       "de": {
         "pfad": "/guides/gta-6-gestohlene-autos-behalten-registrieren-garage/",
         "datei": "src/content/guides/gta-6-gestohlene-autos-behalten-registrieren-garage.md",
@@ -391,6 +391,26 @@
     {
       "rang": 10,
       "aufrufe": 0,
+      "titelEn": "What to Do After Beating the GTA 6 Story: Free Roam Guide",
+      "titelDe": "GTA 6 nach der Story: Das kannst du im freien Spiel tun",
+      "kategorie": "wissen",
+      "spiel": "gta-6",
+      "pubDate": "2026-12-29T07:40:00+01:00",
+      "updatedDate": "2026-12-29T14:16:00+01:00",
+      "de": {
+        "pfad": "/guides/gta-6-nach-der-story-was-tun-freies-spiel/",
+        "datei": "src/content/guides/gta-6-nach-der-story-was-tun-freies-spiel.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-what-to-do-after-beating-the-story/",
+        "datei": "src/content/en/guides/gta-6-what-to-do-after-beating-the-story.md",
+        "aufrufe": 0
+      }
+    },
+    {
+      "rang": 11,
+      "aufrufe": 0,
       "titelEn": "GTA 6 WAiNK Scans: All Locations and How Many You Need",
       "titelDe": "GTA 6 WAiNK Scans: Alle Fundorte und wie viele du brauchst",
       "kategorie": "fundorte",
@@ -409,7 +429,7 @@
       }
     },
     {
-      "rang": 11,
+      "rang": 12,
       "aufrufe": 0,
       "titelEn": "GTA 6 Secret Radio Stations: How to Unlock Both Hidden Ones",
       "titelDe": "GTA 6 geheime Radiosender freischalten: Vault und Sniper",
@@ -429,7 +449,7 @@
       }
     },
     {
-      "rang": 12,
+      "rang": 13,
       "aufrufe": 0,
       "titelEn": "GTA 6 Cocaine Flamingos: How Many and Where to Find Them",
       "titelDe": "GTA 6 Kokain-Flamingos: Anzahl und genaue Fundorte",
@@ -449,7 +469,7 @@
       }
     },
     {
-      "rang": 13,
+      "rang": 14,
       "aufrufe": 0,
       "titelEn": "GTA 6 Magazines, Books and Comics: How Many You Need",
       "titelDe": "GTA 6 Magazine, Bücher und Comics: Wie viele du brauchst",
@@ -469,7 +489,7 @@
       }
     },
     {
-      "rang": 14,
+      "rang": 15,
       "aufrufe": 0,
       "titelEn": "How to Rob Bank Vaults in GTA 6: Unlock, Payouts, Escape",
       "titelDe": "GTA 6 Banktresor ausrauben: Freischalten, Beute, Flucht",
@@ -489,7 +509,7 @@
       }
     },
     {
-      "rang": 15,
+      "rang": 16,
       "aufrufe": 0,
       "titelEn": "GTA 6 Collectible Cards: All 18 Sets, Prices and 100%",
       "titelDe": "GTA 6 Sammelkarten: Alle 18 Sets, Preise und 100 Prozent",
@@ -509,7 +529,7 @@
       }
     },
     {
-      "rang": 16,
+      "rang": 17,
       "aufrufe": 0,
       "titelEn": "GTA 6 Best Settings for PS5 and Xbox: What to Change First",
       "titelDe": "GTA 6 beste Einstellungen für PS5 und Xbox im Überblick",
@@ -529,7 +549,7 @@
       }
     },
     {
-      "rang": 17,
+      "rang": 18,
       "aufrufe": 0,
       "titelEn": "GTA 6 Aim Assist: Lock-On, Partial and Free Aim Explained",
       "titelDe": "GTA 6 Zielhilfe: Lock-On, Partial und Free Aim erklärt",
@@ -549,7 +569,7 @@
       }
     },
     {
-      "rang": 18,
+      "rang": 19,
       "aufrufe": 0,
       "titelEn": "How to Change Clothes in GTA 6: Wardrobe, Trunk, Haircuts",
       "titelDe": "GTA 6 Kleidung ändern: Garderobe, Kofferraum, Friseur",
@@ -569,7 +589,7 @@
       }
     },
     {
-      "rang": 19,
+      "rang": 20,
       "aufrufe": 0,
       "titelEn": "How to Fast Travel in GTA 6: Taxis, RydeMe and Costs",
       "titelDe": "GTA 6 Schnellreise: Taxi, RydeMe und Kosten erklärt",
@@ -589,7 +609,7 @@
       }
     },
     {
-      "rang": 20,
+      "rang": 21,
       "aufrufe": 0,
       "titelEn": "Best GTA 6 Controller Settings: Aim, Sensitivity, Deadzone",
       "titelDe": "Beste GTA 6 Controller-Einstellungen: Zielhilfe, Empfindlichkeit",
@@ -609,7 +629,7 @@
       }
     },
     {
-      "rang": 21,
+      "rang": 22,
       "aufrufe": 0,
       "titelEn": "GTA 6 Missables and Points of No Return by Chapter",
       "titelDe": "GTA 6 Verpassbares: Point of No Return pro Kapitel",
@@ -629,7 +649,7 @@
       }
     },
     {
-      "rang": 22,
+      "rang": 23,
       "aufrufe": 0,
       "titelEn": "GTA 6 Mission List: How Many Missions and Chapters Are There?",
       "titelDe": "GTA 6 Missionsliste: Wie viele Missionen und Kapitel gibt es?",
@@ -649,7 +669,7 @@
       }
     },
     {
-      "rang": 23,
+      "rang": 24,
       "aufrufe": 0,
       "titelEn": "GTA 6 Hidden Controls: Secret Moves the Game Never Explains",
       "titelDe": "GTA 6 versteckte Steuerung: Geheime Moves, die das Spiel nie erklärt",
@@ -669,7 +689,7 @@
       }
     },
     {
-      "rang": 24,
+      "rang": 25,
       "aufrufe": 0,
       "titelEn": "Can You Replay Missions in GTA 6? Retry, Restart, Saves",
       "titelDe": "GTA 6 Missionen wiederholen: Checkpoint, Neustart, Speicher",
@@ -689,7 +709,7 @@
       }
     },
     {
-      "rang": 25,
+      "rang": 26,
       "aufrufe": 0,
       "titelEn": "How to Save in GTA 6: Manual Saves, Autosave and Slots",
       "titelDe": "GTA 6 speichern: Manuell, Autosave und Speicherplätze erklärt",
@@ -709,7 +729,7 @@
       }
     },
     {
-      "rang": 26,
+      "rang": 27,
       "aufrufe": 0,
       "titelEn": "GTA 6 Trophy List: All 55 Trophies and Platinum Guide",
       "titelDe": "GTA 6 Trophäen: Alle 55 Trophäen und Platin Guide",
@@ -729,7 +749,7 @@
       }
     },
     {
-      "rang": 27,
+      "rang": 28,
       "aufrufe": 0,
       "titelEn": "How Long to Beat GTA 6: Story Length and Completion Time",
       "titelDe": "GTA 6 Spielzeit: Wie lange dauert die Story und 100 Prozent?",
@@ -749,7 +769,7 @@
       }
     },
     {
-      "rang": 28,
+      "rang": 29,
       "aufrufe": 0,
       "titelEn": "GTA 6 Radio Stations: Every Confirmed Station, Host and Song",
       "titelDe": "GTA 6 Radiosender: Alle bestätigten Sender, Moderatoren und Songs",
@@ -769,7 +789,7 @@
       }
     },
     {
-      "rang": 29,
+      "rang": 30,
       "aufrufe": 0,
       "titelEn": "GTA 6 Money Guide: Robberies, Fences and Early Cash Tips",
       "titelDe": "GTA 6 Geld verdienen: Raubzüge, Hehler und Tipps für den Start",
@@ -789,7 +809,7 @@
       }
     },
     {
-      "rang": 30,
+      "rang": 31,
       "aufrufe": 0,
       "titelEn": "GTA 6 Graphics and FPS: PS5, PS5 Pro and Xbox Tech Check",
       "titelDe": "GTA 6 Grafik und FPS: PS5, PS5 Pro und Xbox im Technik-Check",
@@ -809,7 +829,7 @@
       }
     },
     {
-      "rang": 31,
+      "rang": 32,
       "aufrufe": 0,
       "titelEn": "GTA 6 Tips for Your First Hours: The Gameplay Systems You Should Know",
       "titelDe": "GTA 6 Tipps für die ersten Stunden: Diese Spielsysteme solltest du kennen",
@@ -829,7 +849,7 @@
       }
     },
     {
-      "rang": 32,
+      "rang": 33,
       "aufrufe": 0,
       "titelEn": "GTA 6 Editions: Standard or Ultimate, What's Inside?",
       "titelDe": "GTA 6 Editionen: Standard oder Ultimate, was steckt drin?",
@@ -849,7 +869,7 @@
       }
     },
     {
-      "rang": 33,
+      "rang": 34,
       "aufrufe": 0,
       "titelEn": "Jason and Lucia: Who the GTA 6 Protagonists Are",
       "titelDe": "Jason und Lucia: Wer die Hauptfiguren von GTA 6 sind",
@@ -869,7 +889,7 @@
       }
     },
     {
-      "rang": 34,
+      "rang": 35,
       "aufrufe": 0,
       "titelEn": "GTA 6 Map: Leonida and Vice City, Every Region Explained",
       "titelDe": "GTA 6 Map: Leonida und Vice City, alle Regionen im Überblick",
@@ -889,7 +909,7 @@
       }
     },
     {
-      "rang": 35,
+      "rang": 36,
       "aufrufe": 0,
       "titelEn": "GTA 6: Everything We Know (Release Date, Story, Map)",
       "titelDe": "GTA 6: Alles, was wir wissen (Release, Story, Map)",
@@ -909,7 +929,7 @@
       }
     },
     {
-      "rang": 36,
+      "rang": 37,
       "aufrufe": 0,
       "titelEn": "GTA 6 Launch Checklist: How to Get Ready for Release Day",
       "titelDe": "GTA 6 Launch-Checkliste: So bist du bereit für den Release",
@@ -932,7 +952,7 @@
   "seiten": [
     {
       "pfad": "/en/",
-      "aufrufe": 83,
+      "aufrufe": 78,
       "typ": "start",
       "sprache": "en"
     },
@@ -944,7 +964,7 @@
     },
     {
       "pfad": "/en/guides/gta-online-make-money/",
-      "aufrufe": 23,
+      "aufrufe": 22,
       "typ": "guide",
       "sprache": "en"
     },
@@ -985,27 +1005,21 @@
       "sprache": "en"
     },
     {
-      "pfad": "/en/guides/gta-6-wanted-system-police-explained/",
-      "aufrufe": 4,
-      "typ": "guide",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/news/2026-11-18-gta-6-story-welt-spoilerfrei-tests/",
-      "aufrufe": 4,
-      "typ": "news",
-      "sprache": "de"
-    },
-    {
       "pfad": "/en/news/2026-11-18-gta-6-criticism-weaknesses-reviews/",
       "aufrufe": 4,
       "typ": "news",
       "sprache": "en"
     },
     {
-      "pfad": "/en/news/",
+      "pfad": "/news/2026-11-18-gta-6-story-welt-spoilerfrei-tests/",
       "aufrufe": 3,
-      "typ": "sonstiges",
+      "typ": "news",
+      "sprache": "de"
+    },
+    {
+      "pfad": "/en/guides/gta-6-wanted-system-police-explained/",
+      "aufrufe": 3,
+      "typ": "guide",
       "sprache": "en"
     },
     {
@@ -1023,12 +1037,6 @@
     {
       "pfad": "/en/news/2026-11-18-gta-6-length-according-to-reviews/",
       "aufrufe": 3,
-      "typ": "news",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/en/news/2026-11-17-gta-5-rdr2-leave-ps-plus/",
-      "aufrufe": 2,
       "typ": "news",
       "sprache": "en"
     },
@@ -1099,8 +1107,14 @@
       "sprache": "en"
     },
     {
-      "pfad": "/en/news/2026-11-20-gta-6-ultimate-edition-bonuses-chapter-1-only/",
-      "aufrufe": 1,
+      "pfad": "/en/news/",
+      "aufrufe": 2,
+      "typ": "sonstiges",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/news/2026-12-18-gta-6-collectible-figures-sideshow-rockstar/",
+      "aufrufe": 2,
       "typ": "news",
       "sprache": "en"
     },
@@ -1214,12 +1228,6 @@
     },
     {
       "pfad": "/en/news/2026-12-23-gta-6-story-expansion-five-chapters-rumor/",
-      "aufrufe": 1,
-      "typ": "news",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/en/news/2026-12-18-gta-6-collectible-figures-sideshow-rockstar/",
       "aufrufe": 1,
       "typ": "news",
       "sprache": "en"

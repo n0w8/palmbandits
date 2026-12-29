@@ -1,7 +1,8 @@
 ---
-title: "GTA 6 Fahndungssystem erklärt: Sterne, Heat und Polizei abhängen"
-description: "Das Fahndungssystem von GTA 6 einfach erklärt: sechs Sterne, die Fahndungsstufen, Heat, Criminal Profile und die besten Wege, die Polizei laut Tests abzuhängen."
+title: "GTA 6 Fahndungssystem: Sterne, Heat und Polizei abhängen"
+description: "GTA 6 Fahndungssystem erklärt: was bei jedem der sechs Sterne kommt, was die Sternfarben bedeuten und wie du jedes Heat-Symbol und die Polizei loswirst."
 pubDate: 2026-11-18T17:00:00+01:00
+updatedDate: 2026-12-29T14:16:00+01:00
 game: gta-6
 category: tipps
 tags: ["GTA 6", "Fahndungslevel", "Polizei", "Heat", "Criminal Profile", "Tipps"]
@@ -9,24 +10,32 @@ difficulty: mittel
 featured: false
 faq:
   - q: "Wie viele Fahndungssterne hat GTA 6?"
-    a: "Sechs, einen mehr als GTA 5. Laut TrueAchievements rücken ab fünf Sternen NOOSE-Einheiten mit bewaffneten Geländewagen und Kampfhubschraubern an. Bei sechs Sternen hört die Jagd laut Test praktisch nicht mehr auf."
+    a: "Sechs, einen mehr als GTA 5. Ab drei Sternen drohen Straßensperren, Luftunterstützung und Hunde, bei fünf gepanzerte Fahrzeuge und mehrere Hubschrauber. Bei sechs reicht Verstecken nicht mehr, um die Fahndung loszuwerden."
   - q: "Was ist Heat in GTA 6?"
-    a: "Heat ist das, was die Polizei nach einem Verbrechen über dich weiß: Aussehen, Kleidung, Fahrzeug, sichtbare Waffe, dein Partner und Kameraaufnahmen. Nach einer Flucht bleibt außerdem eine Zone mit erhöhter Aufmerksamkeit, die mit der Zeit abkühlt."
+    a: "Heat ist die erhöhte Wachsamkeit rund um deinen letzten bekannten Standort. Sie bleibt nach der Flucht und lässt mit der Zeit nach. Symbole unter den Sternen zeigen, woran man dich erkennt: Aussehen, Kleidung, Fahrzeug, Waffe, Partner oder Kameraaufnahmen."
   - q: "Wie verliert man in GTA 6 am schnellsten die Polizei?"
-    a: "Die Beschreibung brechen: Auto wechseln oder durch Pay 'n' Spray fahren, Kleidung oder Frisur ändern, Waffen wegwerfen und sich vom Partner trennen. Am besten haust du ab, solange die Polizei noch unterwegs ist."
+    a: "Hau ab, solange sie noch unterwegs ist. Hat sie dich gesehen, brich den Sichtkontakt, verlass das Suchgebiet und lösch dann die Symbole unter den Sternen: Auto tauschen oder umlackieren, umziehen, Waffe wegstecken, vom Partner trennen."
+  - q: "Was verliert man in GTA 6 bei einer Festnahme?"
+    a: "Das gesamte Bargeld in der Tasche, eine kleine BuckMe-Gebühr, Waffen, die dir nicht gehören, und höchstwahrscheinlich mitgeführte Stash Bags. Dein Auto kann beschlagnahmt werden. Das übrige Geld auf dem Konto ist sicher."
   - q: "Was bringt das Criminal Profile?"
-    a: "Es bewertet, wie du dich als Krimineller verhältst. Laut Shacknews reichen die Stufen von Professional bis Irredeemable. Sauberes Arbeiten schaltet laut Vice neue Verbrechen frei, kaltblütiges Morden zieht das Profil nach unten."
+    a: "Es bewertet Jason und Lucia getrennt in fünf Stufen, von Professional bis Irredeemable. Davon hängt ab, wie Figuren reagieren und wie aggressiv die Polizei ist. Irredeemable ist endgültig."
 sources:
   - name: "Press Start: So funktioniert das neue Fahndungssystem"
     url: "https://press-start.com.au/guides/2026/11/18/how-gta-6s-reinvented-wanted-system-works-and-how-to-stay-out-of-trouble/"
-  - name: "GamesRadar+: GTA 6 im Test"
-    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-review/"
+  - name: "KeenGamer: Polizei abhängen und Fahndungslevel loswerden"
+    url: "https://www.keengamer.com/articles/guides/gta-6-how-to-lose-the-cops-and-clear-your-wanted-level/"
+  - name: "AllThings.How: Polizei in GTA 6 abhängen"
+    url: "https://www.allthings.how/gta-6-how-to-lose-the-cops-wanted-level/"
+  - name: "AllThings.How: Was bei einer Festnahme passiert"
+    url: "https://allthings.how/gta-6-what-happens-when-you-get-arrested-busted/"
+  - name: "games.gg: So kommt man auf sechs Sterne"
+    url: "https://games.gg/grand-theft-auto-vi/guides/gta-6-how-to-get-a-six-star-wanted-level/"
+  - name: "Beebom: GTA 6 Fahndungssystem erklärt"
+    url: "https://beebom.com/gta-6-wanted-system-explained/"
+  - name: "GameLeap: Criminal Profile in GTA 6 erklärt"
+    url: "https://www.gameleap.com/articles/gta-6-criminal-profile-explained"
   - name: "Shacknews: GTA 6 im Test"
     url: "https://www.shacknews.com/article/151380/gta-6-review-score"
-  - name: "TrueAchievements: GTA 6 im Test"
-    url: "https://www.trueachievements.com/news/grand-theft-auto-6-review"
-  - name: "PlayStation Universe: GTA 6 im Test"
-    url: "https://www.psu.com/reviews/grand-theft-auto-vi-review-ps5/"
   - name: "Vice: GTA 6 im Test"
     url: "https://www.vice.com/en/article/gta-6-review/"
   - name: "Kotaku: GTA 6 im Test"
@@ -35,28 +44,26 @@ sources:
     url: "https://www.playstationlifestyle.net/review/939293-grand-theft-auto-6-review-ps5-the-most-ambitious-video-game-ever"
   - name: "TheGamer: GTA 6 im Test"
     url: "https://www.thegamer.com/grand-theft-auto-6-review/"
-  - name: "Red Bull: GTA 6 Gameplay-Details aus Extended Look und Previews"
-    url: "https://www.redbull.com/de-de/gta-6-gameplay-neuerungen"
   - name: "Vice: Neue Details aus dem Extended Look und den Previews"
     url: "https://www.vice.com/en/article/gta-6-new-details-netflix-extended-look-previews/"
 bot: false
 author: "Palm Bandits Redaktion"
 ---
 
-Die Polizei in GTA 6 ist nicht mehr der allwissende Verfolger aus GTA 5. Sie weiß nur, was Zeugen, Kameras und Alarmanlagen ihr melden, und sie sucht nach einer Beschreibung. Das macht Fluchten taktischer, aber auch fieser, wenn du unvorsichtig bist. Hier ist das komplette System, wie die Tests es beschreiben, und wie du die Polizei wirklich loswirst.
+Die Polizei hängst du in GTA 6 ab, indem du den Sichtkontakt brichst, das Suchgebiet verlässt und loswirst, woran sie dich erkennt: Auto, Kleidung, Waffe oder Partner. Anders als in GTA 5 weiß sie nicht automatisch, wo du bist. Sie kennt nur, was Zeugen, Kameras und Alarmanlagen melden.
 
-**Stand: 18. November 2026, 17 Uhr.** Grundlage sind die Tests, die seit heute Mittag online sind, und die Previews vom August. Die Grundlagen in Kurzform stehen in unseren [Tipps für die ersten Stunden](/guides/gta-6-erste-stunden-tipps-spielsysteme/). Hier gehen wir tiefer.
+**Stand: 29. Dezember 2026.** Die Grundlagen in Kurzform stehen in unseren [Tipps für die ersten Stunden](/guides/gta-6-erste-stunden-tipps-spielsysteme/). Hier gehen wir tiefer.
 
 ## Kurz erklärt
 
 - **Bis zu sechs Sterne**, je nach Schwere des Verbrechens.
-- **Die Polizei kommt nur**, wenn dich jemand sieht, ein Alarm auslöst, eine Kamera aufnimmt oder der GPS-Tracker eines geklauten Autos anschlägt.
-- **Gefahndet wird nach Merkmalen:** Aussehen, Kleidung, Fahrzeug, sichtbare Waffe, Partner, Kameraaufnahmen.
+- **Die Polizei kommt nur**, wenn dich jemand sieht, ein Alarm auslöst, eine Kamera aufnimmt oder der Tracker eines geklauten Autos anschlägt.
+- **Gefahndet wird nach Merkmalen**, die du als Symbole unter den Sternen siehst.
 - **Nach der Flucht bleibt Heat:** eine Zone um deinen letzten bekannten Standort, die langsam abkühlt.
 
 ## So läuft eine Fahndung ab
 
-Press Start hat die Stufen aus dem Spiel aufgeschlüsselt. Unter den Sternen zeigt dir ein Symbol jeweils an, wo du stehst:
+Die Hilfeseiten im Spiel teilen eine Fahndung in diese Stufen ein:
 
 | Stufe | Was passiert | Was du tun solltest |
 |---|---|---|
@@ -67,64 +74,85 @@ Press Start hat die Stufen aus dem Spiel aufgeschlüsselt. Unter den Sternen zei
 | Heat | Du bist raus aus dem Suchgebiet, die Zone bleibt aber heiß | Gegend meiden |
 | Heat, Täter unbekannt | Keine Beschreibung, aber erhöhte Wachsamkeit vor Ort | keine neue Straftat dort |
 
-Auch die Farbe der Sterne verrät etwas. Laut den Previews heißen durchgehend weiße Sterne direkter Sichtkontakt, blinkende weiße Sterne verlorener Sichtkontakt. Umrandete Sterne stehen für ein gemeldetes Verbrechen ohne Beschreibung, rote für das Suchgebiet nach einer Flucht.
+## Was bedeuten die Farben der Sterne?
 
-## Was die Polizei über dich weiß
+- **Weißer Umriss:** Ein Verbrechen wurde gemeldet, aber es gibt keine Beschreibung von dir.
+- **Durchgehend weiß:** Die Polizei sieht dich und verfolgt dich.
+- **Grau:** Sie hat keinen Sichtkontakt und sucht.
+- **Blinkend:** Du hast das Suchgebiet ungesehen verlassen und bist sie gleich los.
+- **Rot:** Die Jagd ist vorbei, die Gegend aber noch heiß. Wirst du dort erkannt oder begehst eine neue Straftat, geht es weiter.
+- **Roter Umriss:** Die Gegend ist heiß, aber niemand weiß, wie du aussiehst.
 
-Laut GamesRadar+ kann dich das Heat-System nach einer Tat über diese Merkmale identifizieren:
+Manche Guides nennen die ganze Suchphase "blinkend". Wir folgen hier KeenGamer, Press Start und AllThings.How, die das fertige Spiel beschreiben.
 
-- dein Aussehen und dein Outfit
-- dein Fahrzeug
-- eine sichtbare Waffe
-- das Aussehen deines Partners
-- Aufnahmen von Überwachungskameras
+## Heat-Symbole: Was die Polizei über dich weiß
 
-Jedes Merkmal lässt sich einzeln entschärfen. Genau darin steckt der Kern des Systems. Laut PlayStation LifeStyle kannst du in einem neuen Outfit sogar an den Tatort zurückkehren, ohne erkannt zu werden. TheGamer hebt hervor, dass Polizisten eine Sichtung erst per Funk melden, bevor sie dich sicher erkannt haben. Das gibt dir ein kurzes Zeitfenster zum Reagieren.
+Jedes Symbol unter den Sternen lässt sich einzeln löschen. Genau darin steckt der Kern des Systems:
+
+| Symbol | Bedeutung | So wirst du es los |
+|---|---|---|
+| Kopf | Aussehen erkannt | Maske außer Sicht abnehmen, Accessoire oder Frisur ändern |
+| Kleiderbügel | Outfit erkannt | andere Kleidung anziehen |
+| Auto | Fahrzeug erkannt | wechseln oder bei Pay 'n' Spray umlackieren |
+| Waffe | Waffe gesehen | wegstecken, verstauen oder fallen lassen |
+| Zwei Köpfe | gesucht wird ein Duo | vom Partner trennen |
+| Kamera | es gibt Aufnahmen | Aufzeichnung am Tatort zerstören |
+| Kamera mit Wolke | Aufnahmen liegen online | nicht löschbar, also weg und abkühlen lassen |
+
+Eine Mütze löscht höchstens das Kopf-Symbol. Leuchtet der Kleiderbügel, brauchst du andere Kleidung. Passt du nicht mehr zur Beschreibung, kannst du laut PlayStation LifeStyle sogar an den Tatort zurück. Rockstar erklärte TheGamer, dass Polizisten eine Sichtung melden, bevor du vollständig erkannt bist. Das gibt dir ein kurzes Zeitfenster zum Reagieren.
 
 ## Was bei welcher Sternzahl kommt
 
-- **Ein Stern:** schnell abzuschütteln, vor allem wenn dich noch niemand identifiziert hat.
-- **Mittlere Stufen:** Verstärkung, Straßensperren und gründliche Suche im Gebiet, so PlayStation Universe. Hubschrauber werden laut Shacknews über Funk angefordert.
-- **Fünf Sterne:** Bei TrueAchievements rückten NOOSE-Einheiten an, mit MG-bestückten Geländewagen und Kampfhubschraubern.
-- **Sechs Sterne:** Laut TrueAchievements macht das Spiel klar, dass die Polizei nicht aufhört, bis du tot bist. Laut Previews sucht sie auf der höchsten Stufe auf der ganzen Karte.
+| Sterne | Typischer Auslöser | Reaktion |
+|---|---|---|
+| 1 | Hausfriedensbruch, Körperverletzung, Schüsse in der Öffentlichkeit | ein bis drei Streifenwagen, Taser, wenn du unbewaffnet bist |
+| 2 | Widerstand, Diebstahl eines Autos mit aktivem Tracker | mehr Polizisten, eventuell Schusswaffen |
+| 3 | Polizistenmord, eine Serie von Überfällen | Straßensperren, Luftunterstützung, Hunde |
+| 4 | mehrere tote Polizisten, Flugzeugdiebstahl am Flughafen | SWAT, Hubschrauber, die das Feuer eröffnen |
+| 5 | anhaltende Gewalt | gepanzerte Fahrzeuge, mehrere Hubschrauber |
+| 6 | langer Amoklauf | Polizei und Militär, die Suche kann die ganze Karte umfassen |
 
-Zur Einordnung: Der Autor bei Press Start kam in über 60 Stunden nur auf fünf Sterne. Sechs Sterne musst du also schon ernsthaft provozieren.
+Die Auslöser und die meisten Reaktionen stammen von KeenGamer. Bei sechs Sternen wirst du die Fahndung laut games.gg mit normalem Verstecken nicht mehr los. Aus Versehen passiert dir das nicht: Der Autor von Press Start hat den sechsten Stern in über 60 Stunden nie gesehen.
 
 ## Polizei abhängen: die besten Methoden
 
 1. **Früh weg:** Solange die Polizei erst auf dem Weg ist, kommst du am leichtesten davon.
-2. **Trennen:** Die Polizei sucht laut Vice nach einem Duo. Gehen Jason und Lucia getrennte Wege, wird die Suche schwieriger.
-3. **Auto wechseln:** Ein neues Auto oder eine Fahrt durch Pay 'n' Spray entfernt die Fahndung am Fahrzeug. Ein neues Auto kann aber wieder einen Tracker haben.
-4. **Outfit ändern:** Kleidung aus dem Kofferraum, ein Laden oder ein Salon. Mützen und Brillen reichen laut Previews nicht, ein komplettes Outfit oder eine neue Frisur schon.
-5. **Maske tragen:** Mit Maske gibt es keine brauchbare Beschreibung. Wegwerfen kannst du sie auf der Flucht.
-6. **Waffen loswerden:** Eine sichtbare Waffe ist ein Merkmal.
-7. **Beweise vernichten:** Laut Vice und Press Start kannst du Kameraaufnahmen löschen, auch nachträglich am Tatort.
-8. **Gegen den Wind:** Polizeihunde folgen laut Press Start deiner Spur, auch wenn alles andere schon gelöscht ist. Bleib auf der windabgewandten Seite.
-9. **Ducken:** Laut PlayStation Universe kannst du dich hinter dem Lenkrad ducken, wenn Streifen vorbeifahren.
+2. **Erst den Sichtkontakt brechen:** Nutze Gassen, Gebäude oder Wald. Auto und Kleidung wechselst du erst, wenn die Sterne grau sind.
+3. **Trennen:** Halte rechts auf dem Steuerkreuz und drück Dreieck (PS5) oder Y (Xbox). Gesucht wird ein Duo.
+4. **Auto wechseln:** Denk daran, dass auch das neue Auto einen Tracker haben kann.
+5. **Ersatzkleidung in den Kofferraum:** Speichere sie am Kleiderschrank mit Add to Trunk. Laut Vice passen bis zu fünf Outfits hinein.
+6. **Maske bei der Tat tragen:** Sie verdeckt dein Gesicht, auch vor Kameras. Nimm sie ab, sobald dich niemand sieht.
+7. **Aufnahmen zerstören:** In Läden ist das der Laptop im Hinterzimmer.
+8. **Vorsicht vor Hunden:** Sie folgen deinem Geruch, auch wenn alle Symbole weg sind, und laut Press Start berücksichtigt das Spiel sogar den Wind. Bleib in Bewegung.
+9. **Im Auto ducken:** Halte auf der PS5 im stehenden Auto Kreis gedrückt.
+10. **Auf Reifen schießen, nicht auf Polizisten:** Platte Reifen bremsen die Verfolger. Tote Polizisten machen die Reaktion härter.
 
 Ein Kritikpunkt aus dem Test von Shacknews: Bei vielen Missionen zeigt das GPS die Route erst, wenn du die Polizei abgehängt hast. Vice findet die Polizeipräsenz zeitweise erdrückend, betont aber, dass das Spiel genug Werkzeuge zum Runterkommen bietet.
 
 ## Criminal Profile: Was dein Verhalten auslöst
 
-Das Criminal Profile hält fest, wie Jason und Lucia als Kriminelle auftreten. Laut Shacknews gibt es diese Stufen:
+Jason und Lucia haben jeweils ein eigenes Criminal Profile. Du findest es auf der Karte: L1 (PS5) oder LB (Xbox) drücken, dann den Reiter "Jason & Lucia" öffnen. Die Stufen von gut nach schlecht:
 
-| Stufe | grob übersetzt |
+| Stufe | Bedeutung |
 |---|---|
-| Professional | Profi: sauber, effizient, wenig Opfer |
-| Hardened | abgebrüht |
-| Violent | gewalttätig |
-| Psychopath | Psychopath |
-| Irredeemable | unverbesserlich, laut Shacknews wie Trevor und ohne Weg zurück |
+| Professional | Profi: saubere Taten, wenig Opfer |
+| Hardened | abgebrüht: Gewalt, aber meist ohne Tote |
+| Violent | gewalttätig: tötet Gegner, Polizisten und Zivilisten |
+| Psycho | Amokläufe und ständige extreme Gewalt |
+| Irredeemable | unverbesserlich: endgültig, kein Weg zurück |
 
-Das Spiel unterscheidet laut Shacknews zwischen kaltblütigem Mord und Zurückschießen. Der Tester blieb trotz 457 Kills bei "Professional". Kotaku zielte auf die Knie, um nicht als Psycho zu gelten. Das Profil beeinflusst laut Kotaku, wie Figuren reagieren und wie aggressiv die Polizei dich jagt. Laut Vice schaltet ein gutes Profil neue Verbrechen frei. Und ganz unten wirkt es sich auch auf die Beziehung der beiden aus.
+Das Spiel unterscheidet laut Shacknews zwischen kaltblütigem Mord und Zurückschießen. Der Tester blieb trotz 457 Kills bei "Professional". Kotaku rät, auf die Knie zu zielen. Das Profil beeinflusst laut Kotaku, wie Figuren reagieren und wie aggressiv die Polizei dich jagt. In den beiden schlechtesten Stufen schießen Polizisten eher sofort, und laut GameLeap kannst du dich dann nicht mehr ergeben. Irredeemable belastet außerdem die Beziehung der beiden.
 
 ## Busted: Was eine Festnahme kostet
 
-Laut Previews verlierst du bei "Busted" oder "Wasted" das Bargeld, das du bei dir trägst. Das Geld auf dem Bankkonto bleibt. Sind Jason und Lucia unterwegs, kann einer verhaftet werden, während der andere entkommt.
+Bei "Busted" oder "Wasted" verlierst du:
 
-## Unser Tipp
+- das gesamte Bargeld in deiner Tasche
+- eine kleine BuckMe-Gebühr, in den Beispielen von AllThings.How rund 0,5 bis 0,75 Prozent des Guthabens
+- Waffen, die dir nicht gehören
+- höchstwahrscheinlich Stash Bags, die du bei dir trägst
 
-Denk wie ein Profi, nicht wie ein Amokläufer. Vor dem Coup Kameras prüfen, Maske auf, Ersatzkleidung im Kofferraum, Fluchtauto ohne Tracker. Danach trennen, umziehen, Auto tauschen und erst dann zurück zum Versteck. Wer so spielt, wird laut PlayStation Universe von der Polizei weitgehend in Ruhe gelassen. Und das Profil dankt es dir mit besseren Jobs.
+Wer sich ergibt, zahlt dasselbe. Dein Auto kann auf dem [Abschlepphof der Polizei](/guides/gta-6-gestohlene-autos-behalten-registrieren-garage/) landen. Zahl dein Bargeld vor einem Coup also am Geldautomaten ein oder lass es im Versteck. Sind Jason und Lucia zusammen unterwegs, kann einer verhaftet werden, während der andere entkommt.
 
 ## Weiterlesen
 
