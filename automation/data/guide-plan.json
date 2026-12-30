@@ -500,11 +500,33 @@
       "keywordDe": "GTA 6 Autos stehlen Tracker Key Cloner",
       "frage": "How does car theft work in GTA 6 with key cloners and trackers?",
       "warum": "Game8 und Vice Vaulted ranken; bestehender Guide how-to-keep-stolen-cars pruefen, nur neuer Winkel",
-      "konkurrenz": [],
+      "konkurrenz": [
+        "https://beebom.com/gta-6-key-cloner/",
+        "https://shacknews.com/article/151426/stealing-cars-explained-gta6",
+        "https://www.powerpyx.com/gta-6-how-to-get-key-cloner/"
+      ],
       "kategorie": "tipps",
       "spiel": "gta-6",
+      "status": "erledigt",
+      "hinzugefuegt": "2026-12-28",
+      "slugEn": "gta-6-key-cloner-how-to-get-use",
+      "slugDe": "gta-6-key-cloner-bekommen-keyless-autos",
+      "datum": "2026-12-30"
+    },
+    {
+      "keywordEn": "GTA 6 Randy's Wish List all car locations",
+      "keywordDe": "GTA 6 Randys Wunschliste alle Autos",
+      "frage": "Where are all cars on Randy's Wish List in GTA 6 and what do they pay?",
+      "warum": "Viele Guides ranken (KeenGamer, GTA Boss, AllThings.How), Trophaee Supply & Demand; Anzahl je Quelle 15 bis 22, Fundorte und Preise einzeln abgleichen",
+      "konkurrenz": [
+        "https://www.keengamer.com/articles/guides/gta-6-all-randys-wish-list-car-locations-and-rewards/",
+        "https://www.gtaboss.gg/gta-6/guides/gta-6-randys-wish-list",
+        "https://allthings.how/gta-6-randys-wish-list-car-locations/"
+      ],
+      "kategorie": "fundorte",
+      "spiel": "gta-6",
       "status": "offen",
-      "hinzugefuegt": "2026-12-28"
+      "hinzugefuegt": "2026-12-30"
     },
     {
       "keywordEn": "GTA 6 robberies how to",
