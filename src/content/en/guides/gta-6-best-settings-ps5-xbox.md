@@ -1,7 +1,8 @@
 ---
 title: "GTA 6 Best Settings for PS5 and Xbox: What to Change First"
-description: "The best GTA 6 settings for PS5 and Xbox: HDR calibration, motion blur, camera, subtitles and HUD, plus what the game does not let you change."
+description: "The best GTA 6 settings for PS5 and Xbox: the HDR values HDTVTest recommends, motion blur, camera, minimap and subtitles, with menu paths and defaults."
 pubDate: 2026-12-22T19:01:00+01:00
+updatedDate: 2026-12-30T21:30:00+01:00
 game: gta-6
 category: tipps
 tags: ["GTA 6 best settings", "GTA 6 HDR calibration", "GTA 6 motion blur", "GTA 6 PS5 settings", "GTA 6 Xbox settings", "GTA 6 camera shake"]
@@ -9,109 +10,145 @@ difficulty: leicht
 featured: false
 faq:
   - q: "What are the best settings for GTA 6 on PS5 and Xbox?"
-    a: "Dexerto recommends HDR on if your screen supports it, motion blur at 0, camera shake off, camera bob at 0 and the Dynamic minimap. TheGamer also suggests subtitles on and street names on."
+    a: "Calibrate HDR in the game menu, set motion blur to 0, turn camera shake off, lower camera bob from 10 to between 3 and 5, and switch the minimap, subtitles and street names to On."
   - q: "Does GTA 6 have a performance mode or graphics mode on console?"
-    a: "No. GTA 6 runs at 30 FPS on every console, and the reviews and Digital Foundry describe no mode to choose. The settings below change the picture and the HUD, not the frame rate."
+    a: "No. GTA 6 targets 30 FPS on every console, and its Display menu has no mode to choose. The settings here change the picture and the HUD, not the frame rate."
   - q: "What HDR calibration values should I use in GTA 6?"
-    a: "Sportskeeda lists the defaults as Max Brightness 600, Black Levels 50 and Paper White 50. HDTVTest, as reported by Game Rant, suggested 2,000, 20 and 35 for screens above 1,000 nits, but called these preliminary."
+    a: "For screens that reach 1,000 nits or more, HDTVTest suggests Max Brightness 2,000, Black Levels 20 and Paper White 35 as a starting point. The defaults are 600, 50 and 50."
   - q: "Should I turn motion blur off in GTA 6?"
-    a: "Dexerto recommends 0 and a range of 0 to 2. TheGamer notes that a little blur can help at 30 FPS, so try 0 first and raise it if the image feels choppy."
+    a: "KeenGamer, Red Bull and GIGA recommend 0 for a sharper picture. A little blur can make 30 FPS look smoother, so go back towards the default of 3 if the image feels choppy."
   - q: "Is there a field of view slider in GTA 6?"
-    a: "None of the strong sources we checked list one. Use the camera height setting instead, which Dexerto recommends at high for vehicles and medium on foot."
+    a: "No. PlayDay's full list of the in-game options has none. You can only set the camera height to Low, Medium or High, separately for walking and for vehicles."
+  - q: "Can you turn off the vignette in GTA 6?"
+    a: "No. A dataminer found a hidden Reduce Vignetting option in the files, but it isn't in the menu and would only soften the effect. Rockstar hasn't confirmed it."
 sources:
-  - name: "Dexerto: Best GTA 6 console settings for PS5 and Xbox"
-    url: "https://www.dexerto.com/wikis/gta-6/best-console-settings/"
+  - name: "HDTVTest: Is GTA 6 HDR looking flat? Here's the quick fix"
+    url: "https://www.hdtvtest.co.uk/news/is-gta-6-hdr-looking-flat-here-s-the-quick-fix"
+  - name: "HDTVTest: GTA 6 in HDR appears too dark"
+    url: "https://www.hdtvtest.co.uk/news/gta-6-in-hdr-appears-too-dark-but-is-it-broken-or-not"
+  - name: "Wccftech: GTA 6 HDR calibration and Vincent Teoh's findings"
+    url: "https://wccftech.com/grand-theft-auto-vi-hdr-calibration-broken-hdtvtest-vincent-teoh/"
+  - name: "PlayDay: All in-game options in GTA 6"
+    url: "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+  - name: "NiaDB: GTA 6 best settings"
+    url: "https://meowdb.com/gta6/best-settings"
+  - name: "NiaDB: GTA 6 patch notes"
+    url: "https://meowdb.com/gta6/patch-notes"
+  - name: "KeenGamer: Best GTA 6 settings to change first"
+    url: "https://www.keengamer.com/articles/guides/best-gta-6-settings-to-change-first-motion-blur-aim-and-ps5-pro"
+  - name: "Red Bull: Best GTA 6 settings on PS5 and Xbox"
+    url: "https://www.redbull.com/gb-en/gta-6-best-settings-ps5-xbox"
+  - name: "GIGA: Best GTA 6 settings (German)"
+    url: "https://www.giga.de/games/gta-6-beste-einstellungen-fuer-ps5-xbox-zielhilfe-grafik-steuerung-mehr--01M7SBA6DAQP6VENNMQN5CSJZ2"
+  - name: "Shacknews: GTA 6 runs at 30 FPS on all consoles"
+    url: "https://www.shacknews.com/article/151314/gta-6-30-fps-consoles"
   - name: "TheGamer: All GTA 6 Settings You Should Change Immediately"
     url: "https://www.thegamer.com/grand-theft-auto-6-best-settings-to-change-streaming-god-mode-guide/"
   - name: "TheGamer: Best GTA 6 Settings You Should Change Right Away"
     url: "https://www.thegamer.com/grand-theft-auto-6-gta-best-settings-to-change/"
-  - name: "Game Rant: GTA 6 Best Display Settings Revealed"
-    url: "https://gamerant.com/gta-6-best-display-graphics-settings/"
   - name: "Sportskeeda: Best HDR calibration for GTA 6 on PS5"
     url: "https://tech.sportskeeda.com/gaming-news/best-hdr-calibration-gta-6-ps5"
   - name: "Sportskeeda: Best TV settings to use for GTA 6"
     url: "https://tech.sportskeeda.com/televisions-audio-systems/best-tv-settings-use-gta-6"
   - name: "Dexerto: PS5 settings trick fixes graphics downgrade after first patch"
     url: "https://www.dexerto.com/gta/gta-6-players-say-simple-ps5-settings-trick-fixes-graphics-downgrade-after-first-patch-3431987/"
-  - name: "TweakTown: HDR and 1080p settings trick after first patch"
-    url: "https://www.tweaktown.com/news/114988/gta-6-ps5-players-say-an-hdr-and-1080p-settings-trick-restores-visuals-after-first-patch/index.html"
+  - name: "AltChar: Digital Foundry on PS5 frame rate dips"
+    url: "https://www.altchar.com/game-news/gta-vi-dips-as-low-as-23fps-on-base-ps5-in-heavy-action-digital-foundry-finds-aJybE7x7IsZa"
+  - name: "VGTimes: Hidden Reduce Vignetting setting"
+    url: "https://vgtimes.com/gaming-news/178780-gta-6-dataminer-finds-hidden-setting-to-reduce-screen-vignetting.html"
 bot: true
 author: "Palm Bandits Editorial"
 translationOf: "gta-6-beste-einstellungen-ps5-xbox"
 ---
 
-The best GTA 6 settings for PS5 and Xbox are **HDR calibrated in the game menu, motion blur at 0 (or at most 2), camera shake off, camera bob at 0 and subtitles switched on**. GTA 6 has no performance or graphics mode to pick, so these options change how the game looks and feels, not how fast it runs.
+The best GTA 6 settings for PS5 and Xbox are **HDR calibrated in the game menu, motion blur at 0, camera shake off, camera bob between 3 and 5, and the minimap and subtitles set to On**. GTA 6 has no performance or graphics mode to pick, so these options change how the game looks and feels, not how fast it runs.
 
-**Last updated: December 22, 2026.**
+**Last updated: December 30, 2026.**
 
 ## What are the best GTA 6 settings at a glance?
 
-This table collects the recommendations from Dexerto and TheGamer. Where the two disagree, the right column says so.
+Open the pause menu and go to Settings. These are the changes most guides agree on:
 
-| Setting | Recommended | Note |
-|---|---|---|
-| HDR | On, if your screen supports it | Calibrate in the game menu, see below |
-| Motion blur | 0 | Dexerto says 0 to 2 works, TheGamer says a little can help at 30 FPS |
-| Camera shake | Off | Helps with motion sickness |
-| Camera bob | 0 (or low) | Steadier view while walking and running |
-| Camera height | High in vehicles, medium on foot | Dexerto's suggestion |
-| Minimap | Dynamic | Shows up when you need it |
-| Subtitles | On (all dialogue) | TheGamer: they flag NPCs with side missions |
-| Street names | On | Off by default |
-| Control scheme | Default | Dexerto recommends it on PS5 and Xbox |
-
-Open the pause menu and go to Settings. Display, camera and HUD options sit on different tabs, so check each one.
+| Setting | Recommended | Default | Where |
+|---|---|---|---|
+| HDR | Calibrate it, see below | 600 / 50 / 50 | Display > HDR Calibration |
+| Motion Blur Strength | 0 | 3 out of 10 | Display > Visual Effects |
+| Camera Shake | Off | not documented | Camera > Comfort |
+| Camera Bob | 3 to 5 | 10 | Camera > Comfort |
+| Vehicle crash camera | Low | 3 out of 5 | Camera > Cinematic |
+| Minimap | On | Dynamic | UI > Navigation |
+| Subtitles | On | Mission Only | UI > Subtitles |
+| Street Names | On | Off | UI > HUD Notifications |
+| Movement Speed | Jog | Walking pace | Gameplay > Movement |
 
 ## Does GTA 6 have a performance or graphics mode?
 
-No. GTA 6 runs at 30 FPS on PS5, PS5 Pro, Xbox Series X and Series S, and the reviews describe no mode to choose. Digital Foundry pins the limit on the CPU. We cover the details in our [GTA 6 graphics and FPS tech check](/en/guides/gta-6-graphics-fps-ps5-pro-xbox/).
+No. GTA 6 targets 30 FPS on PS5, PS5 Pro, Xbox Series X and Series S, and the Display tab has no resolution or frame rate option. On PS5 Pro, the sharper PSSR image and ray-traced shadows are applied automatically. We cover the details in our [GTA 6 graphics and FPS tech check](/en/guides/gta-6-graphics-fps-ps5-pro-xbox/).
 
-A datamine hinted at a 120Hz flag, but nothing is announced. Setting your console to 120Hz output will not raise the frame rate of GTA 6 on its own, as Sportskeeda points out.
+Setting your console to 120Hz output does not raise the frame rate of GTA 6. You can leave it on for other games.
 
 ## How do you set up HDR in GTA 6?
 
 HDR is the one setting that can change the picture a lot, and it takes three steps.
 
 1. **On the TV:** switch to Game Mode and set Auto Low Latency Mode to automatic. If your TV offers HGiG in its HDR settings, pick it so the TV does not add its own tone mapping on top of the console, according to Sportskeeda.
-2. **On the PS5:** go to Settings, Screen and Video, Video Output, HDR and choose On When Supported. Then run Adjust HDR.
-3. **In the game:** open Settings, Display, HDR Calibration and set Max Brightness, Black Levels and Paper White.
+2. **On the console:** set HDR to On When Supported. On PS5 it's under Settings > Screen and Video > Video Output, on Xbox under Settings > General > TV and display options.
+3. **In the game:** open Settings > Display > HDR Calibration and set Max Brightness, Black Levels and Paper White.
+
+The third step is the one that counts. According to HDTVTest, GTA 6 ignores the HDR calibration you did on the PS5 or Xbox and relies on its own three sliders.
 
 ### Which HDR calibration values should you use?
 
-Sportskeeda lists the game's defaults as **Max Brightness 600, Black Levels 50 and Paper White 50** and treats them only as a starting point.
+| Slider | Default | HDTVTest, for screens with 1,000 nits or more |
+|---|---|---|
+| Max Brightness | 600 | 2,000 |
+| Black Levels | 50 | 20 |
+| Paper White | 50 | 35 |
 
-Game Rant reports that the HDR experts at HDTVTest recommend **Max Brightness 2,000, Black Levels 20 and Paper White 35** for displays above 1,000 nits. HDTVTest also says these are preliminary and that Rockstar's settings interact in ways that can leave the calibration suboptimal. Game Rant's own text is not fully consistent on the paper white value (35 or 30), so treat that number as approximate.
+Setting 2,000 on a 1,000-nit screen looks wrong, but there's a reason for it. Vincent Teoh of HDTVTest measured that the game's test pattern doesn't match the actual game. With Paper White below 50 and Max Brightness at 1,000, the sun only reached about 600 nits. Leaving Paper White at 50 isn't ideal either, because midtones get too bright and the picture looks flat.
 
-A practical way to use this: start with the default, then move Max Brightness up until bright highlights stay vivid but you do not lose detail in clouds or headlights. Brighter TVs can go higher than dim ones.
+To fine-tune the values for your own screen:
+
+1. Turn off the lights in the room and let your eyes adjust.
+2. Set Max Brightness to 2,000 and Paper White to 35.
+3. Set Black Levels to 0, hide the UI and raise the slider slowly until you can just make out the checkerboard. Teoh ended up at about 20 on his reference monitor.
+4. Check a dark and a bright scene in the game, then adjust Paper White if it still looks washed out or too dim.
+
+HDTVTest gives no preset for dimmer screens. Its measurements do show that Max Brightness is only accurate in the game at a Paper White of 50 or more, so if you own a dimmer TV, leaving Paper White at 50 and setting Max Brightness to your screen's real peak is the logical place to start.
+
+If blacks still look crushed, check that the console and TV use the same RGB range, Limited or Full.
 
 ## Which camera and motion settings help the most?
 
-- **Motion blur:** Dexerto recommends 0 and lists 0 to 2 as the useful range. TheGamer suggests keeping a little on because the game is capped at 30 FPS, and a low value can make turns feel smoother. Start at 0, then raise it by one step if the image feels choppy.
-- **Camera shake:** turn it off. Both Dexerto and TheGamer recommend it, mainly for players who get motion sickness.
-- **Camera bob:** set it to 0 or lower it. TheGamer even advises disabling it entirely.
-- **Camera height:** Dexerto suggests high for cars and boats and medium on foot, which gives you a better view of traffic and corners.
+- **Motion blur:** KeenGamer, Red Bull and GIGA recommend 0. One TheGamer guide would rather lower it than switch it off, because some blur helps 30 FPS look smoother. Start at 0, then raise it step by step if the image feels choppy.
+- **Camera shake:** turn it off, especially if you get motion sick. The guides agree on this one.
+- **Camera bob:** it starts at the maximum of 10. Red Bull and GIGA suggest 3 to 5, which keeps some natural movement. Go lower if you feel sick.
+- **Persistent Center Dot:** a fixed dot in the middle of the screen, which NiaDB says can also help with motion sickness.
+- **Crash camera:** set Cinematic Vehicle Crash Frequency to its lowest value if the cinematic crash shots interrupt your driving.
 
 If you want to tune how the game aims, see our guides on [controller settings and aim sensitivity](/en/guides/gta-6-best-controller-settings-aim-sensitivity/) and [aim assist and lock-on](/en/guides/gta-6-aim-assist-lock-on-targeting-settings/). TheGamer suggests leaving aim assist at its maximum and choosing Lock-On if you want the classic GTA feel, while the default Partial setting suits most other players.
 
 ## How should you set up subtitles and the HUD?
 
-- **Subtitles:** TheGamer recommends turning them on, because subtitles popping up while you walk usually mean an NPC you can talk to, often with a side mission. Dexerto suggests all dialogue with closed captions off.
+- **Subtitles:** TheGamer recommends turning them on, because subtitles popping up while you walk usually mean an NPC you can talk to, often with a side mission. Turn on Speaker Names as well.
 - **Street names:** off by default, but TheGamer suggests turning them on because some guides refer to street names.
-- **Minimap:** Dexerto's table lists Dynamic, which shows the minimap only when it is useful.
+- **Minimap:** the default is Dynamic. TheGamer, Red Bull and GIGA prefer On, so the map stays on screen while you drive. KeenGamer is fine with Dynamic on a first playthrough and suggests switching if you keep losing your route.
+- **Dialogue:** if music drowns out conversations, lower Music and Sound Effects to about 7 or 8 in the Audio tab.
+
+## Which settings make GTA 6 easier?
+
+Two options under Gameplay > Accessibility help a lot. Accessible Combat lowers enemy health and the damage you take, and Reduced Vehicle Damage protects your car. Both are off by default, and the game warns you that they change the balance.
 
 ## Tips and common mistakes
 
-- **Do not expect a mode switch to fix stutter.** There is no such switch. If your frame rate dips in heavy scenes, that is how the game runs on console, per Digital Foundry.
-- **Calibrate in the game, not only on the console.** The console step sets the range, the in-game step tunes it for GTA 6.
-- **Check motion smoothing on the TV.** Sportskeeda's main TV guide says to switch off features like TruMotion or Motionflow because they add input lag. A second Sportskeeda article suggests the opposite for a smoother look at 30 FPS. If you play for the story, try it both ways and keep what feels better to you.
+- **Do not expect a mode switch to fix stutter.** Digital Foundry measured drops to 23 FPS on the base PS5 in explosion-heavy scenes. No setting prevents that.
+- **Turn off motion smoothing on the TV.** Sportskeeda, KeenGamer and Red Bull all advise against features like TruMotion or Motionflow. The added frames can increase input lag.
 - **Change one thing at a time.** That way you know which setting made the difference.
 
 ## What is still unclear
 
-- **Field of view:** none of the strong sources we checked list a field of view slider for normal play.
-- **The PS5 "graphics downgrade" workaround:** after a patch, some PS5 players reported a worse picture. Dexerto and TweakTown describe a player workaround: close the game, turn PS5 HDR off, set the console to 1080p, restart, then switch HDR and your resolution back on. Rockstar has not confirmed the downgrade or this fix, and some players saw no difference.
-- **Default values:** sources disagree on what some defaults are, for example for subtitles. Check your own menu rather than relying on a guide.
-- **HDR values:** HDTVTest's numbers are preliminary. Expect them to change.
+- **The "graphics downgrade" workaround:** after the November 23 patch, some players reported a worse picture. Dexerto describes a trick from Reddit: close the game, turn HDR off, set the console to 1080p, restart, then switch HDR and your resolution back on. It helped some players and did nothing for others. Rockstar had not commented when the report was published.
+- **A fix for the HDR sliders:** the patch notes up to version 1.003.001 mention no change to the calibration. If Rockstar repairs it, HDTVTest's values will no longer fit.
 
 ## Read on
 

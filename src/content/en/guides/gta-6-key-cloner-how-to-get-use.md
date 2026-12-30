@@ -2,6 +2,7 @@
 title: "GTA 6 Key Cloner: How to Get It and Steal Keyless Cars"
 description: "How to get the GTA 6 Key Cloner in Chapter 3, clone keys on PS5 and Xbox, beat advanced trackers and fix a missing Clone Key prompt, step by step."
 pubDate: 2026-12-30T20:10:00+01:00
+updatedDate: 2026-12-30T21:30:00+01:00
 game: gta-6
 category: tipps
 tags: ["GTA 6 Key Cloner", "GTA 6 clone keys", "GTA 6 keyless cars", "GTA 6 Slim Jim", "GTA 6 trackers", "GTA 6 Zorrusso"]
@@ -45,8 +46,6 @@ sources:
     url: "https://clutchpoints.com/gaming/how-to-get-the-key-cloner-in-gta-6"
   - name: "NiaDB: Key cloner"
     url: "https://meowdb.com/gta6/key-cloner"
-  - name: "GTA Wiki: Clonin' Keys, Makin' Gs"
-    url: "https://gta.wiki/wiki/Clonin%27_Keys,_Makin%27_Gs"
 bot: true
 author: "Palm Bandits Editorial"
 translationOf: "gta-6-key-cloner-bekommen-keyless-autos"
@@ -58,7 +57,7 @@ translationOf: "gta-6-key-cloner-bekommen-keyless-autos"
 
 ## How do you get the Key Cloner in GTA 6?
 
-The mission shows up in your story list as "Steal the Zorrusso for Randy". Most guides say you need to finish "Crosstown Traffic" first. You can play it as Jason or Lucia.
+The mission shows up in your story list as "Steal the Zorrusso for Randy". You need to finish "Crosstown Traffic" first. Beebom, KeenGamer, Games.gg and GTA BOOM all say so, and only GTA Boss puts the two missions the other way round. You can play it as Jason or Lucia.
 
 1. **Drive to the Hathaway Apartments** in Ocean Beach and head for the parking garage. If the gate is shut, climb the wall.
 2. **Wait for Randy's call.** He sends the app once you are there.
@@ -91,25 +90,24 @@ The Key Cloner does not replace the Slim Jim. Older cars show the Slim Jim promp
 
 ## Which cars need the Key Cloner?
 
-Mostly expensive modern ones. NiaDB counts 30 models, Games.gg lists 24, so neither list is certain to be complete. These examples appear in both:
+Mostly expensive modern ones. Games.gg lists 24 models. NiaDB has the same 24 plus six more, several of them special versions of cars already on the list:
 
-| Car | Tracker |
+| Tracker | Cars that need the Key Cloner |
 | --- | --- |
-| Albany V-STR | Standard |
-| Vapid Riata | Standard |
-| Granforma Zorrusso | Advanced |
-| Pegassi Toros | Advanced |
-| Buckingham Jubilee | Advanced |
-| Benefactor Dubsta | Varies, check the scan |
+| Standard | Albany Cavalcade XL, Albany V-STR, Benefactor Schafter S, Bravado Bison 3800, Emperor Vectre, Gallivanter Baller ST-D, Ocelot Jugular, Pfister Astron, Pfister Growler, Übermacht Rebla GTS, Vapid Riata, Vapid Sandking XL |
+| Advanced | Ascot Paragon, Buckingham Jubilee, Buckingham Windsor Drop, Granforma Zorrusso, Invetero Coquette D10, Pegassi Gold Rope Infernus, Pegassi Lustrous Toros, Pegassi Toros, Progen Seaspray Emerus |
+| Check the scan | Benefactor Dubsta, Pegassi Vitello, Übermacht Cypher |
+| Standard, NiaDB only | Benefactor Gilded Dubsta, Calder Ocean Pearl CB69 |
+| Advanced, NiaDB only | Benefactor Schutzen, Buckingham Princess Jubilee, Pegassi Lipgloss Vitello, Western Dirt Rocket Zombie Bobber |
 
-The Pegassi Vitello and Übermacht Cypher need the Key Cloner too. NiaDB lists both without a tracker, while Games.gg tells you to check each one. A quick scan settles it.
+NiaDB lists the Dubsta with either tracker type and the Vitello and Cypher with none. Games.gg tells you to scan all three.
 
 ## What do you do about trackers after cloning?
 
 You can't take a tracker off a stolen car. What matters is which kind it has.
 
-- **Standard:** You can't modify the car until you register it. Beebom, Shacknews and KeenGamer agree that it doesn't call the police.
-- **Advanced:** An icon sits above the minimap. Its meter fills while you drive slowly or stand still, and once it is full, the police know where you are.
+- **Standard:** You can't modify the car until you register it. Shacknews says outright that it doesn't track your location, and Beebom and KeenGamer mention no police alert either. GTA BOOM is alone in writing that it reports where the car was taken.
+- **Advanced:** An icon sits above the minimap. Its meter fills while you drive slowly or stand still, and once it is full, the police know where you are. GTA BOOM puts that at about five seconds, usually followed by two stars.
 
 With an advanced tracker, plan your route before you clone the key. Pick wide roads or the freeway and avoid spots where you have to stop. If the icon starts flashing, speed up right away. Near Randy's showroom it turns gray and the tracker is off.
 
@@ -126,9 +124,13 @@ Go through these in order:
 
 ## What can you do with cloned cars?
 
-**Sell them to Randy.** After the Zorrusso, his Wish List opens on the map under Robberies. It is optional for the story, but it counts toward the Supply & Demand trophy. Clean cars pay extra here as well.
+**Sell them to Randy.** After the Zorrusso, his Wish List opens on the map under Robberies. KeenGamer counts 16 cars including the Zorrusso, and 22 once the follow-up requests are added. The list is optional for the story, but you need it for the Supply & Demand trophy. Clean cars pay extra here as well.
 
-**Keep them.** A cloned key doesn't make the car yours. Standard tracker cars can be registered at Pay 'n' Spray from Chapter 3. Advanced tracker cars have to wait until you have delivered the '64 Declasse Mamba GT to Randy and he calls you back. The full process is in our guide to [keeping stolen cars](/en/guides/how-to-keep-stolen-cars-gta-6/).
+**Sell them at Pay 'n' Spray.** Later in the story these garages buy stolen cars too. Hover over one on the map to see which tracker types it accepts.
+
+**Keep them.** A cloned key doesn't make the car yours. Standard tracker cars can be registered at Pay 'n' Spray from Chapter 3. Advanced tracker cars have to wait until you have delivered the '64 Declasse Mamba GT to Randy and he calls you back. The Key Cloner won't help with the Mamba: you need its physical key, which is in a guarded mansion in Leaf Links.
+
+Registration can cost far more than Randy pays. Games.gg lists $87,400 for a Zorrusso and $28,550 for an Ocelot Jugular. The full process is in our guide to [keeping stolen cars](/en/guides/how-to-keep-stolen-cars-gta-6/).
 
 ## Tips and typical mistakes
 
@@ -136,12 +138,6 @@ Go through these in order:
 - **Don't smash the window of a keyless car.** You damage it and still can't drive off.
 - **Don't take tracked cars to Moses.** He only buys cars without a tracker.
 - **Don't rush the last corner.** The Zorrusso bonus is worth almost half the base payout, so a slower turn into the lot beats a dented bumper.
-
-## What is still unclear
-
-- **Mission order:** GTA Boss places "Clonin' Keys, Makin' Gs" before "Crosstown Traffic". Beebom, KeenGamer, Games.gg, GTA BOOM and the GTA Wiki all put it after.
-- **Standard trackers:** GTA BOOM says they report where the theft happened. The other guides we read describe no police alert.
-- **Size of the Wish List:** Guides count between 15 and 22 cars, depending on whether they include story cars and follow-up jobs.
 
 ## Read on
 
