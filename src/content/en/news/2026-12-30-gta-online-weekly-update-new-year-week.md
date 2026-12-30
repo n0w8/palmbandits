@@ -10,6 +10,8 @@ sources:
     url: "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/"
   - name: "The Click: GTA Online Weekly Update December 30"
     url: "https://www.theclick.gg/gta-online-weekly-update-december-30/"
+  - name: "The Click: GTA Online Weekly Challenge December 30"
+    url: "https://www.theclick.gg/gta-online-weekly-challenge-december-30/"
   - name: "Unplayed: GTA Online Weekly Update (Dec 30-Jan 6)"
     url: "https://unplayed.gg/blog/gta-online-weekly-update-december-30-2026"
   - name: "Power Up Gaming: GTA Online Weekly Update December 30 - January 6"
@@ -30,10 +32,12 @@ The GTA Online weekly update starts on December 30, 2026 and covers the last wee
 - Weekly Challenge: Complete ten Pizza Deliveries between December 30 and January 6 to earn GTA$200,000.
 - Bonus: Pizza Deliveries pay 5X GTA$ and RP, per RockstarINTEL and Power Up Gaming.
 - Other bonuses: Snowball Deathmatches 3X, Cocaine Sell Missions 2X, Street Dealers 2X GTA$.
-- Login gifts: Festive clothing and firework rockets, plus the Firework Launcher at the Gun Van for New Year's Eve, per Unplayed.
-- Discounts: The Click reports eligible Hao's Special Works upgrades are 40 percent off.
+- Login gifts: 20 Firework Rockets, full snacks, armor and ammo, plus festive clothing such as the Brown Festive Reindeer Hat and the Champagne Pop outfit.
+- Gun Van: the Firework Launcher, Snowball Launcher and Candy Cane are free.
+- Discounts: 40 percent off Hao's Special Works upgrades and 30 percent off 15 vehicles, including the HVY Nightshark and Pfister Neon.
+- Snow: RockstarINTEL reports that it has been removed a week early.
 
-Sites disagree on the Community Series and the festive Adversary Modes, listing 2X in some places and 3X in others. Check the values in game before you plan a session.
+Sites disagree on the Community Series and the festive modes Entourage (Festive Remix) and Beast vs. Slasher: RockstarINTEL lists 2X, Power Up Gaming 3X. Check the values in game before you plan a session.
 
 ## Is the MonstroCiti still free?
 
@@ -41,13 +45,13 @@ Yes. Several outlets list the Maibatsu MonstroCiti as a gift for all players thr
 
 ## What happens after January 6?
 
-The reports we found name no event after the holiday run. One source says Rockstar had announced nothing on December 30. The usual Thursday update is reported to return on January 7, but Rockstar has not confirmed this.
+The holiday bonuses end and new offers replace them. Unplayed says Rockstar had not announced the next event as of December 30.
 
 ## What this means for you
 
-- Ten Pizza Deliveries are the fastest route to the GTA$200,000. With the bonus, every run pays extra.
+- Start at one of the three Pizza This branches: Del Perro, Downtown Vinewood or Mission Row. You do not need to own a business.
+- One job covers five customers, so two full runs complete the challenge, according to The Click. If a branch is on cooldown, switch to another.
 - Claim the MonstroCiti if you have not yet. The giveaway ends on January 6.
-- Do not trust a single bonus list. Sites differ on a few multipliers.
 
 ## Read on
 
