@@ -1,7 +1,8 @@
 ---
 title: "GTA 6 Bigfoot Location: Skunk Ape Quest, Effigies, Endings"
-description: "GTA 6 Bigfoot location: where to spot the Skunk Ape, how Kirk's three night missions work, where the effigies are and what each ending pays."
+description: "GTA 6 Bigfoot location: where to find Kirk's Skunk Ape flyers, three effigy spots that count, and how to get $10,000 instead of $5,000 in the finale."
 pubDate: 2026-12-31T19:03:00+01:00
+updatedDate: 2026-12-31T21:31:00+01:00
 game: gta-6
 category: easter-eggs
 tags: ["GTA 6 Bigfoot", "GTA 6 Skunk Ape", "GTA 6 Kirk mission", "GTA 6 tree effigies", "GTA 6 Mr. Mangrove"]
@@ -9,109 +10,121 @@ difficulty: mittel
 featured: false
 faq:
   - q: "Where is Bigfoot in GTA 6?"
-    a: "The Skunk Ape lives in the swamps of Mariana County, around Pelican Valley and south of Hamlet. You can get a first glimpse by boat from Jason's dock in Key Lento, but the real hunt is Kirk's three night missions."
+    a: "In the Mariana County swamps. You can run into the Skunk Ape in free roam near Cottonmouth Lake, south of Hamlet. The full hunt is Kirk's three-part quest, which starts near Pelican River."
   - q: "How do you start the Skunk Ape quest in GTA 6?"
     a: "Read one of Kirk's flyers at the Rusty Anchor in North Key Lento or at Skeeter's in Hamlet. That adds him to your contacts. Call him and meet him at night near Pelican River."
   - q: "How many tree effigies do you need to find in GTA 6?"
-    a: "You need to inspect three of the nine Skunk Ape effigies in the Pelican Valley mangroves. Any three will do, so you do not have to find all nine."
+    a: "Three. There are nine Skunk Ape effigies in the Pelican Valley search area, and any three complete the mission. The other six add nothing."
   - q: "Should you shoot Kirk or Mr. Mangrove in GTA 6?"
-    a: "Game Rant calls shooting Mr. Mangrove the only choice that pays extra, reported as $10,000. Shooting Kirk pays nothing. One guide lists a lower payout, so the exact amount is not settled."
+    a: "For the money, shoot Mr. Mangrove, but question and threaten Kirk first. That raises the payout from $5,000 to $10,000. Shooting Kirk or nobody pays no cash. You keep the rifle in every ending."
   - q: "Can you only do the Skunk Ape quest at night?"
-    a: "Guides say Kirk's missions start at night, so wait until after dark before you call him or head to the meeting spot."
+    a: "The first and third missions only start at night. If it is daytime, sleep in a safehouse bed. The effigy search in between has no time restriction, although the effigies are easier to spot in the dark."
 sources:
-  - name: "GamesRadar: GTA 6 Bigfoot and Skunk Ape quest walkthrough"
-    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bigfoot-skunk-ape-mr-mangrove/"
-  - name: "PC Gamer: Bigfoot sightings and effigy locations in GTA 6"
-    url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bigfoot-location-skunk-ape/"
+  - name: "KeenGamer: GTA 6 Skunk Ape walkthrough, effigy locations and endings"
+    url: "https://www.keengamer.com/articles/guides/gta-6-skunk-ape-walkthrough-all-effigy-locations-and-endings/"
+  - name: "games.gg: All Skunk Ape effigy tree locations in GTA 6"
+    url: "https://games.gg/grand-theft-auto-vi/guides/all-skunk-ape-effigy-tree-locations-in-gta-6/"
   - name: "Game Rant: Should You Shoot Kirk or Mr Mangrove in GTA 6?"
     url: "https://gamerant.com/gta-6-shoot-or-spare-skunk-ape-bigfoot-kirk/"
-  - name: "Dexerto: GTA 6 Skunk Ape Easter egg"
-    url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/"
-  - name: "Video Games Chronicle: GTA 6 Skunk Ape questline walkthrough"
-    url: "https://www.videogameschronicle.com/guide/gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-and-choices/"
-  - name: "Game8: Should You Shoot Mr. Mangrove or Kirk?"
-    url: "https://game8.co/games/GTA-6/archives/636895"
+  - name: "PowerPyx: Search for the Skunk Ape walkthrough"
+    url: "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/"
+  - name: "GIGA: Search for the Skunk Ape (German)"
+    url: "https://www.giga.de/games/gta-6-hilf-bei-der-suche-nach-dem-skunk-ape-so-startet-ihr-die-bigfoot-mission--01M81SEMXW5Y02F8M9Y2J2541A"
+  - name: "GIGA: Help Kirk Find Mr. Mangrove (German)"
+    url: "https://www.giga.de/games/gta-6-hilf-kirk-mr-mangrove-zu-finden-kirk-oder-harry-sherrick-toeten--01M81XQ5VXSRZNE48K6N3QGPXZ"
+  - name: "AllThings.How: GTA 6 Skunk Ape effigies"
+    url: "https://allthings.how/gta-6-skunk-ape-effigies/"
+  - name: "FinalBoss: GTA 6 Skunk Ape walkthrough"
+    url: "https://finalboss.io/gta-6-skunk-ape-questline"
+  - name: "Kami Labs: GTA 6 Bigfoot, the Skunk Ape of Leonida's swamps"
+    url: "https://kami-labs.fr/en/grand-theft-auto-6/gta-6-bigfoot-skunk-ape/"
 bot: true
 author: "Palm Bandits Editorial"
 translationOf: "gta-6-bigfoot-skunk-ape-fundort-kirk-quest"
 ---
-**Bigfoot in GTA 6 is the Skunk Ape, and you find it by starting Kirk's questline: read his flyer, call him, and meet him at night in the swamps of Mariana County.** The hunt is a three part Strangers and Freaks chain that ends with a helicopter flight and a choice between shooting the creature or Kirk.
+**Bigfoot in GTA 6 is the Skunk Ape, and you find it by starting Kirk's questline: read his flyer, call him, and meet him at night in the swamps of Mariana County.** The hunt is a three-part Strangers & Freaks chain that pays up to $11,000 and leaves you with a unique tranquilizer rifle.
 
-**Last updated: December 31, 2026.**
-
-The guides we checked agree on the structure of the quest. They disagree on a few exact spots and payouts, and we mark those below instead of picking a side.
+**Last updated: December 31, 2026.** The section on the final choice contains spoilers.
 
 ## What are the three Skunk Ape missions?
 
-| Part | Mission | What you do |
-|---|---|---|
-| 1 | Search for the Skunk Ape | Meet Kirk at night, follow him into the swamp, inspect a carving on a tree |
-| 2 | Search for Tree Effigies | Inspect three effigies in the Pelican Valley mangroves |
-| 3 | Help Kirk Find Mr. Mangrove | Fly with Kirk, track the creature with a tranquilizer rifle, make the final choice |
+| Part | Mission | When | Cash |
+|---|---|---|---|
+| 1 | Search for the Skunk Ape (Skunk Apeology 101) | Night only, from Chapter 1 | $1,000 in most guides |
+| 2 | Search for Tree Effigies | Any time, after Kirk's text | None |
+| 3 | Help Kirk Find Mr. Mangrove (Advanced Skunk Apeonomics) | Night only | $0, $5,000 or $10,000 |
 
-Mr. Mangrove is the name the quest gives the creature. Kirk is a stranger, so the chain counts toward your Strangers and Freaks progress. If you are chasing trophies, see our [GTA 6 trophy list and Platinum guide](/en/guides/gta-6-trophy-list-platinum-guide/).
+Mr. Mangrove is Kirk's name for the creature. Any of the three endings completes Kirk's strand for Strangers & Freaks. If you are chasing trophies, see our [GTA 6 trophy list and Platinum guide](/en/guides/gta-6-trophy-list-platinum-guide/).
 
 ## How do you start Kirk's quest?
 
-You start with one of Kirk's flyers. According to GamesRadar, a poster at the Rusty Anchor bar in North Key Lento carries the number to call if you have seen the Skunk Ape. Other guides add a second flyer at Skeeter's in Hamlet. Reading either one adds Kirk to your contacts.
+You need to read one of Kirk's flyers. These spots are confirmed:
 
-1. Go to the Rusty Anchor in North Key Lento or to Skeeter's in Hamlet.
-2. Read the Skunk Ape flyer.
-3. Call Kirk from your phone contacts.
-4. Wait for night, then drive to the marker near Pelican River in Mariana County.
-5. Meet Kirk beside his truck.
+- **Rusty Anchor, North Key Lento:** on the notice board to your right as you come in through the main doors.
+- **Skeeter's bar, Hamlet.**
+- **Ammu-Nation, Key Lento:** outside the gun store near Jason's house.
 
-One guide reports finding a flyer near an ATM in Key Lento and warns that placement may differ between players. If the two bars do not show it, check around other Key Lento shops before you give up. One source also places the marker near Gullet Marsh, so use your own map marker over any place name in a guide.
+Copies also hang at gas stations, other businesses and some ATMs. Then:
+
+1. Read the flyer. Kirk is added to your phone contacts.
+2. Call him. A KK marker appears in the Mariana County swamps, near Pelican River and just north of Gullet Marsh.
+3. Get there after dark. If it is still light, sleep in a safehouse bed to move the clock on.
+4. Talk to Kirk beside his truck. You can do this as Jason or Lucia.
 
 ## What happens in the first mission?
 
-Kirk takes you into the swamp with a drone. You reach a nesting site and inspect a carving on a tree. Then a huge wild boar charges, and Kirk steps in and gets you out. The payout for this part is reported as either $500 or $1,000, depending on the source, so do not count on one number.
+Hit the truck with the stick Kirk gives you, then equip your flashlight from the weapon wheel and follow his drone to a nesting site. In the search circle that follows, check the feeding site in the center, then the claw marks on a tree just east of it.
+
+Mr. Mangrove shows up and runs. You cannot catch him, so follow the trail to an effigy on a tree at the edge of the woods, inspect it and zoom in. A huge boar appears. Run for the truck and don't worry if it knocks you down: Kirk chases it off and the mission still counts.
+
+KeenGamer, PowerPyx and games.gg all list $1,000 for this part. AllThings.How was paid $750 and GIGA says up to $500, so the amount may vary.
 
 ## Where are the Skunk Ape tree effigies?
 
-The second part sends you to the Pelican Valley mangroves in Mariana County, northwest of Key Lento. Kirk marks a search circle on your map. Several guides say there are nine effigies in total, and you only need to inspect any three.
+They are in Pelican Valley, the swamp west of Hamlet. Kirk texts you some time after the first mission and marks a large pink circle that also covers Gullet Marsh. KeenGamer and games.gg independently name these three spots, which are enough to finish the mission:
 
-Practical points the guides share:
+| Effigy | Where to look |
+|---|---|
+| North of the marker | The clump of trees surrounded by water just north of Kirk's KK marker, in the middle of the circle |
+| Southern edge | A small island just inside the southern edge of the circle, reached through the southern channel |
+| Thorpe Adventures | Directly across the water from the Thorpe Adventures property, at the northern end of the circle |
 
-- Use a boat or an airboat. Thorpe Adventures is the usual starting point, and you can leave your car there.
-- Look for smoke or a white flash around tree trunks. That is how the effigies stand out.
-- Work around the search circle. Common spots are the southern edge, a small wooded island just north of Kirk's marker, and the area near Thorpe Adventures.
-- One guide describes an effigy of a figure clutching its head with a knife in the chest.
+If one of them gives you trouble, games.gg lists two substitutes: a small stand of trees across the channel northeast of the KK marker, and the trees south of the lookout post near the northwest edge.
 
-Exact positions differ from guide to guide, so treat them as approximate. After the third inspection Kirk replies by message and the part is complete.
+Take a boat, because every leg crosses water. The effigies are branch-like figures fixed to trunks, with smoke rising around the tree. Focus Mode (L3 + R3) helps you pick them out. Seeing one is not enough: stand next to it and hold L2 or LT until it registers. After the third, Kirk texts you and the mission ends on the spot.
 
-## Where can you see the Skunk Ape first?
+## Can you see the Skunk Ape without Kirk's quest?
 
-PC Gamer describes a separate early sighting in Key Lento. Take Jason's boat from the dock outside his house, cross Gambit Bay, and head for a dead end road on the inside of the peninsula. The game then prompts you to use Focus Mode (L3 and R3) to follow the noises. The creature runs into the mangroves, and the chase ends at an effigy next to a tree.
+Yes, from Chapter 1. Go to the swamp near Cottonmouth Lake, south of Hamlet, listen for growls and use Focus Mode to follow the noise. The creature flees to a tree with an effigy wrapped in green mist. Inspect it and your character passes out, catches a glimpse of the Skunk Ape and wakes up nearby.
 
-Other guides also point to the swamps south of Hamlet and around Cottonmouth Lake at night. Because that is a different area from the Gambit Bay route, we cannot say that both lead to the same trigger. Treat the Kirk flyer as the safe way to begin.
+There is a second route, described by PC Gamer and summarized by Kami Labs: take the boat from the dock at Jason's house across Gambit Bay to a dead-end path on the west side of the opposite peninsula, then follow the noise with Focus Mode. Neither sighting is needed for Kirk's quest.
+
+## How do you start the third mission?
+
+Wait a few in-game days after the effigy search until Kirk messages you, then meet him at night near Cottonmouth Lake. GIGA says Jason can finish it in Chapter 1. KeenGamer lists it as a Chapter 2 mission, so if the marker is missing, switch to Lucia once you reach that chapter.
+
+Kirk hands you the Mister Mangrove Laird 350 and takes you up in his helicopter. Fire at Mr. Mangrove in the spotlight until he retreats to a shack. The number of hits does not matter. Inside, you breathe in spores and hallucinate that you are a frog. Eat the flies at three carcasses: outside the shack, by the water under the walkway, and at the end of the walkway. Then, as a fly, head for the helicopter and listen in on Kirk.
 
 ## Should you shoot Kirk or Mr. Mangrove?
 
-In part three, Kirk gives you a tranquilizer sniper rifle, the Mister Mangrove Laird 350, in his helicopter. You follow a spotlight, zoom in, and then face the final choice.
+**Spoilers.** Kirk knows that Mr. Mangrove is really Harry Sherrick, a man who vanished ten years ago and was disfigured by the spores. He plans to cash in on him and leave you out of it. The last choice is timed.
 
-| Choice | Result reported by guides |
-|---|---|
-| Shoot Mr. Mangrove | Only option with an extra payout, reported as $10,000 by Game Rant. The helicopter crashes after takeoff and the creature's body is never found |
-| Shoot Kirk | No extra payout |
-| Shoot no one | No extra payout. Mr. Mangrove attacks Kirk and carries him off |
+| Choice | What happens | Cash |
+|---|---|---|
+| Shoot Mr. Mangrove right away | He wakes up in the helicopter and it crashes. His body is never found | $5,000 |
+| Question and threaten Kirk, then shoot Mr. Mangrove | Same crash, but Kirk has agreed to cut you in | $10,000 |
+| Shoot Kirk | Mr. Mangrove carries him into the swamp | None |
+| Shoot no one | Mr. Mangrove rips Kirk's head off and disappears with the body | None |
 
-Game Rant says you keep the rifle after the mission and that the cash needs you to question Kirk first. Game8 lists a different amount of $5,000, and says none of the choices change the main story ending. Fan guides say every ending counts toward trophy progress, but we could not confirm that with an official source.
+For the full $10,000, aim at Kirk with L2 or LT and choose Question. Keep asking about Harry Sherrick, then pick Threaten until Kirk offers you a share. Only then shoot Mr. Mangrove. The money arrives through BuckMe once Kirk is at the helicopter.
 
-## Tips and common mistakes
+You keep the rifle whatever you do, so the ending is purely a question of cash and conscience.
 
-- Do not start Kirk's calls in daylight and wonder why nothing happens. The missions are night missions.
-- Save before the final choice. A normal save is enough, and our [save slots and autosave guide](/en/guides/gta-6-how-to-save-slots-autosave/) shows how it works.
-- Do not trust one guide's coordinates. Follow Kirk's marker and the white flash of the effigies.
-- Only part one and part three show a payout in the guides. Part two reportedly pays nothing on its own.
-- Some missables exist in the story, but none of the guides we read say this quest is one. Check [missables and points of no return](/en/guides/gta-6-missables-points-of-no-return/) anyway.
+## Tips before you go
 
-## What is still unclear
-
-- The exact payout for part one ($500 or $1,000) and for the ending ($5,000 or $10,000).
-- The exact effigy positions, which differ by guide.
-- Whether the flyer spawns in the same place for every player.
-- Whether the Gambit Bay sighting and the Hamlet swamps are two triggers or one. Some sites also claim odd effects, such as blackouts from staring at an effigy, but we did not find that confirmed by a strong source.
+- Make a manual save before you meet Kirk for part three if you want to see more than one ending. Our [save slots and autosave guide](/en/guides/gta-6-how-to-save-slots-autosave/) shows how.
+- During the frog section, stay away from alligators and snakes. If you cannot find the flies, use Focus Mode.
+- None of the guides we read lists this quest as missable. For the things that are, see [missables and points of no return](/en/guides/gta-6-missables-points-of-no-return/).
 
 ## Read on
 
