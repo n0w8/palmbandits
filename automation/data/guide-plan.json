@@ -525,8 +525,9 @@
       ],
       "kategorie": "fundorte",
       "spiel": "gta-6",
-      "status": "offen",
-      "hinzugefuegt": "2026-12-30"
+      "status": "zurueckgestellt",
+      "hinzugefuegt": "2026-12-30",
+      "grund": "Autozahl widerspruechlich (12, 15, 16, 19, 22), Orte uneinheitlich, GameSpot/VGC-Inhalt in der Suche nicht lesbar (2026-12-31)"
     },
     {
       "keywordEn": "GTA 6 robberies how to",
@@ -541,6 +542,31 @@
       "slugEn": "gta-6-how-to-rob-stores-robberies-guide",
       "slugDe": "gta-6-laeden-ausrauben-tresor-kameras-flucht",
       "datum": "2026-12-30"
+    },
+    {
+      "keywordEn": "GTA 6 safe codes",
+      "keywordDe": "GTA 6 Safe Codes",
+      "frage": "Which GTA 6 safe codes are fixed and which are random?",
+      "kategorie": "fundorte",
+      "spiel": "gta-6",
+      "status": "erledigt",
+      "slugEn": "gta-6-safe-codes-fixed-vs-random",
+      "slugDe": "gta-6-safe-codes-fest-oder-zufaellig",
+      "datum": "2026-12-31",
+      "hinzugefuegt": "2026-12-31"
+    },
+    {
+      "keywordEn": "GTA 6 Bigfoot Skunk Ape location",
+      "keywordDe": "GTA 6 Bigfoot Fundort",
+      "frage": "Where do you find Bigfoot (Skunk Ape) in GTA 6 and how does Kirk's hunt work?",
+      "warum": "PC Gamer-Guide und viele Fan-Seiten; erste Sichtung uneinheitlich (Key Lento Boot vs. Cottonmouth Lake), mehr Belege noetig",
+      "konkurrenz": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bigfoot-location-skunk-ape/"
+      ],
+      "kategorie": "easter-eggs",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2026-12-31"
     }
   ]
 }
