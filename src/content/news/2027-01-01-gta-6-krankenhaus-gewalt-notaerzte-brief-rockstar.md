@@ -5,8 +5,12 @@ pubDate: 2027-01-01T13:02:00+01:00
 game: gta-6
 tags: ["GTA 6 Krankenhaus", "GTA 6 Gewalt", "ACEP Brief Rockstar", "GTA 6 Notärzte", "GTA 6 News"]
 sources:
-  - name: "Forbes: The Group Representing 38,000 ER Doctors Told Rockstar 'This Is Not A Game'"
-    url: "https://www.forbes.com/sites/brianmazique/2026/12/26/the-group-representing-38000-er-doctors-told-rockstar-this-is-not-a-game-and-wants-violence-out-of-gta-6-hospitals/"
+  - name: "ACEP: Offener Brief an Rockstar Games vom 15. Dezember 2026 (PDF)"
+    url: "https://www.acep.org/siteassets/new-pdfs/gta-vi.pdf"
+  - name: "FOX 13: Emergency physicians urge Rockstar Games to ban hospital violence"
+    url: "https://www.fox13news.com/news/grand-theft-auto-vi-emergency-physicians-urge-rockstar-games-ban-hospital-violence"
+  - name: "Dexerto: 38,000 doctors want Rockstar to ban violence in GTA 6 hospitals"
+    url: "https://dexerto.com/gta/38000-doctors-want-rockstar-to-ban-violence-in-gta-6-hospitals-3439299"
   - name: "LADbible: 38,000 ER doctors demand Rockstar remove hospital violence from GTA 6"
     url: "https://www.ladbible.com/entertainment/gaming/gta-6-rockstar-games-doctors-demand-167532-20261227"
   - name: "IGN via Yahoo: Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6"
@@ -20,20 +24,21 @@ rumor: false
 hype: 2
 ---
 
-Der US-Verband American College of Emergency Physicians (ACEP) hat Rockstar in einem offenen Brief gebeten, Gewalt in Krankenhäusern aus GTA 6 zu entfernen. Der Brief ist laut den Berichten auf den 15. Dezember 2026 datiert und richtet sich an Rockstar-Chef Sam Houser.
+Der US-Verband American College of Emergency Physicians (ACEP) hat Rockstar in einem offenen Brief gebeten, Gewalt in Krankenhäusern aus GTA 6 zu entfernen. Der Brief ist auf den 15. Dezember 2026 datiert, richtet sich an Rockstar-Gründer und -Präsident Sam Houser und ist von ACEP-Präsident Ryan A. Stanton unterzeichnet.
 
 ## Was steht im Brief der Notärzte?
 
-ACEP vertritt nach Angaben von Forbes und LADbible rund 38.000 Notfallmediziner. Der Verband fordert zwei Dinge:
+ACEP schreibt im Namen seiner 38.000 Mitglieder und fordert drei Dinge:
 
 - Missionen und Szenarien sollen verschwinden, die Gewalt in Krankenhäusern oder gegen medizinisches Personal fördern.
-- Krankenhäuser sollen im Spiel geschützte Orte werden, in denen Spieler keine Gewalt ausüben können.
+- Krankenhäuser sollen geschützte Orte werden, in denen Spieler keine Gewalt ausüben können. Solche Sperren gebe es anderswo im Spiel bereits, heißt es im Brief.
+- Rockstar soll die Gewalt gegen medizinisches Personal öffentlich anerkennen und sich für dessen Sicherheit aussprechen.
 
-Laut den Berichten geht es dem Verband ausdrücklich nicht um eine allgemeine Debatte über Gewalt in Videospielen.
+Eine allgemeine Debatte über Gewalt in Videospielen will der Verband ausdrücklich nicht führen. Er bietet Rockstar ein Gespräch an.
 
 ## Welche Mission ist gemeint?
 
-Der Brief nennt keine bestimmte Mission. Medien wie IGN und Polygon bringen ihn laut Zweitberichten mit "Discharge Time" in Verbindung, der Mission, die das erste Kapitel beendet. Das ist eine Einordnung der Medien, keine Aussage des Verbands.
+Der Brief nennt keine Mission, er spricht nur von Gewalt in der Notaufnahme eines Krankenhauses. LADbible, Dexerto und GTABOOM verweisen auf "Discharge Time", die Mission, die das erste Kapitel beendet. Das ist eine Einordnung der Medien, keine Aussage des Verbands. IGN merkt an, dass in der Krankenhaus-Mission am Ende des ersten Akts zwar geschossen wird, du aber kein Krankenhauspersonal erschießen musst.
 
 ## Wie hat Rockstar reagiert?
 
@@ -42,8 +47,8 @@ Bisher gar nicht öffentlich. Fox 13 in Tampa meldete am 23. Dezember, Rockstar 
 ## Was ist unklar?
 
 - Ob Rockstar Missionen oder Regeln im Spiel ändert, ist offen. Es gibt weder eine Ankündigung noch einen Patch dazu.
-- Die Berichte nennen keinen Beleg, dass die Krankenhausszenen in GTA 6 zu echten Übergriffen geführt haben.
-- Zur Begründung verweist der Verband laut Berichten auf eine Umfrage von 2024: 91 Prozent der befragten Notärzte gaben an, sie oder Kollegen seien im Jahr davor bedroht oder angegriffen worden.
+- Der Brief nennt keinen Beleg, dass die Krankenhausszenen in GTA 6 zu echten Übergriffen geführt haben.
+- Zur Begründung verweist der Verband auf eine eigene Umfrage von 2024: 91 Prozent der Notärzte gaben an, sie oder Kollegen seien im Jahr davor bedroht oder angegriffen worden. 71 Prozent sagten, die Gewalt nehme zu.
 
 ## Was das für dich heißt
 

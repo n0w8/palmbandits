@@ -1,15 +1,11 @@
 {
   "hinweis": "Automatisch erzeugt von automation/guide-desk/top-seiten.mjs (lokale Aufgabe palmbandits-newsdesk-lokal, taeglich). Nicht von Hand bearbeiten. Aufrufe = Seitenaufrufe der letzten 30 Tage laut eigenem Zaehler.",
-  "stand": "2026-12-31T20:40:37.034Z",
+  "stand": "2027-01-01T13:22:37.910Z",
   "zeitraumTage": 30,
   "quelle": "Agentic OS /api/analytics, Eintrag palmbandits",
-  "aufrufe30d": 221,
-  "besucher30d": 167,
+  "aufrufe30d": 206,
+  "besucher30d": 162,
   "verlauf": [
-    {
-      "datum": "2026-12-02",
-      "wert": 21
-    },
     {
       "datum": "2026-12-03",
       "wert": 26
@@ -125,23 +121,27 @@
     {
       "datum": "2026-12-31",
       "wert": 4
+    },
+    {
+      "datum": "2027-01-01",
+      "wert": 6
     }
   ],
   "laender": [
     {
       "label": "US",
-      "wert": 76
+      "wert": 73
     },
     {
       "label": "SG",
       "wert": 15
     },
     {
-      "label": "DE",
-      "wert": 13
+      "label": "AT",
+      "wert": 11
     },
     {
-      "label": "AT",
+      "label": "DE",
       "wert": 11
     },
     {
@@ -151,10 +151,6 @@
     {
       "label": "PL",
       "wert": 7
-    },
-    {
-      "label": "IN",
-      "wert": 4
     },
     {
       "label": "PA",
@@ -167,12 +163,16 @@
     {
       "label": "RU",
       "wert": 3
+    },
+    {
+      "label": "GB",
+      "wert": 3
     }
   ],
   "referrer": [
     {
       "label": "palmbandits.com",
-      "wert": 116
+      "wert": 106
     },
     {
       "label": "(direkt)",
@@ -180,19 +180,19 @@
     },
     {
       "label": "google.com",
-      "wert": 32
-    },
-    {
-      "label": "ecosia.org",
-      "wert": 3
-    },
-    {
-      "label": "youtube.com",
-      "wert": 2
+      "wert": 29
     },
     {
       "label": "duckduckgo.com",
       "wert": 2
+    },
+    {
+      "label": "ecosia.org",
+      "wert": 2
+    },
+    {
+      "label": "youtube.com",
+      "wert": 1
     },
     {
       "label": "com.google.android.googlequicksearchbox",
@@ -206,7 +206,7 @@
   "guides": [
     {
       "rang": 1,
-      "aufrufe": 16,
+      "aufrufe": 15,
       "titelEn": "GTA Online Money Guide: Best Ways to Make Money in 2026",
       "titelDe": "GTA Online Geld verdienen: Die besten Methoden 2026",
       "kategorie": "geld",
@@ -221,12 +221,12 @@
       "en": {
         "pfad": "/en/guides/gta-online-make-money/",
         "datei": "src/content/en/guides/gta-online-make-money.md",
-        "aufrufe": 16
+        "aufrufe": 15
       }
     },
     {
       "rang": 2,
-      "aufrufe": 7,
+      "aufrufe": 9,
       "titelEn": "GTA Online Glitches: Ban Risk, Penalties and Appeals",
       "titelDe": "GTA Online Glitches: Ban-Risiko, Strafen und Einspruch",
       "kategorie": "glitches",
@@ -241,12 +241,12 @@
       "en": {
         "pfad": "/en/guides/gta-online-glitches-ban-risk/",
         "datei": "src/content/en/guides/gta-online-glitches-ban-risk.md",
-        "aufrufe": 7
+        "aufrufe": 9
       }
     },
     {
       "rang": 3,
-      "aufrufe": 6,
+      "aufrufe": 5,
       "titelEn": "GTA 6 Vehicles: How Many Cars, Boats and Planes?",
       "titelDe": "GTA 6 Fahrzeuge: Wie viele Autos, Boote und Flugzeuge?",
       "kategorie": "wissen",
@@ -261,12 +261,12 @@
       "en": {
         "pfad": "/en/guides/gta-6-vehicles-cars-boats-planes/",
         "datei": "src/content/en/guides/gta-6-vehicles-cars-boats-planes.md",
-        "aufrufe": 6
+        "aufrufe": 5
       }
     },
     {
       "rang": 4,
-      "aufrufe": 4,
+      "aufrufe": 3,
       "titelEn": "GTA 5 Easter Eggs: Secret Locations, UFOs, Ghost and Bigfoot",
       "titelDe": "GTA 5 Easter Eggs: Geheime Orte, UFOs, Geist und Bigfoot",
       "kategorie": "fundorte",
@@ -281,7 +281,7 @@
       "en": {
         "pfad": "/en/guides/gta-5-secret-locations-easter-eggs/",
         "datei": "src/content/en/guides/gta-5-secret-locations-easter-eggs.md",
-        "aufrufe": 4
+        "aufrufe": 3
       }
     },
     {
@@ -366,21 +366,21 @@
     },
     {
       "rang": 9,
-      "aufrufe": 1,
-      "titelEn": "GTA 6 File Size: How Much Storage You Need on PS5 and Xbox",
-      "titelDe": "GTA 6 Speicherplatz: So viele GB brauchen PS5 und Xbox",
+      "aufrufe": 0,
+      "titelEn": "GTA 6 Strangers and Freaks Missions List: How to Start Each",
+      "titelDe": "GTA 6 Fremde und Freaks: Alle Missionen und Startorte",
       "kategorie": "tipps",
       "spiel": "gta-6",
-      "pubDate": "2026-11-18T16:57:00+01:00",
-      "updatedDate": "2026-12-30T21:30:00+01:00",
+      "pubDate": "2027-01-01T07:01:00+01:00",
+      "updatedDate": "2027-01-01T14:15:00+01:00",
       "de": {
-        "pfad": "/guides/gta-6-speicherplatz-download-groesse/",
-        "datei": "src/content/guides/gta-6-speicherplatz-download-groesse.md",
-        "aufrufe": 1
+        "pfad": "/guides/gta-6-fremde-und-freaks-missionen-liste/",
+        "datei": "src/content/guides/gta-6-fremde-und-freaks-missionen-liste.md",
+        "aufrufe": 0
       },
       "en": {
-        "pfad": "/en/guides/gta-6-file-size-storage-ps5-xbox/",
-        "datei": "src/content/en/guides/gta-6-file-size-storage-ps5-xbox.md",
+        "pfad": "/en/guides/gta-6-strangers-and-freaks-missions-list/",
+        "datei": "src/content/en/guides/gta-6-strangers-and-freaks-missions-list.md",
         "aufrufe": 0
       }
     },
@@ -652,7 +652,7 @@
       "kategorie": "tipps",
       "spiel": "gta-6",
       "pubDate": "2026-12-21T07:02:00+01:00",
-      "updatedDate": null,
+      "updatedDate": "2027-01-01T14:15:00+01:00",
       "de": {
         "pfad": "/guides/gta-6-kleidung-aussehen-aendern-garderobe/",
         "datei": "src/content/guides/gta-6-kleidung-aussehen-aendern-garderobe.md",
@@ -927,6 +927,26 @@
     {
       "rang": 37,
       "aufrufe": 0,
+      "titelEn": "GTA 6 File Size: How Much Storage You Need on PS5 and Xbox",
+      "titelDe": "GTA 6 Speicherplatz: So viele GB brauchen PS5 und Xbox",
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "pubDate": "2026-11-18T16:57:00+01:00",
+      "updatedDate": "2026-12-30T21:30:00+01:00",
+      "de": {
+        "pfad": "/guides/gta-6-speicherplatz-download-groesse/",
+        "datei": "src/content/guides/gta-6-speicherplatz-download-groesse.md",
+        "aufrufe": 0
+      },
+      "en": {
+        "pfad": "/en/guides/gta-6-file-size-storage-ps5-xbox/",
+        "datei": "src/content/en/guides/gta-6-file-size-storage-ps5-xbox.md",
+        "aufrufe": 0
+      }
+    },
+    {
+      "rang": 38,
+      "aufrufe": 0,
       "titelEn": "GTA 6 Tips for Your First Hours: The Gameplay Systems You Should Know",
       "titelDe": "GTA 6 Tipps für die ersten Stunden: Diese Spielsysteme solltest du kennen",
       "kategorie": "tipps",
@@ -945,7 +965,7 @@
       }
     },
     {
-      "rang": 38,
+      "rang": 39,
       "aufrufe": 0,
       "titelEn": "GTA 6 Editions: Standard or Ultimate, What's Inside?",
       "titelDe": "GTA 6 Editionen: Standard oder Ultimate, was steckt drin?",
@@ -965,7 +985,7 @@
       }
     },
     {
-      "rang": 39,
+      "rang": 40,
       "aufrufe": 0,
       "titelEn": "Jason and Lucia: Who the GTA 6 Protagonists Are",
       "titelDe": "Jason und Lucia: Wer die Hauptfiguren von GTA 6 sind",
@@ -985,7 +1005,7 @@
       }
     },
     {
-      "rang": 40,
+      "rang": 41,
       "aufrufe": 0,
       "titelEn": "GTA 6 Map: Leonida and Vice City, Every Region Explained",
       "titelDe": "GTA 6 Map: Leonida und Vice City, alle Regionen im Überblick",
@@ -1005,7 +1025,7 @@
       }
     },
     {
-      "rang": 41,
+      "rang": 42,
       "aufrufe": 0,
       "titelEn": "GTA 6: Everything We Know (Release Date, Story, Map)",
       "titelDe": "GTA 6: Alles, was wir wissen (Release, Story, Map)",
@@ -1025,7 +1045,7 @@
       }
     },
     {
-      "rang": 42,
+      "rang": 43,
       "aufrufe": 0,
       "titelEn": "GTA 6 Launch Checklist: How to Get Ready for Release Day",
       "titelDe": "GTA 6 Launch-Checkliste: So bist du bereit für den Release",
@@ -1048,19 +1068,19 @@
   "seiten": [
     {
       "pfad": "/en/",
-      "aufrufe": 75,
+      "aufrufe": 73,
       "typ": "start",
       "sprache": "en"
     },
     {
       "pfad": "/",
-      "aufrufe": 29,
+      "aufrufe": 27,
       "typ": "start",
       "sprache": "de"
     },
     {
       "pfad": "/en/guides/gta-online-make-money/",
-      "aufrufe": 16,
+      "aufrufe": 15,
       "typ": "guide",
       "sprache": "en"
     },
@@ -1071,27 +1091,9 @@
       "sprache": "en"
     },
     {
-      "pfad": "/en/games/",
-      "aufrufe": 7,
-      "typ": "sonstiges",
-      "sprache": "en"
-    },
-    {
       "pfad": "/en/guides/gta-online-glitches-ban-risk/",
-      "aufrufe": 7,
+      "aufrufe": 9,
       "typ": "guide",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/en/guides/gta-6-vehicles-cars-boats-planes/",
-      "aufrufe": 6,
-      "typ": "guide",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/en/shop/",
-      "aufrufe": 5,
-      "typ": "sonstiges",
       "sprache": "en"
     },
     {
@@ -1101,9 +1103,15 @@
       "sprache": "en"
     },
     {
-      "pfad": "/en/guides/gta-5-secret-locations-easter-eggs/",
-      "aufrufe": 4,
+      "pfad": "/en/guides/gta-6-vehicles-cars-boats-planes/",
+      "aufrufe": 5,
       "typ": "guide",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/games/",
+      "aufrufe": 5,
+      "typ": "sonstiges",
       "sprache": "en"
     },
     {
@@ -1113,15 +1121,21 @@
       "sprache": "en"
     },
     {
-      "pfad": "/en/guides/category/locations/",
-      "aufrufe": 3,
-      "typ": "guide-kategorie",
-      "sprache": "en"
-    },
-    {
       "pfad": "/en/news/2026-12-13-gta-6-money-glitch-patched-stash-bag/",
       "aufrufe": 3,
       "typ": "news",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/guides/gta-5-secret-locations-easter-eggs/",
+      "aufrufe": 3,
+      "typ": "guide",
+      "sprache": "en"
+    },
+    {
+      "pfad": "/en/shop/",
+      "aufrufe": 3,
+      "typ": "sonstiges",
       "sprache": "en"
     },
     {
@@ -1129,12 +1143,6 @@
       "aufrufe": 3,
       "typ": "news",
       "sprache": "en"
-    },
-    {
-      "pfad": "/shop/",
-      "aufrufe": 2,
-      "typ": "sonstiges",
-      "sprache": "de"
     },
     {
       "pfad": "/gta-6-zahlen/",
@@ -1203,25 +1211,13 @@
       "sprache": "en"
     },
     {
-      "pfad": "/en/games/gta-3/",
+      "pfad": "/radio/",
       "aufrufe": 1,
       "typ": "sonstiges",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/guides/gta-6-speicherplatz-download-groesse/",
-      "aufrufe": 1,
-      "typ": "guide",
       "sprache": "de"
     },
     {
-      "pfad": "/en/games/gta-6/",
-      "aufrufe": 1,
-      "typ": "sonstiges",
-      "sprache": "en"
-    },
-    {
-      "pfad": "/radio/",
+      "pfad": "/shop/",
       "aufrufe": 1,
       "typ": "sonstiges",
       "sprache": "de"
@@ -1321,6 +1317,12 @@
       "aufrufe": 1,
       "typ": "guide",
       "sprache": "de"
+    },
+    {
+      "pfad": "/en/guides/",
+      "aufrufe": 1,
+      "typ": "sonstiges",
+      "sprache": "en"
     }
   ]
 }
