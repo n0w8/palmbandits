@@ -1,7 +1,8 @@
 ---
-title: "Beste GTA 6 Controller-Einstellungen: Zielhilfe, Empfindlichkeit"
+title: "GTA 6 Controller-Einstellungen: Zielhilfe, Empfindlichkeit"
 description: "Beste GTA 6 Controller-Einstellungen: Partial oder Lock-On, Ziel- unter Blickempfindlichkeit und kleine Deadzones. Alle Werte der Guides im Vergleich."
 pubDate: 2026-12-20T07:02:00+01:00
+updatedDate: 2027-01-01T21:30:00+01:00
 game: gta-6
 category: tipps
 tags: ["GTA 6 Controller-Einstellungen", "GTA 6 Zielhilfe", "GTA 6 Empfindlichkeit", "GTA 6 Lock-On", "GTA 6 Deadzone", "GTA 6 Aim Assist"]
@@ -9,20 +10,28 @@ difficulty: leicht
 featured: false
 faq:
   - q: "Welche Controller-Einstellungen sind in GTA 6 am besten?"
-    a: "Offizielle Bestwerte gibt es nicht. Die Guides sind sich beim Start einig: Partial oder Lock-On, Zielempfindlichkeit etwas unter der Blickempfindlichkeit, Standard-Kurve und kleine Deadzones. Dexerto nennt Blick 8 und 7, Zielen 5 und Deadzone 2."
+    a: "Ein guter Start: Targeting auf Partial, Aim Assist Strength 4, Blickempfindlichkeit 8, Zielempfindlichkeit 6, Standard-Kurve und beide Deadzones auf 2 bis 3. Ab Werk stehen alle Empfindlichkeiten auf 7, du drehst dich so also schneller und zielst ruhiger."
   - q: "Wo stellt man die Zielhilfe in GTA 6 ein?"
     a: "Öffne Settings, dann Gameplay, dann Combat. Targeting ist dort die erste Option mit Free Aim, Partial und Lock-On. Aim Assist Strength liegt im selben Bereich."
   - q: "Wie schaltet man die Zielhilfe in GTA 6 aus?"
-    a: "Stelle Targeting auf Free Aim und Aim Assist Strength auf 0. Laut Guides solltest du zusätzlich Shooting Assist abschalten, weil Free Aim allein noch auf nahe Gegner einrasten kann."
+    a: "Stell Targeting auf Free Aim und Aim Assist Strength auf 0, dann schalte Shooting Assist und Drive-By Assist aus. Free Aim allein reicht nicht, weil Shooting Assist auf kurze Distanz weiter einrastet."
   - q: "Welcher Targeting-Modus ist in GTA 6 voreingestellt?"
-    a: "Laut Guides wie KeenGamer ist es Partial, mit Aim Assist Strength 4 auf einer Skala von 0 bis 4."
-  - q: "Wie schaltet man Bewegungsunschärfe in GTA 6 aus?"
-    a: "Gehe zu Display, Visual Effects und setze Motion Blur Strength auf 0. Red Bull rät außerdem, Camera Shake auszuschalten. Laut Guides liegt der Standard bei 3 auf einer Skala von 0 bis 10."
+    a: "Partial, mit Aim Assist Strength 4."
+  - q: "Kann man in GTA 6 die Tasten neu belegen?"
+    a: "Einzeln nicht, schreibt Beebom. Du kannst aber das Steuerschema von Default auf Classic stellen. Dann sprintest du wie in GTA 5 mit X oder A."
   - q: "Kann man das Sichtfeld in GTA 6 ändern?"
-    a: "Die Guides, die wir fanden, berichten von keinem Sichtfeld-Regler im Menü. Das ist unbestätigt, bis Rockstar es dokumentiert."
+    a: "Nein. In der vollständigen Optionsliste von PlayDay gibt es keinen Sichtfeld-Regler. Einstellen lässt sich nur die Kamerahöhe: Low, Medium oder High."
 sources:
-  - name: "Dexerto: Best GTA 6 controller settings for PS5 and Xbox"
-    url: "https://www.dexerto.com/wikis/gta-6/best-controller-settings/"
+  - name: "Beebom: Best GTA 6 controller settings"
+    url: "https://beebom.com/gta-6-best-controller-settings/"
+  - name: "games.gg: GTA 6 best controller settings"
+    url: "https://games.gg/grand-theft-auto-vi/guides/gta-6-best-controller-settings/"
+  - name: "KeenGamer: GTA 6 best aim settings"
+    url: "https://www.keengamer.com/articles/guides/gta-6-best-aim-settings-for-better-accuracy-and-combat/"
+  - name: "PlayDay: All in-game options in GTA 6"
+    url: "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+  - name: "AllThings.How: GTA 6 best aim settings"
+    url: "https://allthings.how/gta-6-best-aim-settings/"
   - name: "Game Rant: GTA 6, best aim settings for casual and realistic gameplay"
     url: "https://gamerant.com/gta-6-best-aim-settings-casual-realistic-gameplay/"
   - name: "Red Bull: GTA 6 best settings, the options you should change first on PS5 and Xbox"
@@ -35,74 +44,68 @@ bot: true
 author: "Palm Bandits Redaktion"
 ---
 
-**Die besten GTA-6-Controller-Einstellungen sind ein Startpunkt, kein festes Rezept: Nutze Partial oder Lock-On, halte die Zielempfindlichkeit etwas unter der Blickempfindlichkeit, wähle die Standard-Kurve und setze die Deadzones so niedrig, wie deine Sticks es ohne Drift zulassen.** Rockstar hat keine Empfehlungen veröffentlicht, die Werte unten stammen von Dexerto, Game Rant, Red Bull und KeenGamer.
+**Die besten Controller-Einstellungen in GTA 6 sind für den Anfang Targeting auf Partial, Aim Assist Strength 4, Blickempfindlichkeit 8, Zielempfindlichkeit 6, die Standard-Kurve und beide Deadzones auf 2 bis 3.** Das liegt in der Mitte dessen, was die großen Guides empfehlen. Gegenüber den Werkseinstellungen drehst du dich schneller, zielst ruhiger und verschenkst weniger Stickweg.
 
-**Stand: 20. Dezember 2026.** Die Guides widersprechen sich bei mehreren Zahlen. Wir zeigen die Spanne, statt einen einzigen richtigen Wert vorzutäuschen.
+**Stand: 1. Januar 2027.**
 
 ## Welche Controller-Einstellungen sind in GTA 6 am besten?
 
-Das empfehlen die wichtigsten Guides im Vergleich. Ändere immer nur einen Wert und teste ihn in einem Feuergefecht oder einer Verfolgung, bevor du den nächsten anfasst.
+Die Regler findest du im Pausenmenü unter Settings, Controller. Targeting und Zielhilfe liegen unter Gameplay. Ändere immer nur einen Wert und probier ihn in einem Feuergefecht aus, bevor du den nächsten anfasst.
 
-| Einstellung | Dexerto | Game Rant (locker) | Game Rant (realistisch) | Red Bull |
-| --- | --- | --- | --- | --- |
-| Targeting | im gesehenen Ergebnis nicht genannt | Lock-On | Free Aim | Partial |
-| Aim Assist Strength | nicht genannt | 3 | 0 | zum Start 4 |
-| Lock-On Time | nicht genannt | 5 | unklar | nicht genannt |
-| Zielempfindlichkeit | 5 (beide Achsen) | nicht genannt | nicht genannt | 5 bis 6 |
-| Blickempfindlichkeit | 8 horizontal, 7 vertikal | nicht genannt | nicht genannt | unverändert |
-| Reaktionskurve | Standard | nicht genannt | nicht genannt | nicht genannt |
-| Deadzone | 2 (PS5, beide Sticks) | nicht genannt | nicht genannt | nicht genannt |
+| Einstellung | Standard | Beebom | games.gg | KeenGamer (ausgewogen) | Red Bull |
+| --- | --- | --- | --- | --- | --- |
+| Targeting | Partial | Partial | Partial | Partial | Partial |
+| Aim Assist Strength | 4 | 4 | 4 | 4 | 4 |
+| Blickempfindlichkeit | 7 | 8-9, vertikal 7-8 | 8-9 | 8-9 | 7 oder höher |
+| Zielempfindlichkeit | 7 | 7-8, vertikal 6-7 | 5-7 | 8 | 5-6 |
+| Blickbeschleunigung | 7 | 6-7 | 7 | 7 | - |
+| Zielbeschleunigung | 7 | 5-6 | 7 | 7 | - |
+| Reaktionskurve | Standard | Linear oder Precision | Standard | Precision | Standard |
+| Deadzone, beide Sticks | 4 auf PS5, 5 auf Xbox | 2-3 | 2-3 | - | so niedrig wie ohne Drift möglich |
 
-Beebom geht mit Lock-On Time 0 und Aim Assist Strength 1 einen anderen Weg, andere Guides nehmen eine höhere Zielempfindlichkeit. Deshalb sind alle Zahlen nur Startwerte.
+Empfindlichkeit und Beschleunigung reichen von 0 bis 14, die Deadzones von 0 bis 10.
+
+Wer es direkter mag, findet im separaten Ziel-Guide von Beebom ein schärferes Setup: Blick 10, Zielen 7, Zielbeschleunigung 14, Linear-Kurve und Deadzones auf 1. Mit 14 ist die Zielbeschleunigung laut Beebom praktisch abgeschaltet.
 
 ## Wo stellt man Zielhilfe und Targeting ein?
 
 Öffne das Pausenmenü, dann Settings, Gameplay und Combat. Targeting ist die erste Option. Du kannst wählen:
 
 1. **Free Aim:** kein Einrasten, du zielst von Hand.
-2. **Partial:** ein sanfter Zug zu nahen Zielen ohne festes Einrasten. Laut Guides ist das der Standard.
-3. **Lock-On:** Wer die Zieltaste hält (L2 auf der PS5, LT auf der Xbox), rastet auf das nächste Ziel ein.
+2. **Partial:** der Standard. Das Fadenkreuz wird in der Nähe von Gegnern langsamer, rastet aber nicht ein.
+3. **Lock-On:** Hältst du die Zieltaste (L2 auf der PS5, LT auf der Xbox), rastest du auf ein Ziel nahe am Fadenkreuz ein.
 
-Wählst du Lock-On, erscheinen zwei weitere Zeilen: **Lock-On Time** und **Lock-On Target Switch**. Mit dem Switch springst du per Schnipsen am rechten Stick zwischen nahen Gegnern, solange du eingerastet bist.
+Wählst du Lock-On, erscheinen zwei weitere Zeilen: **Lock-On Time** (Standard 4) und **Lock-On Target Switch** (ab Werk aus). Mit dem Switch springst du per Schnipsen am rechten Stick zwischen nahen Gegnern, solange du eingerastet bist. Für entspanntes Spielen empfiehlt Game Rant Lock-On mit Lock-On Time 5 und eingeschaltetem Switch. Die drei Modi erklärt unser [Guide zur Zielhilfe](/guides/gta-6-zielhilfe-lock-on-zielmodus-erklaert/) genauer.
 
 ## Was macht Aim Assist Strength?
 
-Der Regler reicht von 0 bis 4, und Guides wie KeenGamer und Red Bull nennen 4 als Standard. Game Rant merkt an, dass die Stärke im Lock-On-Modus weniger zählt, weil das Einrasten dein Ziel ohnehin hält.
+Der Regler bremst dein Fadenkreuz in der Nähe eines Ziels und steht ab Werk auf 4. PlayDay und KeenGamer nennen eine Skala von 0 bis 4, damit wäre das schon das Maximum. Laut Beebom und games.gg geht sie bis 5. Im Lock-On-Modus spielt der Wert laut Game Rant kaum eine Rolle, weil die Erfassung dem Ziel ohnehin folgt.
 
-Shooting Assist, Drive-By Assist und Quick Draw sind laut Berichten standardmäßig an. Game Rant rät für lockeres Spielen, sie anzulassen.
+Shooting Assist, Drive-By Assist und Quick Draw sind standardmäßig an.
 
 ### Wie schaltet man die Zielhilfe komplett aus?
 
-Wähle Free Aim und setze Aim Assist Strength auf 0. KeenGamer beschreibt Free Aim als Weg, die Hilfe abzuschalten, ein anderer Guide warnt aber, dass Free Aim allein nicht jede Hilfe entfernt. Sein Rat: zusätzlich Shooting Assist und Drive-By Assist ausschalten. Den zweiten Punkt konnten wir nur in einem Guide bestätigen, prüfe also nach der Änderung, wie sich deine Schüsse verhalten.
+Wähle Free Aim, setz Aim Assist Strength auf 0 und schalte Shooting Assist und Drive-By Assist aus. Die letzten beiden vergisst man leicht: Laut Beebom bleiben beide bei Free Aim aktiv, Game Rant und KeenGamer schreiben dasselbe über Shooting Assist. Quick Draw kann anbleiben, es zieht nur deine letzte Waffe schneller.
 
 ## Welche Empfindlichkeit und Deadzone passen?
 
-Red Bulls Tipp ist einfach: Senke die Zielempfindlichkeit auf 5 oder 6 und lass die Blickempfindlichkeit, wie sie ist. Du drehst dich weiter schnell, kleine Korrekturen beim Zielen werden aber präziser. Dexerto folgt derselben Idee mit Blick 8 und 7, Zielen 5 auf beiden Achsen, Zielbeschleunigung 4 und Standard-Kurve.
+Bleib beim Zielen ein bis zwei Stufen unter dem Blick. Du drehst dich weiter schnell, kleine Korrekturen werden aber präziser. Schießt du über das Ziel hinaus, senk die Zielempfindlichkeit. Kommt das Fadenkreuz nicht hinterher, erhöh sie. Erst danach lohnt sich der Griff zu Beschleunigung und Reaktionskurve.
 
-Bei Deadzones nennen Guides Werte von 1 bis 3 und unterschiedliche Standards (in einem Fall 4 auf der PS5 und 5 auf der Xbox). Starte niedrig. Driftet die Kamera oder deine Figur bei losgelassenem Stick, erhöhe den Wert um eine Stufe.
+Bei der Kurve passt Standard für die meisten. Linear gibt deine Stickbewegung am direktesten weiter, Precision erlaubt feinere Kontrolle rund um die Mitte, Aggressive reagiert stärker auf kleine Bewegungen.
+
+Die Deadzones stellst du für beide Sticks auf 2 und lässt los. Bewegt sich die Kamera von allein, erhöh den Wert um 1, bis sie stillsteht. Von 0 rät Beebom ab, weil ältere Controller driften können.
 
 ## Welche weiteren Einstellungen lohnen sich?
 
-- **Bewegungsunschärfe:** Display, Visual Effects, Motion Blur Strength. Laut Guides liegt der Standard bei 3 auf einer Skala von 0 bis 10. Red Bull empfiehlt 0 für das schärfste Bild. Wirkt es bei dir ruckelig, probiere 1.
-- **Camera Shake:** ein eigener Schalter. Red Bull und die meisten Guides raten zu aus.
-- **Camera Bob:** laut Guides standardmäßig 10, empfohlen werden 3 bis 5, bei Übelkeit 0.
-- **Steuerschema:** Dexerto empfiehlt auf beiden Konsolen Default.
+- **Lauftempo:** Stell Movement Speed unter Gameplay, Movement von Walk auf Jog, dann schlendert deine Figur nicht mehr überall hin.
+- **Steuerschema:** Bei Default sprintest du mit L3. Classic legt Sprinten auf X oder A, Springen auf Quadrat oder X und Ducken auf L3. Probier es aus, wenn du von GTA 5 kommst.
+- **Adaptive Trigger (PS5):** Schalte Adaptive Triggers Resistance und Vibration aus, wenn L2 und R2 im Gefecht leichter und schneller reagieren sollen.
+- **Angeln:** Stell Fishing unter Gameplay, Accessibility von Rotate auf Hold. Das erspart deinen Sticks das ständige Kreisen.
+- **Camera Shake:** ausschalten, ab Werk ist es an.
+- **Camera Bob:** Standard ist 10. Red Bull empfiehlt 3 bis 5, der Ziel-Guide von Beebom 0.
+- **Bewegungsunschärfe:** Display, Visual Effects, Motion Blur Strength. Standard ist 3, mit 0 bleibt das Bild bei schnellen Drehungen am schärfsten.
 
-In unserem [Guide zu Grafik und Bildrate von GTA 6](/guides/gta-6-grafik-fps-ps5-pro-xbox/) stand, dass das Abschalten der Bewegungsunschärfe nicht bestätigt war. Die neueren Guides oben zeigen einen Motion-Blur-Regler, prüfe also dein eigenes Menü.
-
-## Tipps und typische Fehler
-
-- Übernimm Werte anderer nicht blind. Stick-Drift und Handgröße ändern, was sich gut anfühlt.
-- Ändere nicht fünf Regler auf einmal, sonst weißt du nicht, was geholfen hat.
-- Spielst du mit Lock-On, nimm dir eine Minute für Lock-On Time. Guides nutzen Werte von 0 bis 5.
-- Schau nach ein paar Stunden noch einmal auf die Einstellungen. Viele wollen weniger Hilfe, sobald sich das Schießen vertraut anfühlt.
-
-## Was noch unklar ist
-
-- Ob Free Aim die Hilfe ganz abschaltet oder erst Shooting Assist den Rest erledigt. Die Quellen widersprechen sich.
-- Die genauen Standardwerte für Deadzone und Zielbeschleunigung. Die Guides nennen verschiedene Zahlen.
-- Ob es eine Sichtfeld-Option gibt. Die gefundenen Guides berichten von keiner, Rockstar hat sich nicht geäußert.
-- Menünamen für DualSense-Optionen wie adaptive Trigger. Wir fanden sie nur auf Fan-Seiten und lassen sie deshalb weg.
+HDR, Minikarte und Untertitel behandelt unser Guide zu den [besten GTA 6 Einstellungen für PS5 und Xbox](/guides/gta-6-beste-einstellungen-ps5-xbox/).
 
 ## Weiterlesen
 
