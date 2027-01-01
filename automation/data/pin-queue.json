@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:52:22.303Z",
+  "updated": "2027-01-01T13:33:34.379Z",
   "pins": [
     {
       "id": "news-2026-12-30-gta-online-wochenupdate-30-12-neujahrswoche",
@@ -385,6 +385,102 @@
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
+      "id": "guide-gta-6-fremde-und-freaks-missionen-liste",
+      "type": "guide",
+      "board": "tipps",
+      "title": "GTA 6 Fremde und Freaks: Alle Missionen und Startorte",
+      "description": "Alle GTA 6 Fremde-und-Freaks-Questreihen: wo jede startet, ab welchem Kapitel, welche 8 für die Trophäe zählen, was sie zahlen und was du verpassen kannst. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
+      "link": "https://palmbandits.com/guides/gta-6-fremde-und-freaks-missionen-liste/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-fremde-und-freaks-missionen-liste",
+      "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 Fremde und Freaks\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
+      "design": {
+        "type": "guide",
+        "headline": "GTA 6 Fremde und Freaks",
+        "text": "Alle GTA 6 Fremde-und-Freaks-Questreihen: wo jede startet, ab welchem Kapitel, welche 8 für die Trophäe zählen, was sie zahlen und was du verpassen kannst.",
+        "bullets": [
+          "Welche Fremde und Freaks zählen für die Trophäe?",
+          "Wie startest du jede Questreihe?",
+          "Was kannst du verpassen?",
+          "Tipps für die Reihen",
+          "Was noch unklar ist"
+        ],
+        "gameName": "GTA 6",
+        "difficulty": "Leicht",
+        "cta": "Ganzen Guide lesen »",
+        "domain": "palmbandits.com",
+        "stars": 4
+      },
+      "imagePath": "automation/pinterest/out/guide-gta-6-fremde-und-freaks-missionen-liste.png",
+      "createdAt": "2027-01-01T13:33:34.379Z"
+    },
+    {
+      "id": "fact-ctw-nintendo-ds",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA Fakt: GTA auf dem Nintendo DS",
+      "description": "Chinatown Wars erschien im März 2009 zuerst für den Nintendo DS. Held Huang Lee will das gestohlene Familienschwert Yu Jian zurückholen. Quelle: Wikipedia (en): Grand Theft Auto: Chinatown Wars. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-ctw-nintendo-ds",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"GTA auf dem Nintendo DS\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "GTA auf dem Nintendo DS",
+        "text": "Chinatown Wars erschien im März 2009 zuerst für den Nintendo DS. Held Huang Lee will das gestohlene Familienschwert Yu Jian zurückholen.",
+        "source": "Wikipedia (en): Grand Theft Auto: Chinatown Wars",
+        "gameName": "GTA",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-ctw-nintendo-ds.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
+      "id": "tips-gta-6-fremde-und-freaks-missionen-liste",
+      "type": "tips",
+      "board": "tipps",
+      "title": "GTA 6 Fremde und Freaks: 6 Tipps auf einen Blick",
+      "description": "6 Tipps für GTA 6 kompakt zusammengefasst: Welche Fremde und Freaks zählen für die Trophäe?, Wie startest du jede Questreihe?, Was kannst du verpassen? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
+      "link": "https://palmbandits.com/guides/gta-6-fremde-und-freaks-missionen-liste/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-fremde-und-freaks-missionen-liste",
+      "altText": "Liste mit 6 Tipps für GTA 6: Welche Fremde und Freaks zählen für die Trophäe?, Wie startest du jede Questreihe?, Was kannst du verpassen?, Tipps für die Reihen, Was noch unklar ist, Weiterlesen.",
+      "design": {
+        "type": "tips",
+        "headline": "GTA 6 Fremde und Freaks",
+        "bullets": [
+          "Welche Fremde und Freaks zählen für die Trophäe?",
+          "Wie startest du jede Questreihe?",
+          "Was kannst du verpassen?",
+          "Tipps für die Reihen",
+          "Was noch unklar ist",
+          "Weiterlesen"
+        ],
+        "count": 6,
+        "word": "TIPPS",
+        "gameName": "GTA 6",
+        "cta": "Alle Details im Guide »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/tips-gta-6-fremde-und-freaks-missionen-liste.png",
+      "createdAt": "2027-01-01T13:33:34.379Z"
+    },
+    {
+      "id": "fact-gta3-callahan-bridge",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA 3 Fakt: Diese Brücke ist eine Dirty-Harry-Hommage",
+      "description": "Die Callahan Bridge in Liberty City hieß während der Entwicklung noch West Port Bridge. Ihren finalen Namen bekam sie nach Clint Eastwoods Figur aus den Dirty-Harry-Filmen. Quelle: GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 6). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta3 #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-3/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta3-callahan-bridge",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 3: \"Diese Brücke ist eine Dirty-Harry-Hommage\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "Diese Brücke ist eine Dirty-Harry-Hommage",
+        "text": "Die Callahan Bridge in Liberty City hieß während der Entwicklung noch West Port Bridge. Ihren finalen Namen bekam sie nach Clint Eastwoods Figur aus den Dirty-Harry-Filmen.",
+        "source": "GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 6)",
+        "gameName": "GTA 3",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-gta3-callahan-bridge.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
       "id": "guide-gta-6-bigfoot-skunk-ape-fundort-kirk-quest",
       "type": "guide",
       "board": "guides",
@@ -413,23 +509,23 @@
       "createdAt": "2026-12-31T20:29:42.085Z"
     },
     {
-      "id": "fact-ctw-nintendo-ds",
+      "id": "fact-gta4-fotos-new-york",
       "type": "fact",
       "board": "fakten",
-      "title": "GTA Fakt: GTA auf dem Nintendo DS",
-      "description": "Chinatown Wars erschien im März 2009 zuerst für den Nintendo DS. Held Huang Lee will das gestohlene Familienschwert Yu Jian zurückholen. Quelle: Wikipedia (en): Grand Theft Auto: Chinatown Wars. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-ctw-nintendo-ds",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"GTA auf dem Nintendo DS\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "title": "GTA 4 Fakt: Über 100.000 Fotos von New York",
+      "description": "Für das Liberty City von GTA IV machte das Team laut Produzent Leslie Benzies über 100.000 Fotos in New York. Das Budget lag laut Benzies bei über 100 Millionen US-Dollar. Quelle: Wikipedia (en): Grand Theft Auto IV. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta4 #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-4/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta4-fotos-new-york",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 4: \"Über 100.000 Fotos von New York\" in großer Schrift, darunter der Fakt und die Quelle.",
       "design": {
         "type": "fact",
-        "headline": "GTA auf dem Nintendo DS",
-        "text": "Chinatown Wars erschien im März 2009 zuerst für den Nintendo DS. Held Huang Lee will das gestohlene Familienschwert Yu Jian zurückholen.",
-        "source": "Wikipedia (en): Grand Theft Auto: Chinatown Wars",
-        "gameName": "GTA",
+        "headline": "Über 100.000 Fotos von New York",
+        "text": "Für das Liberty City von GTA IV machte das Team laut Produzent Leslie Benzies über 100.000 Fotos in New York. Das Budget lag laut Benzies bei über 100 Millionen US-Dollar.",
+        "source": "Wikipedia (en): Grand Theft Auto IV",
+        "gameName": "GTA 4",
         "cta": "Mehr GTA-Wissen »",
         "domain": "palmbandits.com"
       },
-      "imagePath": "automation/pinterest/out/fact-ctw-nintendo-ds.png",
+      "imagePath": "automation/pinterest/out/fact-gta4-fotos-new-york.png",
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
@@ -459,102 +555,6 @@
       },
       "imagePath": "automation/pinterest/out/tips-gta-6-bigfoot-skunk-ape-fundort-kirk-quest.png",
       "createdAt": "2026-12-31T20:29:42.085Z"
-    },
-    {
-      "id": "fact-gta3-callahan-bridge",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA 3 Fakt: Diese Brücke ist eine Dirty-Harry-Hommage",
-      "description": "Die Callahan Bridge in Liberty City hieß während der Entwicklung noch West Port Bridge. Ihren finalen Namen bekam sie nach Clint Eastwoods Figur aus den Dirty-Harry-Filmen. Quelle: GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 6). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta3 #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-3/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta3-callahan-bridge",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 3: \"Diese Brücke ist eine Dirty-Harry-Hommage\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "Diese Brücke ist eine Dirty-Harry-Hommage",
-        "text": "Die Callahan Bridge in Liberty City hieß während der Entwicklung noch West Port Bridge. Ihren finalen Namen bekam sie nach Clint Eastwoods Figur aus den Dirty-Harry-Filmen.",
-        "source": "GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 6)",
-        "gameName": "GTA 3",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-gta3-callahan-bridge.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "guide-gta-6-safe-codes-fest-oder-zufaellig",
-      "type": "guide",
-      "board": "guides",
-      "title": "GTA 6 Safe Codes: Feste Codes und Zufalls-Tresore erklärt",
-      "description": "GTA 6 Safe Codes: 17 Kombinationen für Gang-Verstecke, dazu versteckte Safes und Missions-Safes, und wie du an die Zufallscodes in Läden und Banken kommst. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
-      "link": "https://palmbandits.com/guides/gta-6-safe-codes-fest-oder-zufaellig/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-safe-codes-fest-oder-zufaellig",
-      "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 Safe Codes\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
-      "design": {
-        "type": "guide",
-        "headline": "GTA 6 Safe Codes",
-        "text": "GTA 6 Safe Codes: 17 Kombinationen für Gang-Verstecke, dazu versteckte Safes und Missions-Safes, und wie du an die Zufallscodes in Läden und Banken kommst.",
-        "bullets": [
-          "Safe Codes für Gang-Verstecke",
-          "Codes für versteckte Safes",
-          "Codes für Story und Aufträge",
-          "Welche Tresore nutzen zufällige Codes?",
-          "Wie findest du einen zufälligen Tresorcode?"
-        ],
-        "gameName": "GTA 6",
-        "difficulty": "Leicht",
-        "cta": "Ganzen Guide lesen »",
-        "domain": "palmbandits.com",
-        "stars": 4
-      },
-      "imagePath": "automation/pinterest/out/guide-gta-6-safe-codes-fest-oder-zufaellig.png",
-      "createdAt": "2026-12-31T12:59:19.632Z"
-    },
-    {
-      "id": "fact-gta4-fotos-new-york",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA 4 Fakt: Über 100.000 Fotos von New York",
-      "description": "Für das Liberty City von GTA IV machte das Team laut Produzent Leslie Benzies über 100.000 Fotos in New York. Das Budget lag laut Benzies bei über 100 Millionen US-Dollar. Quelle: Wikipedia (en): Grand Theft Auto IV. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta4 #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-4/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta4-fotos-new-york",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 4: \"Über 100.000 Fotos von New York\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "Über 100.000 Fotos von New York",
-        "text": "Für das Liberty City von GTA IV machte das Team laut Produzent Leslie Benzies über 100.000 Fotos in New York. Das Budget lag laut Benzies bei über 100 Millionen US-Dollar.",
-        "source": "Wikipedia (en): Grand Theft Auto IV",
-        "gameName": "GTA 4",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-gta4-fotos-new-york.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "tips-gta-6-safe-codes-fest-oder-zufaellig",
-      "type": "tips",
-      "board": "tipps",
-      "title": "GTA 6 Safe Codes: 6 versteckte Orte auf einen Blick",
-      "description": "6 versteckte Orte für GTA 6 kompakt zusammengefasst: Safe Codes für Gang-Verstecke, Codes für versteckte Safes, Codes für Story und Aufträge und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
-      "link": "https://palmbandits.com/guides/gta-6-safe-codes-fest-oder-zufaellig/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-safe-codes-fest-oder-zufaellig",
-      "altText": "Liste mit 6 versteckte Orte für GTA 6: Safe Codes für Gang-Verstecke, Codes für versteckte Safes, Codes für Story und Aufträge, Welche Tresore nutzen zufällige Codes?, Wie findest du einen zufälligen Tresorcode?, Warum funktioniert ein Safe Code nicht?.",
-      "design": {
-        "type": "tips",
-        "headline": "GTA 6 Safe Codes",
-        "bullets": [
-          "Safe Codes für Gang-Verstecke",
-          "Codes für versteckte Safes",
-          "Codes für Story und Aufträge",
-          "Welche Tresore nutzen zufällige Codes?",
-          "Wie findest du einen zufälligen Tresorcode?",
-          "Warum funktioniert ein Safe Code nicht?"
-        ],
-        "count": 6,
-        "word": "ORTE",
-        "gameName": "GTA 6",
-        "cta": "Alle Details im Guide »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/tips-gta-6-safe-codes-fest-oder-zufaellig.png",
-      "createdAt": "2026-12-31T12:59:19.632Z"
     },
     {
       "id": "fact-gta5-drei-helden",
@@ -613,6 +613,102 @@
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
+      "id": "guide-gta-6-safe-codes-fest-oder-zufaellig",
+      "type": "guide",
+      "board": "guides",
+      "title": "GTA 6 Safe Codes: Feste Codes und Zufalls-Tresore erklärt",
+      "description": "GTA 6 Safe Codes: 17 Kombinationen für Gang-Verstecke, dazu versteckte Safes und Missions-Safes, und wie du an die Zufallscodes in Läden und Banken kommst. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
+      "link": "https://palmbandits.com/guides/gta-6-safe-codes-fest-oder-zufaellig/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-safe-codes-fest-oder-zufaellig",
+      "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 Safe Codes\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
+      "design": {
+        "type": "guide",
+        "headline": "GTA 6 Safe Codes",
+        "text": "GTA 6 Safe Codes: 17 Kombinationen für Gang-Verstecke, dazu versteckte Safes und Missions-Safes, und wie du an die Zufallscodes in Läden und Banken kommst.",
+        "bullets": [
+          "Safe Codes für Gang-Verstecke",
+          "Codes für versteckte Safes",
+          "Codes für Story und Aufträge",
+          "Welche Tresore nutzen zufällige Codes?",
+          "Wie findest du einen zufälligen Tresorcode?"
+        ],
+        "gameName": "GTA 6",
+        "difficulty": "Leicht",
+        "cta": "Ganzen Guide lesen »",
+        "domain": "palmbandits.com",
+        "stars": 4
+      },
+      "imagePath": "automation/pinterest/out/guide-gta-6-safe-codes-fest-oder-zufaellig.png",
+      "createdAt": "2026-12-31T12:59:19.632Z"
+    },
+    {
+      "id": "fact-online-cayo-perico",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA Online Fakt: Das größte Online-Update seiner Zeit",
+      "description": "Der Cayo Perico Heist erschien am 15. Dezember 2020 und war laut Wikipedia das bis dahin größte Inhalts-Update für GTA Online. Quelle: Wikipedia (en): Grand Theft Auto Online. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gtaonline #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-online/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-online-cayo-perico",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA Online: \"Das größte Online-Update seiner Zeit\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "Das größte Online-Update seiner Zeit",
+        "text": "Der Cayo Perico Heist erschien am 15. Dezember 2020 und war laut Wikipedia das bis dahin größte Inhalts-Update für GTA Online.",
+        "source": "Wikipedia (en): Grand Theft Auto Online",
+        "gameName": "GTA Online",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-online-cayo-perico.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
+      "id": "tips-gta-6-safe-codes-fest-oder-zufaellig",
+      "type": "tips",
+      "board": "tipps",
+      "title": "GTA 6 Safe Codes: 6 versteckte Orte auf einen Blick",
+      "description": "6 versteckte Orte für GTA 6 kompakt zusammengefasst: Safe Codes für Gang-Verstecke, Codes für versteckte Safes, Codes für Story und Aufträge und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
+      "link": "https://palmbandits.com/guides/gta-6-safe-codes-fest-oder-zufaellig/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-safe-codes-fest-oder-zufaellig",
+      "altText": "Liste mit 6 versteckte Orte für GTA 6: Safe Codes für Gang-Verstecke, Codes für versteckte Safes, Codes für Story und Aufträge, Welche Tresore nutzen zufällige Codes?, Wie findest du einen zufälligen Tresorcode?, Warum funktioniert ein Safe Code nicht?.",
+      "design": {
+        "type": "tips",
+        "headline": "GTA 6 Safe Codes",
+        "bullets": [
+          "Safe Codes für Gang-Verstecke",
+          "Codes für versteckte Safes",
+          "Codes für Story und Aufträge",
+          "Welche Tresore nutzen zufällige Codes?",
+          "Wie findest du einen zufälligen Tresorcode?",
+          "Warum funktioniert ein Safe Code nicht?"
+        ],
+        "count": 6,
+        "word": "ORTE",
+        "gameName": "GTA 6",
+        "cta": "Alle Details im Guide »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/tips-gta-6-safe-codes-fest-oder-zufaellig.png",
+      "createdAt": "2026-12-31T12:59:19.632Z"
+    },
+    {
+      "id": "fact-sa-cj-fitness",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA San Andreas Fakt: Burger oder Hantelbank? CJ zeigt es",
+      "description": "In San Andreas verändert sich CJs Körper: Viel Fast Food macht ihn dick, das Fitnessstudio muskulös. Auch Fahren, Schwimmen und Schießen lassen sich trainieren. Quelle: GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 7). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gtasanandreas #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-san-andreas/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-sa-cj-fitness",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA San Andreas: \"Burger oder Hantelbank? CJ zeigt es\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "Burger oder Hantelbank? CJ zeigt es",
+        "text": "In San Andreas verändert sich CJs Körper: Viel Fast Food macht ihn dick, das Fitnessstudio muskulös. Auch Fahren, Schwimmen und Schießen lassen sich trainieren.",
+        "source": "GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 7)",
+        "gameName": "GTA San Andreas",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-sa-cj-fitness.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
       "id": "guide-gta-6-key-cloner-bekommen-keyless-autos",
       "type": "guide",
       "board": "tipps",
@@ -641,23 +737,23 @@
       "createdAt": "2026-12-30T20:11:32.685Z"
     },
     {
-      "id": "fact-online-cayo-perico",
+      "id": "fact-vc-ray-liotta",
       "type": "fact",
       "board": "fakten",
-      "title": "GTA Online Fakt: Das größte Online-Update seiner Zeit",
-      "description": "Der Cayo Perico Heist erschien am 15. Dezember 2020 und war laut Wikipedia das bis dahin größte Inhalts-Update für GTA Online. Quelle: Wikipedia (en): Grand Theft Auto Online. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gtaonline #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-online/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-online-cayo-perico",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA Online: \"Das größte Online-Update seiner Zeit\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "title": "GTA Vice City Fakt: Der erste GTA-Held mit eigener Stimme",
+      "description": "Tommy Vercetti aus Vice City (2002) war der erste sprechende Protagonist der Reihe. Seine Stimme lieh ihm Hollywood-Schauspieler Ray Liotta. Quelle: Wikipedia (en): Grand Theft Auto (series). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gtavicecity #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-vice-city/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-vc-ray-liotta",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA Vice City: \"Der erste GTA-Held mit eigener Stimme\" in großer Schrift, darunter der Fakt und die Quelle.",
       "design": {
         "type": "fact",
-        "headline": "Das größte Online-Update seiner Zeit",
-        "text": "Der Cayo Perico Heist erschien am 15. Dezember 2020 und war laut Wikipedia das bis dahin größte Inhalts-Update für GTA Online.",
-        "source": "Wikipedia (en): Grand Theft Auto Online",
-        "gameName": "GTA Online",
+        "headline": "Der erste GTA-Held mit eigener Stimme",
+        "text": "Tommy Vercetti aus Vice City (2002) war der erste sprechende Protagonist der Reihe. Seine Stimme lieh ihm Hollywood-Schauspieler Ray Liotta.",
+        "source": "Wikipedia (en): Grand Theft Auto (series)",
+        "gameName": "GTA Vice City",
         "cta": "Mehr GTA-Wissen »",
         "domain": "palmbandits.com"
       },
-      "imagePath": "automation/pinterest/out/fact-online-cayo-perico.png",
+      "imagePath": "automation/pinterest/out/fact-vc-ray-liotta.png",
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
@@ -687,102 +783,6 @@
       },
       "imagePath": "automation/pinterest/out/tips-gta-6-key-cloner-bekommen-keyless-autos.png",
       "createdAt": "2026-12-30T20:11:32.685Z"
-    },
-    {
-      "id": "fact-sa-cj-fitness",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA San Andreas Fakt: Burger oder Hantelbank? CJ zeigt es",
-      "description": "In San Andreas verändert sich CJs Körper: Viel Fast Food macht ihn dick, das Fitnessstudio muskulös. Auch Fahren, Schwimmen und Schießen lassen sich trainieren. Quelle: GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 7). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gtasanandreas #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-san-andreas/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-sa-cj-fitness",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA San Andreas: \"Burger oder Hantelbank? CJ zeigt es\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "Burger oder Hantelbank? CJ zeigt es",
-        "text": "In San Andreas verändert sich CJs Körper: Viel Fast Food macht ihn dick, das Fitnessstudio muskulös. Auch Fahren, Schwimmen und Schießen lassen sich trainieren.",
-        "source": "GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 7)",
-        "gameName": "GTA San Andreas",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-sa-cj-fitness.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "guide-gta-6-laeden-ausrauben-tresor-kameras-flucht",
-      "type": "guide",
-      "board": "guides",
-      "title": "GTA 6 Läden ausrauben: Tresor, Kameras, Hehler und Flucht",
-      "description": "GTA 6 Läden ausrauben: Kasse, Tresorcode, Alarm und Kameras, Beute je Ladentyp, Freischaltung der Juweliere, die besten Hehler und deine Flucht. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtageld",
-      "link": "https://palmbandits.com/guides/gta-6-laeden-ausrauben-tresor-kameras-flucht/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-laeden-ausrauben-tresor-kameras-flucht",
-      "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 Läden ausrauben\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
-      "design": {
-        "type": "guide",
-        "headline": "GTA 6 Läden ausrauben",
-        "text": "GTA 6 Läden ausrauben: Kasse, Tresorcode, Alarm und Kameras, Beute je Ladentyp, Freischaltung der Juweliere, die besten Hehler und deine Flucht.",
-        "bullets": [
-          "Was kannst du in GTA 6 ausrauben und was bringt es?",
-          "Wie raubst du einen Laden Schritt für Schritt aus?",
-          "Wo findest du den Tresorcode?",
-          "Wie funktionieren Alarm und Kameras?",
-          "Wie funktionieren Juweliere und die Snap Gun?"
-        ],
-        "gameName": "GTA 6",
-        "difficulty": "Mittel",
-        "cta": "Ganzen Guide lesen »",
-        "domain": "palmbandits.com",
-        "stars": 4
-      },
-      "imagePath": "automation/pinterest/out/guide-gta-6-laeden-ausrauben-tresor-kameras-flucht.png",
-      "createdAt": "2026-12-30T12:45:11.437Z"
-    },
-    {
-      "id": "fact-vc-ray-liotta",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA Vice City Fakt: Der erste GTA-Held mit eigener Stimme",
-      "description": "Tommy Vercetti aus Vice City (2002) war der erste sprechende Protagonist der Reihe. Seine Stimme lieh ihm Hollywood-Schauspieler Ray Liotta. Quelle: Wikipedia (en): Grand Theft Auto (series). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gtavicecity #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-vice-city/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-vc-ray-liotta",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA Vice City: \"Der erste GTA-Held mit eigener Stimme\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "Der erste GTA-Held mit eigener Stimme",
-        "text": "Tommy Vercetti aus Vice City (2002) war der erste sprechende Protagonist der Reihe. Seine Stimme lieh ihm Hollywood-Schauspieler Ray Liotta.",
-        "source": "Wikipedia (en): Grand Theft Auto (series)",
-        "gameName": "GTA Vice City",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-vc-ray-liotta.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "tips-gta-6-laeden-ausrauben-tresor-kameras-flucht",
-      "type": "tips",
-      "board": "tipps",
-      "title": "GTA 6 Läden ausrauben: 6 Geld-Tipps auf einen Blick",
-      "description": "6 Geld-Tipps für GTA 6 kompakt zusammengefasst: Was kannst du in GTA 6 ausrauben und was bringt es?, Wie raubst du einen Laden Schritt für Schritt aus?, Wo findest du den Tresorcode? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
-      "link": "https://palmbandits.com/guides/gta-6-laeden-ausrauben-tresor-kameras-flucht/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-laeden-ausrauben-tresor-kameras-flucht",
-      "altText": "Liste mit 6 Geld-Tipps für GTA 6: Was kannst du in GTA 6 ausrauben und was bringt es?, Wie raubst du einen Laden Schritt für Schritt aus?, Wo findest du den Tresorcode?, Wie funktionieren Alarm und Kameras?, Wie funktionieren Juweliere und die Snap Gun?, Wie entkommst du und machst Geld daraus?.",
-      "design": {
-        "type": "tips",
-        "headline": "GTA 6 Läden ausrauben",
-        "bullets": [
-          "Was kannst du in GTA 6 ausrauben und was bringt es?",
-          "Wie raubst du einen Laden Schritt für Schritt aus?",
-          "Wo findest du den Tresorcode?",
-          "Wie funktionieren Alarm und Kameras?",
-          "Wie funktionieren Juweliere und die Snap Gun?",
-          "Wie entkommst du und machst Geld daraus?"
-        ],
-        "count": 6,
-        "word": "GELD-TIPPS",
-        "gameName": "GTA 6",
-        "cta": "Alle Details im Guide »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/tips-gta-6-laeden-ausrauben-tresor-kameras-flucht.png",
-      "createdAt": "2026-12-30T12:45:11.437Z"
     },
     {
       "id": "fact-ctw-polizei-schrotten",
@@ -841,6 +841,102 @@
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
+      "id": "guide-gta-6-laeden-ausrauben-tresor-kameras-flucht",
+      "type": "guide",
+      "board": "guides",
+      "title": "GTA 6 Läden ausrauben: Tresor, Kameras, Hehler und Flucht",
+      "description": "GTA 6 Läden ausrauben: Kasse, Tresorcode, Alarm und Kameras, Beute je Ladentyp, Freischaltung der Juweliere, die besten Hehler und deine Flucht. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtageld",
+      "link": "https://palmbandits.com/guides/gta-6-laeden-ausrauben-tresor-kameras-flucht/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-laeden-ausrauben-tresor-kameras-flucht",
+      "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 Läden ausrauben\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
+      "design": {
+        "type": "guide",
+        "headline": "GTA 6 Läden ausrauben",
+        "text": "GTA 6 Läden ausrauben: Kasse, Tresorcode, Alarm und Kameras, Beute je Ladentyp, Freischaltung der Juweliere, die besten Hehler und deine Flucht.",
+        "bullets": [
+          "Was kannst du in GTA 6 ausrauben und was bringt es?",
+          "Wie raubst du einen Laden Schritt für Schritt aus?",
+          "Wo findest du den Tresorcode?",
+          "Wie funktionieren Alarm und Kameras?",
+          "Wie funktionieren Juweliere und die Snap Gun?"
+        ],
+        "gameName": "GTA 6",
+        "difficulty": "Mittel",
+        "cta": "Ganzen Guide lesen »",
+        "domain": "palmbandits.com",
+        "stars": 4
+      },
+      "imagePath": "automation/pinterest/out/guide-gta-6-laeden-ausrauben-tresor-kameras-flucht.png",
+      "createdAt": "2026-12-30T12:45:11.437Z"
+    },
+    {
+      "id": "fact-gta4-lagerfeld",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA 4 Fakt: Karl Lagerfeld als GTA-Radio-DJ",
+      "description": "In GTA IV moderiert Modeschöpfer Karl Lagerfeld den Radiosender K109. Laut GameStar durfte er die Musik des Senders selbst auswählen. Quelle: GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 11). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta4 #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-4/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta4-lagerfeld",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 4: \"Karl Lagerfeld als GTA-Radio-DJ\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "Karl Lagerfeld als GTA-Radio-DJ",
+        "text": "In GTA IV moderiert Modeschöpfer Karl Lagerfeld den Radiosender K109. Laut GameStar durfte er die Musik des Senders selbst auswählen.",
+        "source": "GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 11)",
+        "gameName": "GTA 4",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-gta4-lagerfeld.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
+      "id": "tips-gta-6-laeden-ausrauben-tresor-kameras-flucht",
+      "type": "tips",
+      "board": "tipps",
+      "title": "GTA 6 Läden ausrauben: 6 Geld-Tipps auf einen Blick",
+      "description": "6 Geld-Tipps für GTA 6 kompakt zusammengefasst: Was kannst du in GTA 6 ausrauben und was bringt es?, Wie raubst du einen Laden Schritt für Schritt aus?, Wo findest du den Tresorcode? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
+      "link": "https://palmbandits.com/guides/gta-6-laeden-ausrauben-tresor-kameras-flucht/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-laeden-ausrauben-tresor-kameras-flucht",
+      "altText": "Liste mit 6 Geld-Tipps für GTA 6: Was kannst du in GTA 6 ausrauben und was bringt es?, Wie raubst du einen Laden Schritt für Schritt aus?, Wo findest du den Tresorcode?, Wie funktionieren Alarm und Kameras?, Wie funktionieren Juweliere und die Snap Gun?, Wie entkommst du und machst Geld daraus?.",
+      "design": {
+        "type": "tips",
+        "headline": "GTA 6 Läden ausrauben",
+        "bullets": [
+          "Was kannst du in GTA 6 ausrauben und was bringt es?",
+          "Wie raubst du einen Laden Schritt für Schritt aus?",
+          "Wo findest du den Tresorcode?",
+          "Wie funktionieren Alarm und Kameras?",
+          "Wie funktionieren Juweliere und die Snap Gun?",
+          "Wie entkommst du und machst Geld daraus?"
+        ],
+        "count": 6,
+        "word": "GELD-TIPPS",
+        "gameName": "GTA 6",
+        "cta": "Alle Details im Guide »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/tips-gta-6-laeden-ausrauben-tresor-kameras-flucht.png",
+      "createdAt": "2026-12-30T12:45:11.437Z"
+    },
+    {
+      "id": "fact-gta5-franklin-cj-sprecher",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA 5 Fakt: Franklin und CJ: Die Sprecher sind Cousins",
+      "description": "Shawn Fonteno, Sprecher von Franklin in GTA V, ist der Cousin von Rapper Young Maylay. Der lieh CJ in San Andreas seine Stimme. Quelle: Wikipedia (en): Shawn Fonteno. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta5 #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-5/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta5-franklin-cj-sprecher",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 5: \"Franklin und CJ: Die Sprecher sind Cousins\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "Franklin und CJ: Die Sprecher sind Cousins",
+        "text": "Shawn Fonteno, Sprecher von Franklin in GTA V, ist der Cousin von Rapper Young Maylay. Der lieh CJ in San Andreas seine Stimme.",
+        "source": "Wikipedia (en): Shawn Fonteno",
+        "gameName": "GTA 5",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-gta5-franklin-cj-sprecher.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
       "id": "guide-gta-6-enden-wie-viele-bestes-ende",
       "type": "guide",
       "board": "guides",
@@ -869,23 +965,23 @@
       "createdAt": "2026-12-29T21:09:32.420Z"
     },
     {
-      "id": "fact-gta4-lagerfeld",
+      "id": "fact-gta6-orte",
       "type": "fact",
       "board": "fakten",
-      "title": "GTA 4 Fakt: Karl Lagerfeld als GTA-Radio-DJ",
-      "description": "In GTA IV moderiert Modeschöpfer Karl Lagerfeld den Radiosender K109. Laut GameStar durfte er die Musik des Senders selbst auswählen. Quelle: GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 11). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta4 #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-4/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta4-lagerfeld",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 4: \"Karl Lagerfeld als GTA-Radio-DJ\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "title": "GTA 6 Fakt: Diese Orte warten in Leonida",
+      "description": "Zur Karte von GTA VI gehören neben Vice City auch Grassrivers, die Leonida Keys, Ambrosia, der Mount Kalaga National Park und Port Gellhorn. Quelle: Wikipedia (en): Grand Theft Auto VI. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta6 #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-6/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta6-orte",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 6: \"Diese Orte warten in Leonida\" in großer Schrift, darunter der Fakt und die Quelle.",
       "design": {
         "type": "fact",
-        "headline": "Karl Lagerfeld als GTA-Radio-DJ",
-        "text": "In GTA IV moderiert Modeschöpfer Karl Lagerfeld den Radiosender K109. Laut GameStar durfte er die Musik des Senders selbst auswählen.",
-        "source": "GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 11)",
-        "gameName": "GTA 4",
+        "headline": "Diese Orte warten in Leonida",
+        "text": "Zur Karte von GTA VI gehören neben Vice City auch Grassrivers, die Leonida Keys, Ambrosia, der Mount Kalaga National Park und Port Gellhorn.",
+        "source": "Wikipedia (en): Grand Theft Auto VI",
+        "gameName": "GTA 6",
         "cta": "Mehr GTA-Wissen »",
         "domain": "palmbandits.com"
       },
-      "imagePath": "automation/pinterest/out/fact-gta4-lagerfeld.png",
+      "imagePath": "automation/pinterest/out/fact-gta6-orte.png",
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
@@ -915,102 +1011,6 @@
       },
       "imagePath": "automation/pinterest/out/tips-gta-6-enden-wie-viele-bestes-ende.png",
       "createdAt": "2026-12-29T21:09:32.420Z"
-    },
-    {
-      "id": "fact-gta5-franklin-cj-sprecher",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA 5 Fakt: Franklin und CJ: Die Sprecher sind Cousins",
-      "description": "Shawn Fonteno, Sprecher von Franklin in GTA V, ist der Cousin von Rapper Young Maylay. Der lieh CJ in San Andreas seine Stimme. Quelle: Wikipedia (en): Shawn Fonteno. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta5 #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-5/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta5-franklin-cj-sprecher",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 5: \"Franklin und CJ: Die Sprecher sind Cousins\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "Franklin und CJ: Die Sprecher sind Cousins",
-        "text": "Shawn Fonteno, Sprecher von Franklin in GTA V, ist der Cousin von Rapper Young Maylay. Der lieh CJ in San Andreas seine Stimme.",
-        "source": "Wikipedia (en): Shawn Fonteno",
-        "gameName": "GTA 5",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-gta5-franklin-cj-sprecher.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "guide-gta-6-nach-der-story-was-tun-freies-spiel",
-      "type": "guide",
-      "board": "guides",
-      "title": "GTA 6 nach der Story: Das kannst du im freien Spiel tun",
-      "description": "GTA 6 nach der Story: Das freie Spiel startet kurz vor dem Finale. Was du behältst, was gesperrt ist, was für 100 % fehlt und wie du andere Enden siehst. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
-      "link": "https://palmbandits.com/guides/gta-6-nach-der-story-was-tun-freies-spiel/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-nach-der-story-was-tun-freies-spiel",
-      "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 nach der Story\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
-      "design": {
-        "type": "guide",
-        "headline": "GTA 6 nach der Story",
-        "text": "GTA 6 nach der Story: Das freie Spiel startet kurz vor dem Finale. Was du behältst, was gesperrt ist, was für 100 % fehlt und wie du andere Enden siehst.",
-        "bullets": [
-          "Was passiert nach dem Ende der GTA-6-Story?",
-          "Warum hat GTA 6 kein richtiges Postgame?",
-          "Was kannst du im freien Spiel noch tun?",
-          "Wie wiederholst du Missionen und siehst ein anderes Ende?",
-          "Tipps vor und nach dem Abspann"
-        ],
-        "gameName": "GTA 6",
-        "difficulty": "Leicht",
-        "cta": "Ganzen Guide lesen »",
-        "domain": "palmbandits.com",
-        "stars": 4
-      },
-      "imagePath": "automation/pinterest/out/guide-gta-6-nach-der-story-was-tun-freies-spiel.png",
-      "createdAt": "2026-12-29T13:27:27.169Z"
-    },
-    {
-      "id": "fact-gta6-orte",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA 6 Fakt: Diese Orte warten in Leonida",
-      "description": "Zur Karte von GTA VI gehören neben Vice City auch Grassrivers, die Leonida Keys, Ambrosia, der Mount Kalaga National Park und Port Gellhorn. Quelle: Wikipedia (en): Grand Theft Auto VI. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta6 #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-6/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta6-orte",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 6: \"Diese Orte warten in Leonida\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "Diese Orte warten in Leonida",
-        "text": "Zur Karte von GTA VI gehören neben Vice City auch Grassrivers, die Leonida Keys, Ambrosia, der Mount Kalaga National Park und Port Gellhorn.",
-        "source": "Wikipedia (en): Grand Theft Auto VI",
-        "gameName": "GTA 6",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-gta6-orte.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "tips-gta-6-nach-der-story-was-tun-freies-spiel",
-      "type": "tips",
-      "board": "tipps",
-      "title": "GTA 6 nach der Story: 6 Fakten auf einen Blick",
-      "description": "6 Fakten für GTA 6 kompakt zusammengefasst: Was passiert nach dem Ende der GTA-6-Story?, Warum hat GTA 6 kein richtiges Postgame?, Was kannst du im freien Spiel noch tun? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
-      "link": "https://palmbandits.com/guides/gta-6-nach-der-story-was-tun-freies-spiel/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-nach-der-story-was-tun-freies-spiel",
-      "altText": "Liste mit 6 Fakten für GTA 6: Was passiert nach dem Ende der GTA-6-Story?, Warum hat GTA 6 kein richtiges Postgame?, Was kannst du im freien Spiel noch tun?, Wie wiederholst du Missionen und siehst ein anderes Ende?, Tipps vor und nach dem Abspann, Kommt noch Story-DLC?.",
-      "design": {
-        "type": "tips",
-        "headline": "GTA 6 nach der Story",
-        "bullets": [
-          "Was passiert nach dem Ende der GTA-6-Story?",
-          "Warum hat GTA 6 kein richtiges Postgame?",
-          "Was kannst du im freien Spiel noch tun?",
-          "Wie wiederholst du Missionen und siehst ein anderes Ende?",
-          "Tipps vor und nach dem Abspann",
-          "Kommt noch Story-DLC?"
-        ],
-        "count": 6,
-        "word": "FAKTEN",
-        "gameName": "GTA 6",
-        "cta": "Alle Details im Guide »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/tips-gta-6-nach-der-story-was-tun-freies-spiel.png",
-      "createdAt": "2026-12-29T13:27:27.169Z"
     },
     {
       "id": "fact-online-dr-dre",
@@ -1069,6 +1069,102 @@
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
+      "id": "guide-gta-6-nach-der-story-was-tun-freies-spiel",
+      "type": "guide",
+      "board": "guides",
+      "title": "GTA 6 nach der Story: Das kannst du im freien Spiel tun",
+      "description": "GTA 6 nach der Story: Das freie Spiel startet kurz vor dem Finale. Was du behältst, was gesperrt ist, was für 100 % fehlt und wie du andere Enden siehst. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
+      "link": "https://palmbandits.com/guides/gta-6-nach-der-story-was-tun-freies-spiel/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-nach-der-story-was-tun-freies-spiel",
+      "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 nach der Story\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
+      "design": {
+        "type": "guide",
+        "headline": "GTA 6 nach der Story",
+        "text": "GTA 6 nach der Story: Das freie Spiel startet kurz vor dem Finale. Was du behältst, was gesperrt ist, was für 100 % fehlt und wie du andere Enden siehst.",
+        "bullets": [
+          "Was passiert nach dem Ende der GTA-6-Story?",
+          "Warum hat GTA 6 kein richtiges Postgame?",
+          "Was kannst du im freien Spiel noch tun?",
+          "Wie wiederholst du Missionen und siehst ein anderes Ende?",
+          "Tipps vor und nach dem Abspann"
+        ],
+        "gameName": "GTA 6",
+        "difficulty": "Leicht",
+        "cta": "Ganzen Guide lesen »",
+        "domain": "palmbandits.com",
+        "stars": 4
+      },
+      "imagePath": "automation/pinterest/out/guide-gta-6-nach-der-story-was-tun-freies-spiel.png",
+      "createdAt": "2026-12-29T13:27:27.169Z"
+    },
+    {
+      "id": "fact-vc-rekordstart",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA Vice City Fakt: 1,4 Millionen Kopien in zwei Tagen",
+      "description": "Vice City verkaufte sich in den ersten zwei Tagen 1,4 Millionen Mal, damals Rekord als schnellstverkauftes Spiel. Bis März 2008 kam es auf 17,5 Millionen Exemplare. Quelle: Wikipedia (en): Grand Theft Auto: Vice City. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gtavicecity #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-vice-city/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-vc-rekordstart",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA Vice City: \"1,4 Millionen Kopien in zwei Tagen\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "1,4 Millionen Kopien in zwei Tagen",
+        "text": "Vice City verkaufte sich in den ersten zwei Tagen 1,4 Millionen Mal, damals Rekord als schnellstverkauftes Spiel. Bis März 2008 kam es auf 17,5 Millionen Exemplare.",
+        "source": "Wikipedia (en): Grand Theft Auto: Vice City",
+        "gameName": "GTA Vice City",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-vc-rekordstart.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
+      "id": "tips-gta-6-nach-der-story-was-tun-freies-spiel",
+      "type": "tips",
+      "board": "tipps",
+      "title": "GTA 6 nach der Story: 6 Fakten auf einen Blick",
+      "description": "6 Fakten für GTA 6 kompakt zusammengefasst: Was passiert nach dem Ende der GTA-6-Story?, Warum hat GTA 6 kein richtiges Postgame?, Was kannst du im freien Spiel noch tun? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
+      "link": "https://palmbandits.com/guides/gta-6-nach-der-story-was-tun-freies-spiel/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-nach-der-story-was-tun-freies-spiel",
+      "altText": "Liste mit 6 Fakten für GTA 6: Was passiert nach dem Ende der GTA-6-Story?, Warum hat GTA 6 kein richtiges Postgame?, Was kannst du im freien Spiel noch tun?, Wie wiederholst du Missionen und siehst ein anderes Ende?, Tipps vor und nach dem Abspann, Kommt noch Story-DLC?.",
+      "design": {
+        "type": "tips",
+        "headline": "GTA 6 nach der Story",
+        "bullets": [
+          "Was passiert nach dem Ende der GTA-6-Story?",
+          "Warum hat GTA 6 kein richtiges Postgame?",
+          "Was kannst du im freien Spiel noch tun?",
+          "Wie wiederholst du Missionen und siehst ein anderes Ende?",
+          "Tipps vor und nach dem Abspann",
+          "Kommt noch Story-DLC?"
+        ],
+        "count": 6,
+        "word": "FAKTEN",
+        "gameName": "GTA 6",
+        "cta": "Alle Details im Guide »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/tips-gta-6-nach-der-story-was-tun-freies-spiel.png",
+      "createdAt": "2026-12-29T13:27:27.169Z"
+    },
+    {
+      "id": "fact-ctw-taxi-pfeifen",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA Fakt: Ins Mikro pfeifen, Taxi kommt",
+      "description": "In Chinatown Wars ruft man ein Taxi, indem man ins Mikrofon des Nintendo DS pfeift. Molotowcocktails und Granaten steuert man über den Touchscreen. Quelle: Wikipedia (en): Grand Theft Auto: Chinatown Wars. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-ctw-taxi-pfeifen",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Ins Mikro pfeifen, Taxi kommt\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "Ins Mikro pfeifen, Taxi kommt",
+        "text": "In Chinatown Wars ruft man ein Taxi, indem man ins Mikrofon des Nintendo DS pfeift. Molotowcocktails und Granaten steuert man über den Touchscreen.",
+        "source": "Wikipedia (en): Grand Theft Auto: Chinatown Wars",
+        "gameName": "GTA",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-ctw-taxi-pfeifen.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
       "id": "guide-gta-6-waink-scans-fundorte-wie-viele",
       "type": "guide",
       "board": "guides",
@@ -1097,23 +1193,23 @@
       "createdAt": "2026-12-28T23:47:53.167Z"
     },
     {
-      "id": "fact-vc-rekordstart",
+      "id": "fact-gta3-verkaeufe",
       "type": "fact",
       "board": "fakten",
-      "title": "GTA Vice City Fakt: 1,4 Millionen Kopien in zwei Tagen",
-      "description": "Vice City verkaufte sich in den ersten zwei Tagen 1,4 Millionen Mal, damals Rekord als schnellstverkauftes Spiel. Bis März 2008 kam es auf 17,5 Millionen Exemplare. Quelle: Wikipedia (en): Grand Theft Auto: Vice City. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gtavicecity #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-vice-city/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-vc-rekordstart",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA Vice City: \"1,4 Millionen Kopien in zwei Tagen\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "title": "GTA 3 Fakt: Der Bestseller des Jahres 2001",
+      "description": "GTA III war 2001 das meistverkaufte Spiel in den USA. Bis März 2008 kam es auf rund 14,5 Millionen verkaufte Exemplare, davon 11,6 Millionen auf der PS2. Quelle: Wikipedia (en): Grand Theft Auto III. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta3 #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-3/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta3-verkaeufe",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 3: \"Der Bestseller des Jahres 2001\" in großer Schrift, darunter der Fakt und die Quelle.",
       "design": {
         "type": "fact",
-        "headline": "1,4 Millionen Kopien in zwei Tagen",
-        "text": "Vice City verkaufte sich in den ersten zwei Tagen 1,4 Millionen Mal, damals Rekord als schnellstverkauftes Spiel. Bis März 2008 kam es auf 17,5 Millionen Exemplare.",
-        "source": "Wikipedia (en): Grand Theft Auto: Vice City",
-        "gameName": "GTA Vice City",
+        "headline": "Der Bestseller des Jahres 2001",
+        "text": "GTA III war 2001 das meistverkaufte Spiel in den USA. Bis März 2008 kam es auf rund 14,5 Millionen verkaufte Exemplare, davon 11,6 Millionen auf der PS2.",
+        "source": "Wikipedia (en): Grand Theft Auto III",
+        "gameName": "GTA 3",
         "cta": "Mehr GTA-Wissen »",
         "domain": "palmbandits.com"
       },
-      "imagePath": "automation/pinterest/out/fact-vc-rekordstart.png",
+      "imagePath": "automation/pinterest/out/fact-gta3-verkaeufe.png",
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
@@ -1142,102 +1238,6 @@
         "domain": "palmbandits.com"
       },
       "imagePath": "automation/pinterest/out/tips-gta-6-waink-scans-fundorte-wie-viele.png",
-      "createdAt": "2026-12-28T23:47:53.167Z"
-    },
-    {
-      "id": "fact-ctw-taxi-pfeifen",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA Fakt: Ins Mikro pfeifen, Taxi kommt",
-      "description": "In Chinatown Wars ruft man ein Taxi, indem man ins Mikrofon des Nintendo DS pfeift. Molotowcocktails und Granaten steuert man über den Touchscreen. Quelle: Wikipedia (en): Grand Theft Auto: Chinatown Wars. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-ctw-taxi-pfeifen",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Ins Mikro pfeifen, Taxi kommt\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "Ins Mikro pfeifen, Taxi kommt",
-        "text": "In Chinatown Wars ruft man ein Taxi, indem man ins Mikrofon des Nintendo DS pfeift. Molotowcocktails und Granaten steuert man über den Touchscreen.",
-        "source": "Wikipedia (en): Grand Theft Auto: Chinatown Wars",
-        "gameName": "GTA",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-ctw-taxi-pfeifen.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "guide-gta-6-geheime-radiosender-freischalten",
-      "type": "guide",
-      "board": "guides",
-      "title": "GTA 6 geheime Radiosender freischalten: Vault und Sniper",
-      "description": "So schaltest du die zwei geheimen GTA 6 Radiosender The Vault Radio und The Sniper of La Perle frei: alle 5 WAiNK-Poster, Kapitel-Grenze und Hörorte. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
-      "link": "https://palmbandits.com/guides/gta-6-geheime-radiosender-freischalten/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-geheime-radiosender-freischalten",
-      "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 geheime Radiosender freischalten\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
-      "design": {
-        "type": "guide",
-        "headline": "GTA 6 geheime Radiosender freischalten",
-        "text": "So schaltest du die zwei geheimen GTA 6 Radiosender The Vault Radio und The Sniper of La Perle frei: alle 5 WAiNK-Poster, Kapitel-Grenze und Hörorte.",
-        "bullets": [
-          "Welche zwei geheimen Radiosender gibt es in GTA 6?",
-          "Wie scannst du die Poster mit WAiNK?",
-          "Wo hängt das Poster für The Vault Radio?",
-          "Wo sind die 4 Poster für The Sniper of La Perle?",
-          "Wo hörst du die geheimen Sender?"
-        ],
-        "gameName": "GTA 6",
-        "difficulty": "Leicht",
-        "cta": "Ganzen Guide lesen »",
-        "domain": "palmbandits.com",
-        "stars": 4
-      },
-      "imagePath": "automation/pinterest/out/guide-gta-6-geheime-radiosender-freischalten.png",
-      "createdAt": "2026-12-28T23:47:53.167Z"
-    },
-    {
-      "id": "fact-gta3-verkaeufe",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA 3 Fakt: Der Bestseller des Jahres 2001",
-      "description": "GTA III war 2001 das meistverkaufte Spiel in den USA. Bis März 2008 kam es auf rund 14,5 Millionen verkaufte Exemplare, davon 11,6 Millionen auf der PS2. Quelle: Wikipedia (en): Grand Theft Auto III. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta3 #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-3/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta3-verkaeufe",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 3: \"Der Bestseller des Jahres 2001\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "Der Bestseller des Jahres 2001",
-        "text": "GTA III war 2001 das meistverkaufte Spiel in den USA. Bis März 2008 kam es auf rund 14,5 Millionen verkaufte Exemplare, davon 11,6 Millionen auf der PS2.",
-        "source": "Wikipedia (en): Grand Theft Auto III",
-        "gameName": "GTA 3",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-gta3-verkaeufe.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "tips-gta-6-geheime-radiosender-freischalten",
-      "type": "tips",
-      "board": "tipps",
-      "title": "GTA 6 geheime Radiosender freischalten: 6 versteckte Orte auf einen Blick",
-      "description": "6 versteckte Orte für GTA 6 kompakt zusammengefasst: Welche zwei geheimen Radiosender gibt es in GTA 6?, Wie scannst du die Poster mit WAiNK?, Wo hängt das Poster für The Vault Radio? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
-      "link": "https://palmbandits.com/guides/gta-6-geheime-radiosender-freischalten/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-geheime-radiosender-freischalten",
-      "altText": "Liste mit 6 versteckte Orte für GTA 6: Welche zwei geheimen Radiosender gibt es in GTA 6?, Wie scannst du die Poster mit WAiNK?, Wo hängt das Poster für The Vault Radio?, Wo sind die 4 Poster für The Sniper of La Perle?, Wo hörst du die geheimen Sender?, Welche Songs laufen auf den beiden Sendern?.",
-      "design": {
-        "type": "tips",
-        "headline": "GTA 6 geheime Radiosender freischalten",
-        "bullets": [
-          "Welche zwei geheimen Radiosender gibt es in GTA 6?",
-          "Wie scannst du die Poster mit WAiNK?",
-          "Wo hängt das Poster für The Vault Radio?",
-          "Wo sind die 4 Poster für The Sniper of La Perle?",
-          "Wo hörst du die geheimen Sender?",
-          "Welche Songs laufen auf den beiden Sendern?"
-        ],
-        "count": 6,
-        "word": "ORTE",
-        "gameName": "GTA 6",
-        "cta": "Alle Details im Guide »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/tips-gta-6-geheime-radiosender-freischalten.png",
       "createdAt": "2026-12-28T23:47:53.167Z"
     },
     {
@@ -1297,6 +1297,102 @@
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
+      "id": "guide-gta-6-geheime-radiosender-freischalten",
+      "type": "guide",
+      "board": "guides",
+      "title": "GTA 6 geheime Radiosender freischalten: Vault und Sniper",
+      "description": "So schaltest du die zwei geheimen GTA 6 Radiosender The Vault Radio und The Sniper of La Perle frei: alle 5 WAiNK-Poster, Kapitel-Grenze und Hörorte. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
+      "link": "https://palmbandits.com/guides/gta-6-geheime-radiosender-freischalten/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-geheime-radiosender-freischalten",
+      "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 geheime Radiosender freischalten\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
+      "design": {
+        "type": "guide",
+        "headline": "GTA 6 geheime Radiosender freischalten",
+        "text": "So schaltest du die zwei geheimen GTA 6 Radiosender The Vault Radio und The Sniper of La Perle frei: alle 5 WAiNK-Poster, Kapitel-Grenze und Hörorte.",
+        "bullets": [
+          "Welche zwei geheimen Radiosender gibt es in GTA 6?",
+          "Wie scannst du die Poster mit WAiNK?",
+          "Wo hängt das Poster für The Vault Radio?",
+          "Wo sind die 4 Poster für The Sniper of La Perle?",
+          "Wo hörst du die geheimen Sender?"
+        ],
+        "gameName": "GTA 6",
+        "difficulty": "Leicht",
+        "cta": "Ganzen Guide lesen »",
+        "domain": "palmbandits.com",
+        "stars": 4
+      },
+      "imagePath": "automation/pinterest/out/guide-gta-6-geheime-radiosender-freischalten.png",
+      "createdAt": "2026-12-28T23:47:53.167Z"
+    },
+    {
+      "id": "fact-gta6-release-termin",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA 6 Fakt: GTA VI: der offizielle Release-Termin",
+      "description": "Offizieller Release-Termin laut Rockstar: 19. November 2026. Grand Theft Auto VI erscheint für PlayStation 5 und Xbox Series X|S. Quelle: Rockstar Games: Grand Theft Auto VI (offizielle Seite). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta6 #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-6/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta6-release-termin",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 6: \"GTA VI: der offizielle Release-Termin\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "GTA VI: der offizielle Release-Termin",
+        "text": "Offizieller Release-Termin laut Rockstar: 19. November 2026. Grand Theft Auto VI erscheint für PlayStation 5 und Xbox Series X|S.",
+        "source": "Rockstar Games: Grand Theft Auto VI (offizielle Seite)",
+        "gameName": "GTA 6",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-gta6-release-termin.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
+      "id": "tips-gta-6-geheime-radiosender-freischalten",
+      "type": "tips",
+      "board": "tipps",
+      "title": "GTA 6 geheime Radiosender freischalten: 6 versteckte Orte auf einen Blick",
+      "description": "6 versteckte Orte für GTA 6 kompakt zusammengefasst: Welche zwei geheimen Radiosender gibt es in GTA 6?, Wie scannst du die Poster mit WAiNK?, Wo hängt das Poster für The Vault Radio? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
+      "link": "https://palmbandits.com/guides/gta-6-geheime-radiosender-freischalten/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-geheime-radiosender-freischalten",
+      "altText": "Liste mit 6 versteckte Orte für GTA 6: Welche zwei geheimen Radiosender gibt es in GTA 6?, Wie scannst du die Poster mit WAiNK?, Wo hängt das Poster für The Vault Radio?, Wo sind die 4 Poster für The Sniper of La Perle?, Wo hörst du die geheimen Sender?, Welche Songs laufen auf den beiden Sendern?.",
+      "design": {
+        "type": "tips",
+        "headline": "GTA 6 geheime Radiosender freischalten",
+        "bullets": [
+          "Welche zwei geheimen Radiosender gibt es in GTA 6?",
+          "Wie scannst du die Poster mit WAiNK?",
+          "Wo hängt das Poster für The Vault Radio?",
+          "Wo sind die 4 Poster für The Sniper of La Perle?",
+          "Wo hörst du die geheimen Sender?",
+          "Welche Songs laufen auf den beiden Sendern?"
+        ],
+        "count": 6,
+        "word": "ORTE",
+        "gameName": "GTA 6",
+        "cta": "Alle Details im Guide »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/tips-gta-6-geheime-radiosender-freischalten.png",
+      "createdAt": "2026-12-28T23:47:53.167Z"
+    },
+    {
+      "id": "fact-online-ladezeiten",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA Online Fakt: Ein Fan machte GTA Online schneller",
+      "description": "Ein Spieler namens t0st fand 2021 einen Weg, die Ladezeiten von GTA Online um bis zu 70 Prozent zu verkürzen. Rockstar baute den Fix ein und zahlte ihm 10.000 Dollar. Quelle: Wikipedia (en): Grand Theft Auto Online. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gtaonline #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-online/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-online-ladezeiten",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA Online: \"Ein Fan machte GTA Online schneller\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "Ein Fan machte GTA Online schneller",
+        "text": "Ein Spieler namens t0st fand 2021 einen Weg, die Ladezeiten von GTA Online um bis zu 70 Prozent zu verkürzen. Rockstar baute den Fix ein und zahlte ihm 10.000 Dollar.",
+        "source": "Wikipedia (en): Grand Theft Auto Online",
+        "gameName": "GTA Online",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-online-ladezeiten.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
       "id": "guide-gta-6-kokain-flamingos-wie-viele-fundorte",
       "type": "guide",
       "board": "guides",
@@ -1325,23 +1421,23 @@
       "createdAt": "2026-12-25T12:05:41.303Z"
     },
     {
-      "id": "fact-gta6-release-termin",
+      "id": "fact-sa-drei-staedte",
       "type": "fact",
       "board": "fakten",
-      "title": "GTA 6 Fakt: GTA VI: der offizielle Release-Termin",
-      "description": "Offizieller Release-Termin laut Rockstar: 19. November 2026. Grand Theft Auto VI erscheint für PlayStation 5 und Xbox Series X|S. Quelle: Rockstar Games: Grand Theft Auto VI (offizielle Seite). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta6 #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-6/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta6-release-termin",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 6: \"GTA VI: der offizielle Release-Termin\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "title": "GTA San Andreas Fakt: Drei Städte in einem Spiel",
+      "description": "San Andreas (2004) spielt 1992 in drei Städten: Los Santos nach Vorbild von Los Angeles, San Fierro nach San Francisco und Las Venturas nach Las Vegas. Quelle: Wikipedia (en): Grand Theft Auto: San Andreas. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gtasanandreas #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-san-andreas/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-sa-drei-staedte",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA San Andreas: \"Drei Städte in einem Spiel\" in großer Schrift, darunter der Fakt und die Quelle.",
       "design": {
         "type": "fact",
-        "headline": "GTA VI: der offizielle Release-Termin",
-        "text": "Offizieller Release-Termin laut Rockstar: 19. November 2026. Grand Theft Auto VI erscheint für PlayStation 5 und Xbox Series X|S.",
-        "source": "Rockstar Games: Grand Theft Auto VI (offizielle Seite)",
-        "gameName": "GTA 6",
+        "headline": "Drei Städte in einem Spiel",
+        "text": "San Andreas (2004) spielt 1992 in drei Städten: Los Santos nach Vorbild von Los Angeles, San Fierro nach San Francisco und Las Venturas nach Las Vegas.",
+        "source": "Wikipedia (en): Grand Theft Auto: San Andreas",
+        "gameName": "GTA San Andreas",
         "cta": "Mehr GTA-Wissen »",
         "domain": "palmbandits.com"
       },
-      "imagePath": "automation/pinterest/out/fact-gta6-release-termin.png",
+      "imagePath": "automation/pinterest/out/fact-sa-drei-staedte.png",
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
@@ -1371,102 +1467,6 @@
       },
       "imagePath": "automation/pinterest/out/tips-gta-6-kokain-flamingos-wie-viele-fundorte.png",
       "createdAt": "2026-12-25T12:05:41.303Z"
-    },
-    {
-      "id": "fact-online-ladezeiten",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA Online Fakt: Ein Fan machte GTA Online schneller",
-      "description": "Ein Spieler namens t0st fand 2021 einen Weg, die Ladezeiten von GTA Online um bis zu 70 Prozent zu verkürzen. Rockstar baute den Fix ein und zahlte ihm 10.000 Dollar. Quelle: Wikipedia (en): Grand Theft Auto Online. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gtaonline #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-online/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-online-ladezeiten",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA Online: \"Ein Fan machte GTA Online schneller\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "Ein Fan machte GTA Online schneller",
-        "text": "Ein Spieler namens t0st fand 2021 einen Weg, die Ladezeiten von GTA Online um bis zu 70 Prozent zu verkürzen. Rockstar baute den Fix ein und zahlte ihm 10.000 Dollar.",
-        "source": "Wikipedia (en): Grand Theft Auto Online",
-        "gameName": "GTA Online",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-online-ladezeiten.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "guide-gta-6-magazine-buecher-comics-wie-viele",
-      "type": "guide",
-      "board": "guides",
-      "title": "GTA 6 Magazine, Bücher und Comics: Wie viele du brauchst",
-      "description": "In GTA 6 gibt es 27 Magazine, Bücher und Comics plus 7 Book Swaps, 30 brauchst du für 100 Prozent. Alle Fundorte, auch für verpasste Exemplare. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
-      "link": "https://palmbandits.com/guides/gta-6-magazine-buecher-comics-wie-viele/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-magazine-buecher-comics-wie-viele",
-      "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 Magazine, Bücher und Comics\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
-      "design": {
-        "type": "guide",
-        "headline": "GTA 6 Magazine, Bücher und Comics",
-        "text": "In GTA 6 gibt es 27 Magazine, Bücher und Comics plus 7 Book Swaps, 30 brauchst du für 100 Prozent. Alle Fundorte, auch für verpasste Exemplare.",
-        "bullets": [
-          "Wie viele Magazine, Bücher und Comics gibt es in GTA 6?",
-          "Wie viele brauchst du für 100 Prozent?",
-          "Wo liegen alle 27 Magazine, Bücher und Comics?",
-          "Was sind Book Swaps und wie funktionieren sie?",
-          "Welche Magazine und Bücher kannst du verpassen?"
-        ],
-        "gameName": "GTA 6",
-        "difficulty": "Leicht",
-        "cta": "Ganzen Guide lesen »",
-        "domain": "palmbandits.com",
-        "stars": 4
-      },
-      "imagePath": "automation/pinterest/out/guide-gta-6-magazine-buecher-comics-wie-viele.png",
-      "createdAt": "2026-12-24T12:20:27.534Z"
-    },
-    {
-      "id": "fact-sa-drei-staedte",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA San Andreas Fakt: Drei Städte in einem Spiel",
-      "description": "San Andreas (2004) spielt 1992 in drei Städten: Los Santos nach Vorbild von Los Angeles, San Fierro nach San Francisco und Las Venturas nach Las Vegas. Quelle: Wikipedia (en): Grand Theft Auto: San Andreas. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gtasanandreas #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-san-andreas/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-sa-drei-staedte",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA San Andreas: \"Drei Städte in einem Spiel\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "Drei Städte in einem Spiel",
-        "text": "San Andreas (2004) spielt 1992 in drei Städten: Los Santos nach Vorbild von Los Angeles, San Fierro nach San Francisco und Las Venturas nach Las Vegas.",
-        "source": "Wikipedia (en): Grand Theft Auto: San Andreas",
-        "gameName": "GTA San Andreas",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-sa-drei-staedte.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "tips-gta-6-magazine-buecher-comics-wie-viele",
-      "type": "tips",
-      "board": "tipps",
-      "title": "GTA 6 Magazine, Bücher und Comics: 6 versteckte Orte auf einen Blick",
-      "description": "6 versteckte Orte für GTA 6 kompakt zusammengefasst: Wie viele Magazine, Bücher und Comics gibt es in GTA 6?, Wie viele brauchst du für 100 Prozent?, Wo liegen alle 27 Magazine, Bücher und Comics? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
-      "link": "https://palmbandits.com/guides/gta-6-magazine-buecher-comics-wie-viele/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-magazine-buecher-comics-wie-viele",
-      "altText": "Liste mit 6 versteckte Orte für GTA 6: Wie viele Magazine, Bücher und Comics gibt es in GTA 6?, Wie viele brauchst du für 100 Prozent?, Wo liegen alle 27 Magazine, Bücher und Comics?, Was sind Book Swaps und wie funktionieren sie?, Welche Magazine und Bücher kannst du verpassen?, Gibt es für Magazine und Bücher eine Belohnung?.",
-      "design": {
-        "type": "tips",
-        "headline": "GTA 6 Magazine, Bücher und Comics",
-        "bullets": [
-          "Wie viele Magazine, Bücher und Comics gibt es in GTA 6?",
-          "Wie viele brauchst du für 100 Prozent?",
-          "Wo liegen alle 27 Magazine, Bücher und Comics?",
-          "Was sind Book Swaps und wie funktionieren sie?",
-          "Welche Magazine und Bücher kannst du verpassen?",
-          "Gibt es für Magazine und Bücher eine Belohnung?"
-        ],
-        "count": 6,
-        "word": "ORTE",
-        "gameName": "GTA 6",
-        "cta": "Alle Details im Guide »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/tips-gta-6-magazine-buecher-comics-wie-viele.png",
-      "createdAt": "2026-12-24T12:20:27.534Z"
     },
     {
       "id": "fact-vc-soundtrack-box",
@@ -1525,6 +1525,102 @@
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
+      "id": "guide-gta-6-magazine-buecher-comics-wie-viele",
+      "type": "guide",
+      "board": "guides",
+      "title": "GTA 6 Magazine, Bücher und Comics: Wie viele du brauchst",
+      "description": "In GTA 6 gibt es 27 Magazine, Bücher und Comics plus 7 Book Swaps, 30 brauchst du für 100 Prozent. Alle Fundorte, auch für verpasste Exemplare. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
+      "link": "https://palmbandits.com/guides/gta-6-magazine-buecher-comics-wie-viele/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-magazine-buecher-comics-wie-viele",
+      "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 Magazine, Bücher und Comics\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
+      "design": {
+        "type": "guide",
+        "headline": "GTA 6 Magazine, Bücher und Comics",
+        "text": "In GTA 6 gibt es 27 Magazine, Bücher und Comics plus 7 Book Swaps, 30 brauchst du für 100 Prozent. Alle Fundorte, auch für verpasste Exemplare.",
+        "bullets": [
+          "Wie viele Magazine, Bücher und Comics gibt es in GTA 6?",
+          "Wie viele brauchst du für 100 Prozent?",
+          "Wo liegen alle 27 Magazine, Bücher und Comics?",
+          "Was sind Book Swaps und wie funktionieren sie?",
+          "Welche Magazine und Bücher kannst du verpassen?"
+        ],
+        "gameName": "GTA 6",
+        "difficulty": "Leicht",
+        "cta": "Ganzen Guide lesen »",
+        "domain": "palmbandits.com",
+        "stars": 4
+      },
+      "imagePath": "automation/pinterest/out/guide-gta-6-magazine-buecher-comics-wie-viele.png",
+      "createdAt": "2026-12-24T12:20:27.534Z"
+    },
+    {
+      "id": "fact-gta3-xbox-absage",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA 3 Fakt: Microsoft wollte GTA III nicht",
+      "description": "Rockstar bot GTA III Microsoft als Xbox-Exklusivtitel an. Microsoft lehnte ab: zu erwachsen, und die Vorgänger hatten sich zu schwach verkauft. Quelle: Wikipedia (en): Grand Theft Auto III. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta3 #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-3/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta3-xbox-absage",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 3: \"Microsoft wollte GTA III nicht\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "Microsoft wollte GTA III nicht",
+        "text": "Rockstar bot GTA III Microsoft als Xbox-Exklusivtitel an. Microsoft lehnte ab: zu erwachsen, und die Vorgänger hatten sich zu schwach verkauft.",
+        "source": "Wikipedia (en): Grand Theft Auto III",
+        "gameName": "GTA 3",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-gta3-xbox-absage.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
+      "id": "tips-gta-6-magazine-buecher-comics-wie-viele",
+      "type": "tips",
+      "board": "tipps",
+      "title": "GTA 6 Magazine, Bücher und Comics: 6 versteckte Orte auf einen Blick",
+      "description": "6 versteckte Orte für GTA 6 kompakt zusammengefasst: Wie viele Magazine, Bücher und Comics gibt es in GTA 6?, Wie viele brauchst du für 100 Prozent?, Wo liegen alle 27 Magazine, Bücher und Comics? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
+      "link": "https://palmbandits.com/guides/gta-6-magazine-buecher-comics-wie-viele/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-magazine-buecher-comics-wie-viele",
+      "altText": "Liste mit 6 versteckte Orte für GTA 6: Wie viele Magazine, Bücher und Comics gibt es in GTA 6?, Wie viele brauchst du für 100 Prozent?, Wo liegen alle 27 Magazine, Bücher und Comics?, Was sind Book Swaps und wie funktionieren sie?, Welche Magazine und Bücher kannst du verpassen?, Gibt es für Magazine und Bücher eine Belohnung?.",
+      "design": {
+        "type": "tips",
+        "headline": "GTA 6 Magazine, Bücher und Comics",
+        "bullets": [
+          "Wie viele Magazine, Bücher und Comics gibt es in GTA 6?",
+          "Wie viele brauchst du für 100 Prozent?",
+          "Wo liegen alle 27 Magazine, Bücher und Comics?",
+          "Was sind Book Swaps und wie funktionieren sie?",
+          "Welche Magazine und Bücher kannst du verpassen?",
+          "Gibt es für Magazine und Bücher eine Belohnung?"
+        ],
+        "count": 6,
+        "word": "ORTE",
+        "gameName": "GTA 6",
+        "cta": "Alle Details im Guide »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/tips-gta-6-magazine-buecher-comics-wie-viele.png",
+      "createdAt": "2026-12-24T12:20:27.534Z"
+    },
+    {
+      "id": "fact-gta4-rickroll",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA 4 Fakt: Der Rickroll begann mit GTA IV",
+      "description": "Der Rickroll entstand am 15. Mai 2007: Ein 4chan-Nutzer verlinkte Rick Astleys „Never Gonna Give You Up“ statt des heiß erwarteten GTA-IV-Trailers. Quelle: Wikipedia (en): Rickrolling. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta4 #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-4/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta4-rickroll",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 4: \"Der Rickroll begann mit GTA IV\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "Der Rickroll begann mit GTA IV",
+        "text": "Der Rickroll entstand am 15. Mai 2007: Ein 4chan-Nutzer verlinkte Rick Astleys „Never Gonna Give You Up“ statt des heiß erwarteten GTA-IV-Trailers.",
+        "source": "Wikipedia (en): Rickrolling",
+        "gameName": "GTA 4",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-gta4-rickroll.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
       "id": "guide-gta-6-banktresor-ausrauben-so-geht-es",
       "type": "guide",
       "board": "guides",
@@ -1553,23 +1649,23 @@
       "createdAt": "2026-12-23T19:33:23.797Z"
     },
     {
-      "id": "fact-gta3-xbox-absage",
+      "id": "fact-gta5-pc-petition",
       "type": "fact",
       "board": "fakten",
-      "title": "GTA 3 Fakt: Microsoft wollte GTA III nicht",
-      "description": "Rockstar bot GTA III Microsoft als Xbox-Exklusivtitel an. Microsoft lehnte ab: zu erwachsen, und die Vorgänger hatten sich zu schwach verkauft. Quelle: Wikipedia (en): Grand Theft Auto III. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta3 #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-3/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta3-xbox-absage",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 3: \"Microsoft wollte GTA III nicht\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "title": "GTA 5 Fakt: 728.144 Unterschriften für GTA V am PC",
+      "description": "Fans wollten GTA V unbedingt auf dem PC. Ihre Petition auf Change.org kam bis Juni 2014 auf 728.144 Unterschriften. Guinness-Weltrekord für eine Videospiel-Petition! Quelle: Guinness World Records: Most signatures for a videogame petition. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta5 #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-5/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta5-pc-petition",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 5: \"728.144 Unterschriften für GTA V am PC\" in großer Schrift, darunter der Fakt und die Quelle.",
       "design": {
         "type": "fact",
-        "headline": "Microsoft wollte GTA III nicht",
-        "text": "Rockstar bot GTA III Microsoft als Xbox-Exklusivtitel an. Microsoft lehnte ab: zu erwachsen, und die Vorgänger hatten sich zu schwach verkauft.",
-        "source": "Wikipedia (en): Grand Theft Auto III",
-        "gameName": "GTA 3",
+        "headline": "728.144 Unterschriften für GTA V am PC",
+        "text": "Fans wollten GTA V unbedingt auf dem PC. Ihre Petition auf Change.org kam bis Juni 2014 auf 728.144 Unterschriften. Guinness-Weltrekord für eine Videospiel-Petition!",
+        "source": "Guinness World Records: Most signatures for a videogame petition",
+        "gameName": "GTA 5",
         "cta": "Mehr GTA-Wissen »",
         "domain": "palmbandits.com"
       },
-      "imagePath": "automation/pinterest/out/fact-gta3-xbox-absage.png",
+      "imagePath": "automation/pinterest/out/fact-gta5-pc-petition.png",
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
@@ -1599,102 +1695,6 @@
       },
       "imagePath": "automation/pinterest/out/tips-gta-6-banktresor-ausrauben-so-geht-es.png",
       "createdAt": "2026-12-23T19:33:23.797Z"
-    },
-    {
-      "id": "fact-gta4-rickroll",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA 4 Fakt: Der Rickroll begann mit GTA IV",
-      "description": "Der Rickroll entstand am 15. Mai 2007: Ein 4chan-Nutzer verlinkte Rick Astleys „Never Gonna Give You Up“ statt des heiß erwarteten GTA-IV-Trailers. Quelle: Wikipedia (en): Rickrolling. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta4 #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-4/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta4-rickroll",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 4: \"Der Rickroll begann mit GTA IV\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "Der Rickroll begann mit GTA IV",
-        "text": "Der Rickroll entstand am 15. Mai 2007: Ein 4chan-Nutzer verlinkte Rick Astleys „Never Gonna Give You Up“ statt des heiß erwarteten GTA-IV-Trailers.",
-        "source": "Wikipedia (en): Rickrolling",
-        "gameName": "GTA 4",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-gta4-rickroll.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "guide-gta-6-sammelkarten-alle-sets-belohnungen",
-      "type": "guide",
-      "board": "guides",
-      "title": "GTA 6 Sammelkarten: Alle 18 Sets, Preise und 100 Prozent",
-      "description": "GTA 6 Sammelkarten erklärt: 18 Sets, 480 Karten, wo du sie findest, was sie beim Pfandleiher bringen und wie viele Sets du für 100 Prozent brauchst. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
-      "link": "https://palmbandits.com/guides/gta-6-sammelkarten-alle-sets-belohnungen/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-sammelkarten-alle-sets-belohnungen",
-      "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 Sammelkarten\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
-      "design": {
-        "type": "guide",
-        "headline": "GTA 6 Sammelkarten",
-        "text": "GTA 6 Sammelkarten erklärt: 18 Sets, 480 Karten, wo du sie findest, was sie beim Pfandleiher bringen und wie viele Sets du für 100 Prozent brauchst.",
-        "bullets": [
-          "Wie viele Sammelkarten gibt es in GTA 6?",
-          "Wie viele Sets brauchst du?",
-          "Wo findest du Sammelkarten?",
-          "Wie verfolgst du deinen Fortschritt?",
-          "Sollst du Sammelkarten verkaufen?"
-        ],
-        "gameName": "GTA 6",
-        "difficulty": "Mittel",
-        "cta": "Ganzen Guide lesen »",
-        "domain": "palmbandits.com",
-        "stars": 4
-      },
-      "imagePath": "automation/pinterest/out/guide-gta-6-sammelkarten-alle-sets-belohnungen.png",
-      "createdAt": "2026-12-23T12:12:11.694Z"
-    },
-    {
-      "id": "fact-gta5-pc-petition",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA 5 Fakt: 728.144 Unterschriften für GTA V am PC",
-      "description": "Fans wollten GTA V unbedingt auf dem PC. Ihre Petition auf Change.org kam bis Juni 2014 auf 728.144 Unterschriften. Guinness-Weltrekord für eine Videospiel-Petition! Quelle: Guinness World Records: Most signatures for a videogame petition. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta5 #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-5/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta5-pc-petition",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA 5: \"728.144 Unterschriften für GTA V am PC\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "728.144 Unterschriften für GTA V am PC",
-        "text": "Fans wollten GTA V unbedingt auf dem PC. Ihre Petition auf Change.org kam bis Juni 2014 auf 728.144 Unterschriften. Guinness-Weltrekord für eine Videospiel-Petition!",
-        "source": "Guinness World Records: Most signatures for a videogame petition",
-        "gameName": "GTA 5",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-gta5-pc-petition.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "tips-gta-6-sammelkarten-alle-sets-belohnungen",
-      "type": "tips",
-      "board": "tipps",
-      "title": "GTA 6 Sammelkarten: 6 versteckte Orte auf einen Blick",
-      "description": "6 versteckte Orte für GTA 6 kompakt zusammengefasst: Wie viele Sammelkarten gibt es in GTA 6?, Wie viele Sets brauchst du?, Wo findest du Sammelkarten? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
-      "link": "https://palmbandits.com/guides/gta-6-sammelkarten-alle-sets-belohnungen/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-sammelkarten-alle-sets-belohnungen",
-      "altText": "Liste mit 6 versteckte Orte für GTA 6: Wie viele Sammelkarten gibt es in GTA 6?, Wie viele Sets brauchst du?, Wo findest du Sammelkarten?, Wie verfolgst du deinen Fortschritt?, Sollst du Sammelkarten verkaufen?, Kann man Karten verpassen?.",
-      "design": {
-        "type": "tips",
-        "headline": "GTA 6 Sammelkarten",
-        "bullets": [
-          "Wie viele Sammelkarten gibt es in GTA 6?",
-          "Wie viele Sets brauchst du?",
-          "Wo findest du Sammelkarten?",
-          "Wie verfolgst du deinen Fortschritt?",
-          "Sollst du Sammelkarten verkaufen?",
-          "Kann man Karten verpassen?"
-        ],
-        "count": 6,
-        "word": "ORTE",
-        "gameName": "GTA 6",
-        "cta": "Alle Details im Guide »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/tips-gta-6-sammelkarten-alle-sets-belohnungen.png",
-      "createdAt": "2026-12-23T12:12:11.694Z"
     },
     {
       "id": "fact-gta6-trailer-rekord",
@@ -1753,6 +1753,102 @@
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
+      "id": "guide-gta-6-sammelkarten-alle-sets-belohnungen",
+      "type": "guide",
+      "board": "guides",
+      "title": "GTA 6 Sammelkarten: Alle 18 Sets, Preise und 100 Prozent",
+      "description": "GTA 6 Sammelkarten erklärt: 18 Sets, 480 Karten, wo du sie findest, was sie beim Pfandleiher bringen und wie viele Sets du für 100 Prozent brauchst. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
+      "link": "https://palmbandits.com/guides/gta-6-sammelkarten-alle-sets-belohnungen/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-sammelkarten-alle-sets-belohnungen",
+      "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 Sammelkarten\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
+      "design": {
+        "type": "guide",
+        "headline": "GTA 6 Sammelkarten",
+        "text": "GTA 6 Sammelkarten erklärt: 18 Sets, 480 Karten, wo du sie findest, was sie beim Pfandleiher bringen und wie viele Sets du für 100 Prozent brauchst.",
+        "bullets": [
+          "Wie viele Sammelkarten gibt es in GTA 6?",
+          "Wie viele Sets brauchst du?",
+          "Wo findest du Sammelkarten?",
+          "Wie verfolgst du deinen Fortschritt?",
+          "Sollst du Sammelkarten verkaufen?"
+        ],
+        "gameName": "GTA 6",
+        "difficulty": "Mittel",
+        "cta": "Ganzen Guide lesen »",
+        "domain": "palmbandits.com",
+        "stars": 4
+      },
+      "imagePath": "automation/pinterest/out/guide-gta-6-sammelkarten-alle-sets-belohnungen.png",
+      "createdAt": "2026-12-23T12:12:11.694Z"
+    },
+    {
+      "id": "fact-sa-mond",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA San Andreas Fakt: Schieß auf den Mond. Wirklich!",
+      "description": "In San Andreas kann man mit dem Scharfschützengewehr auf den Mond zielen. Jeder Treffer verändert seine Größe am Nachthimmel. Quelle: GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 7). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gtasanandreas #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-san-andreas/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-sa-mond",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA San Andreas: \"Schieß auf den Mond. Wirklich!\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "Schieß auf den Mond. Wirklich!",
+        "text": "In San Andreas kann man mit dem Scharfschützengewehr auf den Mond zielen. Jeder Treffer verändert seine Größe am Nachthimmel.",
+        "source": "GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 7)",
+        "gameName": "GTA San Andreas",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-sa-mond.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
+      "id": "tips-gta-6-sammelkarten-alle-sets-belohnungen",
+      "type": "tips",
+      "board": "tipps",
+      "title": "GTA 6 Sammelkarten: 6 versteckte Orte auf einen Blick",
+      "description": "6 versteckte Orte für GTA 6 kompakt zusammengefasst: Wie viele Sammelkarten gibt es in GTA 6?, Wie viele Sets brauchst du?, Wo findest du Sammelkarten? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
+      "link": "https://palmbandits.com/guides/gta-6-sammelkarten-alle-sets-belohnungen/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-sammelkarten-alle-sets-belohnungen",
+      "altText": "Liste mit 6 versteckte Orte für GTA 6: Wie viele Sammelkarten gibt es in GTA 6?, Wie viele Sets brauchst du?, Wo findest du Sammelkarten?, Wie verfolgst du deinen Fortschritt?, Sollst du Sammelkarten verkaufen?, Kann man Karten verpassen?.",
+      "design": {
+        "type": "tips",
+        "headline": "GTA 6 Sammelkarten",
+        "bullets": [
+          "Wie viele Sammelkarten gibt es in GTA 6?",
+          "Wie viele Sets brauchst du?",
+          "Wo findest du Sammelkarten?",
+          "Wie verfolgst du deinen Fortschritt?",
+          "Sollst du Sammelkarten verkaufen?",
+          "Kann man Karten verpassen?"
+        ],
+        "count": 6,
+        "word": "ORTE",
+        "gameName": "GTA 6",
+        "cta": "Alle Details im Guide »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/tips-gta-6-sammelkarten-alle-sets-belohnungen.png",
+      "createdAt": "2026-12-23T12:12:11.694Z"
+    },
+    {
+      "id": "fact-vc-vorbilder",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA Vice City Fakt: Diese Filme und Serien stecken in Vice City",
+      "description": "Vice City spielt 1986 in einer Miami-Parodie. Als Vorbilder gelten Filme wie Scarface und Carlito's Way, vor allem aber die TV-Serie Miami Vice. Quelle: Wikipedia (en): Grand Theft Auto: Vice City. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gtavicecity #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/gta-vice-city/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-vc-vorbilder",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA Vice City: \"Diese Filme und Serien stecken in Vice City\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "Diese Filme und Serien stecken in Vice City",
+        "text": "Vice City spielt 1986 in einer Miami-Parodie. Als Vorbilder gelten Filme wie Scarface und Carlito's Way, vor allem aber die TV-Serie Miami Vice.",
+        "source": "Wikipedia (en): Grand Theft Auto: Vice City",
+        "gameName": "GTA Vice City",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-vc-vorbilder.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
       "id": "guide-gta-6-beste-einstellungen-ps5-xbox",
       "type": "guide",
       "board": "tipps",
@@ -1781,23 +1877,23 @@
       "createdAt": "2026-12-22T19:53:25.903Z"
     },
     {
-      "id": "fact-sa-mond",
+      "id": "fact-dma-design-dundee",
       "type": "fact",
       "board": "fakten",
-      "title": "GTA San Andreas Fakt: Schieß auf den Mond. Wirklich!",
-      "description": "In San Andreas kann man mit dem Scharfschützengewehr auf den Mond zielen. Jeder Treffer verändert seine Größe am Nachthimmel. Quelle: GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 7). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gtasanandreas #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-san-andreas/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-sa-mond",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA San Andreas: \"Schieß auf den Mond. Wirklich!\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "title": "GTA Fakt: GTA kommt aus Schottland",
+      "description": "Das Studio hinter GTA gründete David Jones 1988 als DMA Design in Dundee. Vor GTA landete es mit Lemmings einen Welthit. Seit 2002 heißt es Rockstar North. Quelle: Wikipedia (en): Rockstar North. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-dma-design-dundee",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"GTA kommt aus Schottland\" in großer Schrift, darunter der Fakt und die Quelle.",
       "design": {
         "type": "fact",
-        "headline": "Schieß auf den Mond. Wirklich!",
-        "text": "In San Andreas kann man mit dem Scharfschützengewehr auf den Mond zielen. Jeder Treffer verändert seine Größe am Nachthimmel.",
-        "source": "GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 7)",
-        "gameName": "GTA San Andreas",
+        "headline": "GTA kommt aus Schottland",
+        "text": "Das Studio hinter GTA gründete David Jones 1988 als DMA Design in Dundee. Vor GTA landete es mit Lemmings einen Welthit. Seit 2002 heißt es Rockstar North.",
+        "source": "Wikipedia (en): Rockstar North",
+        "gameName": "GTA",
         "cta": "Mehr GTA-Wissen »",
         "domain": "palmbandits.com"
       },
-      "imagePath": "automation/pinterest/out/fact-sa-mond.png",
+      "imagePath": "automation/pinterest/out/fact-dma-design-dundee.png",
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
@@ -1827,102 +1923,6 @@
       },
       "imagePath": "automation/pinterest/out/tips-gta-6-beste-einstellungen-ps5-xbox.png",
       "createdAt": "2026-12-22T19:53:25.903Z"
-    },
-    {
-      "id": "fact-vc-vorbilder",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA Vice City Fakt: Diese Filme und Serien stecken in Vice City",
-      "description": "Vice City spielt 1986 in einer Miami-Parodie. Als Vorbilder gelten Filme wie Scarface und Carlito's Way, vor allem aber die TV-Serie Miami Vice. Quelle: Wikipedia (en): Grand Theft Auto: Vice City. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gtavicecity #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/gta-vice-city/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-vc-vorbilder",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA Vice City: \"Diese Filme und Serien stecken in Vice City\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "Diese Filme und Serien stecken in Vice City",
-        "text": "Vice City spielt 1986 in einer Miami-Parodie. Als Vorbilder gelten Filme wie Scarface und Carlito's Way, vor allem aber die TV-Serie Miami Vice.",
-        "source": "Wikipedia (en): Grand Theft Auto: Vice City",
-        "gameName": "GTA Vice City",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-vc-vorbilder.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "guide-gta-6-gestohlene-autos-behalten-registrieren-garage",
-      "type": "guide",
-      "board": "tipps",
-      "title": "GTA 6 gestohlene Autos behalten: Registrieren und Garage",
-      "description": "GTA 6 gestohlene Autos behalten: Tracker scannen, bei Moses registrieren und in der Garage parken. Mit Garagenpreisen, Slots und Hilfe bei Beschlagnahmung. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
-      "link": "https://palmbandits.com/guides/gta-6-gestohlene-autos-behalten-registrieren-garage/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-gestohlene-autos-behalten-registrieren-garage",
-      "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 gestohlene Autos behalten\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
-      "design": {
-        "type": "guide",
-        "headline": "GTA 6 gestohlene Autos behalten",
-        "text": "GTA 6 gestohlene Autos behalten: Tracker scannen, bei Moses registrieren und in der Garage parken. Mit Garagenpreisen, Slots und Hilfe bei Beschlagnahmung.",
-        "bullets": [
-          "Wie registriert man ein gestohlenes Auto in GTA 6?",
-          "Was ist mit Autos mit Tracker?",
-          "Wie funktionieren Garagen in GTA 6?",
-          "Wie viele Autos kannst du besitzen?",
-          "Was tun, wenn die Garage voll ist?"
-        ],
-        "gameName": "GTA 6",
-        "difficulty": "Leicht",
-        "cta": "Ganzen Guide lesen »",
-        "domain": "palmbandits.com",
-        "stars": 4
-      },
-      "imagePath": "automation/pinterest/out/guide-gta-6-gestohlene-autos-behalten-registrieren-garage.png",
-      "createdAt": "2026-12-22T12:36:13.830Z"
-    },
-    {
-      "id": "fact-dma-design-dundee",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA Fakt: GTA kommt aus Schottland",
-      "description": "Das Studio hinter GTA gründete David Jones 1988 als DMA Design in Dundee. Vor GTA landete es mit Lemmings einen Welthit. Seit 2002 heißt es Rockstar North. Quelle: Wikipedia (en): Rockstar North. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-dma-design-dundee",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"GTA kommt aus Schottland\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "GTA kommt aus Schottland",
-        "text": "Das Studio hinter GTA gründete David Jones 1988 als DMA Design in Dundee. Vor GTA landete es mit Lemmings einen Welthit. Seit 2002 heißt es Rockstar North.",
-        "source": "Wikipedia (en): Rockstar North",
-        "gameName": "GTA",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-dma-design-dundee.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "tips-gta-6-gestohlene-autos-behalten-registrieren-garage",
-      "type": "tips",
-      "board": "tipps",
-      "title": "GTA 6 gestohlene Autos behalten: 6 Tipps auf einen Blick",
-      "description": "6 Tipps für GTA 6 kompakt zusammengefasst: Wie registriert man ein gestohlenes Auto in GTA 6?, Was ist mit Autos mit Tracker?, Wie funktionieren Garagen in GTA 6? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
-      "link": "https://palmbandits.com/guides/gta-6-gestohlene-autos-behalten-registrieren-garage/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-gestohlene-autos-behalten-registrieren-garage",
-      "altText": "Liste mit 6 Tipps für GTA 6: Wie registriert man ein gestohlenes Auto in GTA 6?, Was ist mit Autos mit Tracker?, Wie funktionieren Garagen in GTA 6?, Wie viele Autos kannst du besitzen?, Was tun, wenn die Garage voll ist?, Kann man ein Auto auch ohne Registrierung behalten?.",
-      "design": {
-        "type": "tips",
-        "headline": "GTA 6 gestohlene Autos behalten",
-        "bullets": [
-          "Wie registriert man ein gestohlenes Auto in GTA 6?",
-          "Was ist mit Autos mit Tracker?",
-          "Wie funktionieren Garagen in GTA 6?",
-          "Wie viele Autos kannst du besitzen?",
-          "Was tun, wenn die Garage voll ist?",
-          "Kann man ein Auto auch ohne Registrierung behalten?"
-        ],
-        "count": 6,
-        "word": "TIPPS",
-        "gameName": "GTA 6",
-        "cta": "Alle Details im Guide »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/tips-gta-6-gestohlene-autos-behalten-registrieren-garage.png",
-      "createdAt": "2026-12-22T12:36:13.830Z"
     },
     {
       "id": "fact-gta4-statue-of-happiness",
@@ -1985,6 +1985,102 @@
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
+      "id": "guide-gta-6-gestohlene-autos-behalten-registrieren-garage",
+      "type": "guide",
+      "board": "tipps",
+      "title": "GTA 6 gestohlene Autos behalten: Registrieren und Garage",
+      "description": "GTA 6 gestohlene Autos behalten: Tracker scannen, bei Moses registrieren und in der Garage parken. Mit Garagenpreisen, Slots und Hilfe bei Beschlagnahmung. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
+      "link": "https://palmbandits.com/guides/gta-6-gestohlene-autos-behalten-registrieren-garage/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-gestohlene-autos-behalten-registrieren-garage",
+      "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 gestohlene Autos behalten\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
+      "design": {
+        "type": "guide",
+        "headline": "GTA 6 gestohlene Autos behalten",
+        "text": "GTA 6 gestohlene Autos behalten: Tracker scannen, bei Moses registrieren und in der Garage parken. Mit Garagenpreisen, Slots und Hilfe bei Beschlagnahmung.",
+        "bullets": [
+          "Wie registriert man ein gestohlenes Auto in GTA 6?",
+          "Was ist mit Autos mit Tracker?",
+          "Wie funktionieren Garagen in GTA 6?",
+          "Wie viele Autos kannst du besitzen?",
+          "Was tun, wenn die Garage voll ist?"
+        ],
+        "gameName": "GTA 6",
+        "difficulty": "Leicht",
+        "cta": "Ganzen Guide lesen »",
+        "domain": "palmbandits.com",
+        "stars": 4
+      },
+      "imagePath": "automation/pinterest/out/guide-gta-6-gestohlene-autos-behalten-registrieren-garage.png",
+      "createdAt": "2026-12-22T12:36:13.830Z"
+    },
+    {
+      "id": "fact-dma-ein-pfund",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA Fakt: Das GTA-Studio für 1 Pfund gekauft",
+      "description": "Take-Two kaufte DMA Design im September 1999 für symbolische 1 Pfund von Infogrames, übernahm dabei aber 12,3 Millionen US-Dollar Schulden. Quelle: Wikipedia (en): Rockstar North. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-dma-ein-pfund",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Das GTA-Studio für 1 Pfund gekauft\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "Das GTA-Studio für 1 Pfund gekauft",
+        "text": "Take-Two kaufte DMA Design im September 1999 für symbolische 1 Pfund von Infogrames, übernahm dabei aber 12,3 Millionen US-Dollar Schulden.",
+        "source": "Wikipedia (en): Rockstar North",
+        "gameName": "GTA",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-dma-ein-pfund.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
+      "id": "tips-gta-6-gestohlene-autos-behalten-registrieren-garage",
+      "type": "tips",
+      "board": "tipps",
+      "title": "GTA 6 gestohlene Autos behalten: 6 Tipps auf einen Blick",
+      "description": "6 Tipps für GTA 6 kompakt zusammengefasst: Wie registriert man ein gestohlenes Auto in GTA 6?, Was ist mit Autos mit Tracker?, Wie funktionieren Garagen in GTA 6? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
+      "link": "https://palmbandits.com/guides/gta-6-gestohlene-autos-behalten-registrieren-garage/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-gestohlene-autos-behalten-registrieren-garage",
+      "altText": "Liste mit 6 Tipps für GTA 6: Wie registriert man ein gestohlenes Auto in GTA 6?, Was ist mit Autos mit Tracker?, Wie funktionieren Garagen in GTA 6?, Wie viele Autos kannst du besitzen?, Was tun, wenn die Garage voll ist?, Kann man ein Auto auch ohne Registrierung behalten?.",
+      "design": {
+        "type": "tips",
+        "headline": "GTA 6 gestohlene Autos behalten",
+        "bullets": [
+          "Wie registriert man ein gestohlenes Auto in GTA 6?",
+          "Was ist mit Autos mit Tracker?",
+          "Wie funktionieren Garagen in GTA 6?",
+          "Wie viele Autos kannst du besitzen?",
+          "Was tun, wenn die Garage voll ist?",
+          "Kann man ein Auto auch ohne Registrierung behalten?"
+        ],
+        "count": 6,
+        "word": "TIPPS",
+        "gameName": "GTA 6",
+        "cta": "Alle Details im Guide »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/tips-gta-6-gestohlene-autos-behalten-registrieren-garage.png",
+      "createdAt": "2026-12-22T12:36:13.830Z"
+    },
+    {
+      "id": "fact-gta-london-1969",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA Fakt: Als GTA nach London zog",
+      "description": "GTA London 1969 erschien am 30. April 1999 als Erweiterung zum ersten GTA. Sogar der Slang ist britisch: Bei einer Festnahme heißt es „Nicked“ statt „Busted“. Quelle: Wikipedia (en): Grand Theft Auto: London 1969. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta-london-1969",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Als GTA nach London zog\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "Als GTA nach London zog",
+        "text": "GTA London 1969 erschien am 30. April 1999 als Erweiterung zum ersten GTA. Sogar der Slang ist britisch: Bei einer Festnahme heißt es „Nicked“ statt „Busted“.",
+        "source": "Wikipedia (en): Grand Theft Auto: London 1969",
+        "gameName": "GTA",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-gta-london-1969.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
       "id": "guide-gta-6-zielhilfe-lock-on-zielmodus-erklaert",
       "type": "guide",
       "board": "tipps",
@@ -2013,23 +2109,23 @@
       "createdAt": "2026-12-21T21:38:24.455Z"
     },
     {
-      "id": "fact-dma-ein-pfund",
+      "id": "fact-gta-pisswasser",
       "type": "fact",
       "board": "fakten",
-      "title": "GTA Fakt: Das GTA-Studio für 1 Pfund gekauft",
-      "description": "Take-Two kaufte DMA Design im September 1999 für symbolische 1 Pfund von Infogrames, übernahm dabei aber 12,3 Millionen US-Dollar Schulden. Quelle: Wikipedia (en): Rockstar North. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-dma-ein-pfund",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Das GTA-Studio für 1 Pfund gekauft\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "title": "GTA Fakt: Das deutsche Bier aus der GTA-Welt",
+      "description": "In der GTA-Welt gibt es das deutsche Bier Pisswasser. Sein Slogan „You're in, for a good time!“ ist doppeldeutig: Mit Komma klingt er nach einer langen Haftstrafe. Quelle: GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 6). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta-pisswasser",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Das deutsche Bier aus der GTA-Welt\" in großer Schrift, darunter der Fakt und die Quelle.",
       "design": {
         "type": "fact",
-        "headline": "Das GTA-Studio für 1 Pfund gekauft",
-        "text": "Take-Two kaufte DMA Design im September 1999 für symbolische 1 Pfund von Infogrames, übernahm dabei aber 12,3 Millionen US-Dollar Schulden.",
-        "source": "Wikipedia (en): Rockstar North",
+        "headline": "Das deutsche Bier aus der GTA-Welt",
+        "text": "In der GTA-Welt gibt es das deutsche Bier Pisswasser. Sein Slogan „You're in, for a good time!“ ist doppeldeutig: Mit Komma klingt er nach einer langen Haftstrafe.",
+        "source": "GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 6)",
         "gameName": "GTA",
         "cta": "Mehr GTA-Wissen »",
         "domain": "palmbandits.com"
       },
-      "imagePath": "automation/pinterest/out/fact-dma-ein-pfund.png",
+      "imagePath": "automation/pinterest/out/fact-gta-pisswasser.png",
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
@@ -2059,102 +2155,6 @@
       },
       "imagePath": "automation/pinterest/out/tips-gta-6-zielhilfe-lock-on-zielmodus-erklaert.png",
       "createdAt": "2026-12-21T21:38:24.455Z"
-    },
-    {
-      "id": "fact-gta-london-1969",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA Fakt: Als GTA nach London zog",
-      "description": "GTA London 1969 erschien am 30. April 1999 als Erweiterung zum ersten GTA. Sogar der Slang ist britisch: Bei einer Festnahme heißt es „Nicked“ statt „Busted“. Quelle: Wikipedia (en): Grand Theft Auto: London 1969. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta-london-1969",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Als GTA nach London zog\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "Als GTA nach London zog",
-        "text": "GTA London 1969 erschien am 30. April 1999 als Erweiterung zum ersten GTA. Sogar der Slang ist britisch: Bei einer Festnahme heißt es „Nicked“ statt „Busted“.",
-        "source": "Wikipedia (en): Grand Theft Auto: London 1969",
-        "gameName": "GTA",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-gta-london-1969.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "guide-gta-6-kleidung-aussehen-aendern-garderobe",
-      "type": "guide",
-      "board": "tipps",
-      "title": "GTA 6 Kleidung ändern: Garderobe, Kofferraum, Friseur",
-      "description": "GTA 6 Kleidung ändern: So wechselst du Outfits an der Garderobe, im Kofferraum oder in der Umkleide. Dazu Frisuren, Tattoos, Körper und Polizei-Tipps. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
-      "link": "https://palmbandits.com/guides/gta-6-kleidung-aussehen-aendern-garderobe/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-kleidung-aussehen-aendern-garderobe",
-      "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 Kleidung ändern\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
-      "design": {
-        "type": "guide",
-        "headline": "GTA 6 Kleidung ändern",
-        "text": "GTA 6 Kleidung ändern: So wechselst du Outfits an der Garderobe, im Kofferraum oder in der Umkleide. Dazu Frisuren, Tattoos, Körper und Polizei-Tipps.",
-        "bullets": [
-          "Wie wechselst du in GTA 6 die Kleidung?",
-          "Wie speicherst du Outfits und nimmst sie im Auto mit?",
-          "Wo bekommst du Frisur, Tattoo und Make-up?",
-          "Kannst du in GTA 6 deinen Körper verändern?",
-          "Hilft Umziehen gegen die Polizei?"
-        ],
-        "gameName": "GTA 6",
-        "difficulty": "Leicht",
-        "cta": "Ganzen Guide lesen »",
-        "domain": "palmbandits.com",
-        "stars": 4
-      },
-      "imagePath": "automation/pinterest/out/guide-gta-6-kleidung-aussehen-aendern-garderobe.png",
-      "createdAt": "2026-12-21T12:53:12.179Z"
-    },
-    {
-      "id": "fact-gta-pisswasser",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA Fakt: Das deutsche Bier aus der GTA-Welt",
-      "description": "In der GTA-Welt gibt es das deutsche Bier Pisswasser. Sein Slogan „You're in, for a good time!“ ist doppeldeutig: Mit Komma klingt er nach einer langen Haftstrafe. Quelle: GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 6). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta-pisswasser",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Das deutsche Bier aus der GTA-Welt\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "Das deutsche Bier aus der GTA-Welt",
-        "text": "In der GTA-Welt gibt es das deutsche Bier Pisswasser. Sein Slogan „You're in, for a good time!“ ist doppeldeutig: Mit Komma klingt er nach einer langen Haftstrafe.",
-        "source": "GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 6)",
-        "gameName": "GTA",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-gta-pisswasser.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "tips-gta-6-kleidung-aussehen-aendern-garderobe",
-      "type": "tips",
-      "board": "tipps",
-      "title": "GTA 6 Kleidung ändern: 6 Tipps auf einen Blick",
-      "description": "6 Tipps für GTA 6 kompakt zusammengefasst: Wie wechselst du in GTA 6 die Kleidung?, Wie speicherst du Outfits und nimmst sie im Auto mit?, Wo bekommst du Frisur, Tattoo und Make-up? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
-      "link": "https://palmbandits.com/guides/gta-6-kleidung-aussehen-aendern-garderobe/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-kleidung-aussehen-aendern-garderobe",
-      "altText": "Liste mit 6 Tipps für GTA 6: Wie wechselst du in GTA 6 die Kleidung?, Wie speicherst du Outfits und nimmst sie im Auto mit?, Wo bekommst du Frisur, Tattoo und Make-up?, Kannst du in GTA 6 deinen Körper verändern?, Hilft Umziehen gegen die Polizei?, Tipps und typische Fehler.",
-      "design": {
-        "type": "tips",
-        "headline": "GTA 6 Kleidung ändern",
-        "bullets": [
-          "Wie wechselst du in GTA 6 die Kleidung?",
-          "Wie speicherst du Outfits und nimmst sie im Auto mit?",
-          "Wo bekommst du Frisur, Tattoo und Make-up?",
-          "Kannst du in GTA 6 deinen Körper verändern?",
-          "Hilft Umziehen gegen die Polizei?",
-          "Tipps und typische Fehler"
-        ],
-        "count": 6,
-        "word": "TIPPS",
-        "gameName": "GTA 6",
-        "cta": "Alle Details im Guide »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/tips-gta-6-kleidung-aussehen-aendern-garderobe.png",
-      "createdAt": "2026-12-21T12:53:12.179Z"
     },
     {
       "id": "fact-gta-serie-480-millionen",
@@ -2217,6 +2217,102 @@
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
+      "id": "guide-gta-6-kleidung-aussehen-aendern-garderobe",
+      "type": "guide",
+      "board": "tipps",
+      "title": "GTA 6 Kleidung ändern: Garderobe, Kofferraum, Friseur",
+      "description": "GTA 6 Kleidung ändern: So wechselst du Outfits an der Garderobe, im Kofferraum oder in der Umkleide. Dazu Frisuren, Tattoos, Körper und Polizei-Tipps. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
+      "link": "https://palmbandits.com/guides/gta-6-kleidung-aussehen-aendern-garderobe/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-kleidung-aussehen-aendern-garderobe",
+      "altText": "Pin-Grafik zum GTA 6 Guide \"GTA 6 Kleidung ändern\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
+      "design": {
+        "type": "guide",
+        "headline": "GTA 6 Kleidung ändern",
+        "text": "GTA 6 Kleidung ändern: So wechselst du Outfits an der Garderobe, im Kofferraum oder in der Umkleide. Dazu Frisuren, Tattoos, Körper und Polizei-Tipps.",
+        "bullets": [
+          "Wie wechselst du in GTA 6 die Kleidung?",
+          "Wie speicherst du Outfits und nimmst sie im Auto mit?",
+          "Wo bekommst du Frisur, Tattoo und Make-up?",
+          "Kannst du in GTA 6 deinen Körper verändern?",
+          "Hilft Umziehen gegen die Polizei?"
+        ],
+        "gameName": "GTA 6",
+        "difficulty": "Leicht",
+        "cta": "Ganzen Guide lesen »",
+        "domain": "palmbandits.com",
+        "stars": 4
+      },
+      "imagePath": "automation/pinterest/out/guide-gta-6-kleidung-aussehen-aendern-garderobe.png",
+      "createdAt": "2026-12-21T12:53:12.179Z"
+    },
+    {
+      "id": "fact-gta1-polizei-bug",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA Fakt: Dieser Bug machte die GTA-Polizei legendär",
+      "description": "Die Polizei sollte Raser in GTA 1 eigentlich nur sanft abdrängen. Ein KI-Fehler ließ sie stattdessen rammen. Die Tester fanden das so lustig, dass der Bug im Spiel blieb. Quelle: GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta1-polizei-bug",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Dieser Bug machte die GTA-Polizei legendär\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "Dieser Bug machte die GTA-Polizei legendär",
+        "text": "Die Polizei sollte Raser in GTA 1 eigentlich nur sanft abdrängen. Ein KI-Fehler ließ sie stattdessen rammen. Die Tester fanden das so lustig, dass der Bug im Spiel blieb.",
+        "source": "GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie",
+        "gameName": "GTA",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-gta1-polizei-bug.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
+      "id": "tips-gta-6-kleidung-aussehen-aendern-garderobe",
+      "type": "tips",
+      "board": "tipps",
+      "title": "GTA 6 Kleidung ändern: 6 Tipps auf einen Blick",
+      "description": "6 Tipps für GTA 6 kompakt zusammengefasst: Wie wechselst du in GTA 6 die Kleidung?, Wie speicherst du Outfits und nimmst sie im Auto mit?, Wo bekommst du Frisur, Tattoo und Make-up? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
+      "link": "https://palmbandits.com/guides/gta-6-kleidung-aussehen-aendern-garderobe/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-kleidung-aussehen-aendern-garderobe",
+      "altText": "Liste mit 6 Tipps für GTA 6: Wie wechselst du in GTA 6 die Kleidung?, Wie speicherst du Outfits und nimmst sie im Auto mit?, Wo bekommst du Frisur, Tattoo und Make-up?, Kannst du in GTA 6 deinen Körper verändern?, Hilft Umziehen gegen die Polizei?, Tipps und typische Fehler.",
+      "design": {
+        "type": "tips",
+        "headline": "GTA 6 Kleidung ändern",
+        "bullets": [
+          "Wie wechselst du in GTA 6 die Kleidung?",
+          "Wie speicherst du Outfits und nimmst sie im Auto mit?",
+          "Wo bekommst du Frisur, Tattoo und Make-up?",
+          "Kannst du in GTA 6 deinen Körper verändern?",
+          "Hilft Umziehen gegen die Polizei?",
+          "Tipps und typische Fehler"
+        ],
+        "count": 6,
+        "word": "TIPPS",
+        "gameName": "GTA 6",
+        "cta": "Alle Details im Guide »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/tips-gta-6-kleidung-aussehen-aendern-garderobe.png",
+      "createdAt": "2026-12-21T12:53:12.179Z"
+    },
+    {
+      "id": "fact-gta1-race-n-chase",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA Fakt: GTA hieß am Anfang ganz anders",
+      "description": "Die Entwicklung des ersten GTA begann 1995 bei DMA Design in Dundee unter dem Titel Race'n'Chase. Die Idee, einen Polizisten zu spielen, galt schnell als zu langweilig. Quelle: Wikipedia (en): Grand Theft Auto (video game). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta1-race-n-chase",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"GTA hieß am Anfang ganz anders\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "GTA hieß am Anfang ganz anders",
+        "text": "Die Entwicklung des ersten GTA begann 1995 bei DMA Design in Dundee unter dem Titel Race'n'Chase. Die Idee, einen Polizisten zu spielen, galt schnell als zu langweilig.",
+        "source": "Wikipedia (en): Grand Theft Auto (video game)",
+        "gameName": "GTA",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-gta1-race-n-chase.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
       "id": "guide-gta-6-schnellreise-taxi-rydeme-kosten",
       "type": "guide",
       "board": "tipps",
@@ -2245,23 +2341,23 @@
       "createdAt": "2026-12-20T19:58:40.447Z"
     },
     {
-      "id": "fact-gta1-polizei-bug",
+      "id": "fact-gta2-elvis",
       "type": "fact",
       "board": "fakten",
-      "title": "GTA Fakt: Dieser Bug machte die GTA-Polizei legendär",
-      "description": "Die Polizei sollte Raser in GTA 1 eigentlich nur sanft abdrängen. Ein KI-Fehler ließ sie stattdessen rammen. Die Tester fanden das so lustig, dass der Bug im Spiel blieb. Quelle: GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta1-polizei-bug",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Dieser Bug machte die GTA-Polizei legendär\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "title": "GTA Fakt: Elvis has left the Building!",
+      "description": "In GTA 2 ziehen Elvis-Imitatoren im Gänsemarsch durch die Stadt. Laut Handbuch ist es dieselbe Truppe wie in GTA 1, nur wurde sie vom ständigen Überfahren verrückt. Quelle: GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 4). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta2-elvis",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Elvis has left the Building!\" in großer Schrift, darunter der Fakt und die Quelle.",
       "design": {
         "type": "fact",
-        "headline": "Dieser Bug machte die GTA-Polizei legendär",
-        "text": "Die Polizei sollte Raser in GTA 1 eigentlich nur sanft abdrängen. Ein KI-Fehler ließ sie stattdessen rammen. Die Tester fanden das so lustig, dass der Bug im Spiel blieb.",
-        "source": "GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie",
+        "headline": "Elvis has left the Building!",
+        "text": "In GTA 2 ziehen Elvis-Imitatoren im Gänsemarsch durch die Stadt. Laut Handbuch ist es dieselbe Truppe wie in GTA 1, nur wurde sie vom ständigen Überfahren verrückt.",
+        "source": "GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 4)",
         "gameName": "GTA",
         "cta": "Mehr GTA-Wissen »",
         "domain": "palmbandits.com"
       },
-      "imagePath": "automation/pinterest/out/fact-gta1-polizei-bug.png",
+      "imagePath": "automation/pinterest/out/fact-gta2-elvis.png",
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
@@ -2291,102 +2387,6 @@
       },
       "imagePath": "automation/pinterest/out/tips-gta-6-schnellreise-taxi-rydeme-kosten.png",
       "createdAt": "2026-12-20T19:58:40.447Z"
-    },
-    {
-      "id": "fact-gta1-race-n-chase",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA Fakt: GTA hieß am Anfang ganz anders",
-      "description": "Die Entwicklung des ersten GTA begann 1995 bei DMA Design in Dundee unter dem Titel Race'n'Chase. Die Idee, einen Polizisten zu spielen, galt schnell als zu langweilig. Quelle: Wikipedia (en): Grand Theft Auto (video game). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta1-race-n-chase",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"GTA hieß am Anfang ganz anders\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "GTA hieß am Anfang ganz anders",
-        "text": "Die Entwicklung des ersten GTA begann 1995 bei DMA Design in Dundee unter dem Titel Race'n'Chase. Die Idee, einen Polizisten zu spielen, galt schnell als zu langweilig.",
-        "source": "Wikipedia (en): Grand Theft Auto (video game)",
-        "gameName": "GTA",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-gta1-race-n-chase.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "guide-gta-6-beste-controller-einstellungen-zielhilfe",
-      "type": "guide",
-      "board": "tipps",
-      "title": "Beste GTA 6 Controller-Einstellungen: Zielhilfe, Empfindlichkeit",
-      "description": "Beste GTA 6 Controller-Einstellungen: Partial oder Lock-On, Ziel- unter Blickempfindlichkeit und kleine Deadzones. Alle Werte der Guides im Vergleich. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
-      "link": "https://palmbandits.com/guides/gta-6-beste-controller-einstellungen-zielhilfe/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-beste-controller-einstellungen-zielhilfe",
-      "altText": "Pin-Grafik zum GTA 6 Guide \"Beste GTA 6 Controller-Einstellungen\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
-      "design": {
-        "type": "guide",
-        "headline": "Beste GTA 6 Controller-Einstellungen",
-        "text": "Beste GTA 6 Controller-Einstellungen: Partial oder Lock-On, Ziel- unter Blickempfindlichkeit und kleine Deadzones. Alle Werte der Guides im Vergleich.",
-        "bullets": [
-          "Welche Controller-Einstellungen sind in GTA 6 am besten?",
-          "Wo stellt man Zielhilfe und Targeting ein?",
-          "Was macht Aim Assist Strength?",
-          "Welche Empfindlichkeit und Deadzone passen?",
-          "Welche weiteren Einstellungen lohnen sich?"
-        ],
-        "gameName": "GTA 6",
-        "difficulty": "Leicht",
-        "cta": "Ganzen Guide lesen »",
-        "domain": "palmbandits.com",
-        "stars": 4
-      },
-      "imagePath": "automation/pinterest/out/guide-gta-6-beste-controller-einstellungen-zielhilfe.png",
-      "createdAt": "2026-12-20T10:44:34.005Z"
-    },
-    {
-      "id": "fact-gta2-elvis",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA Fakt: Elvis has left the Building!",
-      "description": "In GTA 2 ziehen Elvis-Imitatoren im Gänsemarsch durch die Stadt. Laut Handbuch ist es dieselbe Truppe wie in GTA 1, nur wurde sie vom ständigen Überfahren verrückt. Quelle: GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 4). Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-gta2-elvis",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Elvis has left the Building!\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "Elvis has left the Building!",
-        "text": "In GTA 2 ziehen Elvis-Imitatoren im Gänsemarsch durch die Stadt. Laut Handbuch ist es dieselbe Truppe wie in GTA 1, nur wurde sie vom ständigen Überfahren verrückt.",
-        "source": "GameStar: Grand Theft Auto, 50 (kuriose) Fakten zur GTA-Serie (Seite 4)",
-        "gameName": "GTA",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-gta2-elvis.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "tips-gta-6-beste-controller-einstellungen-zielhilfe",
-      "type": "tips",
-      "board": "tipps",
-      "title": "Beste GTA 6 Controller-Einstellungen: 6 Tipps auf einen Blick",
-      "description": "6 Tipps für GTA 6 kompakt zusammengefasst: Welche Controller-Einstellungen sind in GTA 6 am besten?, Wo stellt man Zielhilfe und Targeting ein?, Was macht Aim Assist Strength? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
-      "link": "https://palmbandits.com/guides/gta-6-beste-controller-einstellungen-zielhilfe/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-beste-controller-einstellungen-zielhilfe",
-      "altText": "Liste mit 6 Tipps für GTA 6: Welche Controller-Einstellungen sind in GTA 6 am besten?, Wo stellt man Zielhilfe und Targeting ein?, Was macht Aim Assist Strength?, Welche Empfindlichkeit und Deadzone passen?, Welche weiteren Einstellungen lohnen sich?, Tipps und typische Fehler.",
-      "design": {
-        "type": "tips",
-        "headline": "Beste GTA 6 Controller-Einstellungen",
-        "bullets": [
-          "Welche Controller-Einstellungen sind in GTA 6 am besten?",
-          "Wo stellt man Zielhilfe und Targeting ein?",
-          "Was macht Aim Assist Strength?",
-          "Welche Empfindlichkeit und Deadzone passen?",
-          "Welche weiteren Einstellungen lohnen sich?",
-          "Tipps und typische Fehler"
-        ],
-        "count": 6,
-        "word": "TIPPS",
-        "gameName": "GTA 6",
-        "cta": "Alle Details im Guide »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/tips-gta-6-beste-controller-einstellungen-zielhilfe.png",
-      "createdAt": "2026-12-20T10:44:34.005Z"
     },
     {
       "id": "fact-gta2-kurzfilm",
@@ -2449,6 +2449,102 @@
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
+      "id": "guide-gta-6-beste-controller-einstellungen-zielhilfe",
+      "type": "guide",
+      "board": "tipps",
+      "title": "Beste GTA 6 Controller-Einstellungen: Zielhilfe, Empfindlichkeit",
+      "description": "Beste GTA 6 Controller-Einstellungen: Partial oder Lock-On, Ziel- unter Blickempfindlichkeit und kleine Deadzones. Alle Werte der Guides im Vergleich. Den kompletten Guide mit allen Schritten findest du auf Palm Bandits, der deutschen GTA-Community. #gta6 #gtaguide #gtatipps",
+      "link": "https://palmbandits.com/guides/gta-6-beste-controller-einstellungen-zielhilfe/?utm_source=pinterest&utm_medium=social&utm_campaign=guide&utm_content=guide-gta-6-beste-controller-einstellungen-zielhilfe",
+      "altText": "Pin-Grafik zum GTA 6 Guide \"Beste GTA 6 Controller-Einstellungen\" mit 5 nummerierten Punkten auf dunklem Hintergrund mit Sonnenuntergangs-Farbverlauf und fünf Sternen.",
+      "design": {
+        "type": "guide",
+        "headline": "Beste GTA 6 Controller-Einstellungen",
+        "text": "Beste GTA 6 Controller-Einstellungen: Partial oder Lock-On, Ziel- unter Blickempfindlichkeit und kleine Deadzones. Alle Werte der Guides im Vergleich.",
+        "bullets": [
+          "Welche Controller-Einstellungen sind in GTA 6 am besten?",
+          "Wo stellt man Zielhilfe und Targeting ein?",
+          "Was macht Aim Assist Strength?",
+          "Welche Empfindlichkeit und Deadzone passen?",
+          "Welche weiteren Einstellungen lohnen sich?"
+        ],
+        "gameName": "GTA 6",
+        "difficulty": "Leicht",
+        "cta": "Ganzen Guide lesen »",
+        "domain": "palmbandits.com",
+        "stars": 4
+      },
+      "imagePath": "automation/pinterest/out/guide-gta-6-beste-controller-einstellungen-zielhilfe.png",
+      "createdAt": "2026-12-20T10:44:34.005Z"
+    },
+    {
+      "id": "fact-lcs-handheld",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA Fakt: Das erste 3D-GTA für unterwegs",
+      "description": "Liberty City Stories erschien im Oktober 2005 für die PSP und war das erste 3D-GTA für Handhelds. Die PSP-Version verkaufte sich laut Take-Two bis März 2008 über 8 Millionen Mal. Quelle: Wikipedia (en): Grand Theft Auto: Liberty City Stories. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-lcs-handheld",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Das erste 3D-GTA für unterwegs\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "Das erste 3D-GTA für unterwegs",
+        "text": "Liberty City Stories erschien im Oktober 2005 für die PSP und war das erste 3D-GTA für Handhelds. Die PSP-Version verkaufte sich laut Take-Two bis März 2008 über 8 Millionen Mal.",
+        "source": "Wikipedia (en): Grand Theft Auto: Liberty City Stories",
+        "gameName": "GTA",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-lcs-handheld.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
+      "id": "tips-gta-6-beste-controller-einstellungen-zielhilfe",
+      "type": "tips",
+      "board": "tipps",
+      "title": "Beste GTA 6 Controller-Einstellungen: 6 Tipps auf einen Blick",
+      "description": "6 Tipps für GTA 6 kompakt zusammengefasst: Welche Controller-Einstellungen sind in GTA 6 am besten?, Wo stellt man Zielhilfe und Targeting ein?, Was macht Aim Assist Strength? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
+      "link": "https://palmbandits.com/guides/gta-6-beste-controller-einstellungen-zielhilfe/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-beste-controller-einstellungen-zielhilfe",
+      "altText": "Liste mit 6 Tipps für GTA 6: Welche Controller-Einstellungen sind in GTA 6 am besten?, Wo stellt man Zielhilfe und Targeting ein?, Was macht Aim Assist Strength?, Welche Empfindlichkeit und Deadzone passen?, Welche weiteren Einstellungen lohnen sich?, Tipps und typische Fehler.",
+      "design": {
+        "type": "tips",
+        "headline": "Beste GTA 6 Controller-Einstellungen",
+        "bullets": [
+          "Welche Controller-Einstellungen sind in GTA 6 am besten?",
+          "Wo stellt man Zielhilfe und Targeting ein?",
+          "Was macht Aim Assist Strength?",
+          "Welche Empfindlichkeit und Deadzone passen?",
+          "Welche weiteren Einstellungen lohnen sich?",
+          "Tipps und typische Fehler"
+        ],
+        "count": 6,
+        "word": "TIPPS",
+        "gameName": "GTA 6",
+        "cta": "Alle Details im Guide »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/tips-gta-6-beste-controller-einstellungen-zielhilfe.png",
+      "createdAt": "2026-12-20T10:44:34.005Z"
+    },
+    {
+      "id": "fact-vcs-99-luftballons",
+      "type": "fact",
+      "board": "fakten",
+      "title": "GTA Fakt: 99 Luftballons in Vice City",
+      "description": "In Vice City Stories sind 99 rote Ballons versteckt. Eine Anspielung auf Nenas Hit „99 Luftballons“ von 1984, der schon im Soundtrack von Vice City lief. Quelle: Wikipedia (en): Grand Theft Auto: Vice City Stories. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-vcs-99-luftballons",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"99 Luftballons in Vice City\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "design": {
+        "type": "fact",
+        "headline": "99 Luftballons in Vice City",
+        "text": "In Vice City Stories sind 99 rote Ballons versteckt. Eine Anspielung auf Nenas Hit „99 Luftballons“ von 1984, der schon im Soundtrack von Vice City lief.",
+        "source": "Wikipedia (en): Grand Theft Auto: Vice City Stories",
+        "gameName": "GTA",
+        "cta": "Mehr GTA-Wissen »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/fact-vcs-99-luftballons.png",
+      "createdAt": "2026-11-18T02:52:14.196Z"
+    },
+    {
       "id": "guide-gta-6-verpassbare-inhalte-point-of-no-return",
       "type": "guide",
       "board": "tipps",
@@ -2477,23 +2573,23 @@
       "createdAt": "2026-12-19T10:41:06.134Z"
     },
     {
-      "id": "fact-lcs-handheld",
+      "id": "fact-vcs-phil-collins",
       "type": "fact",
       "board": "fakten",
-      "title": "GTA Fakt: Das erste 3D-GTA für unterwegs",
-      "description": "Liberty City Stories erschien im Oktober 2005 für die PSP und war das erste 3D-GTA für Handhelds. Die PSP-Version verkaufte sich laut Take-Two bis März 2008 über 8 Millionen Mal. Quelle: Wikipedia (en): Grand Theft Auto: Liberty City Stories. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-lcs-handheld",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Das erste 3D-GTA für unterwegs\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "title": "GTA Fakt: Phil Collins spielt in GTA mit",
+      "description": "In Vice City Stories tritt Phil Collins als er selbst auf. Held Vic Vance muss ihn vor Auftragskillern beschützen, auch während seines Konzerts in Vice City. Quelle: Wikipedia (en): Grand Theft Auto: Vice City Stories. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-vcs-phil-collins",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Phil Collins spielt in GTA mit\" in großer Schrift, darunter der Fakt und die Quelle.",
       "design": {
         "type": "fact",
-        "headline": "Das erste 3D-GTA für unterwegs",
-        "text": "Liberty City Stories erschien im Oktober 2005 für die PSP und war das erste 3D-GTA für Handhelds. Die PSP-Version verkaufte sich laut Take-Two bis März 2008 über 8 Millionen Mal.",
-        "source": "Wikipedia (en): Grand Theft Auto: Liberty City Stories",
+        "headline": "Phil Collins spielt in GTA mit",
+        "text": "In Vice City Stories tritt Phil Collins als er selbst auf. Held Vic Vance muss ihn vor Auftragskillern beschützen, auch während seines Konzerts in Vice City.",
+        "source": "Wikipedia (en): Grand Theft Auto: Vice City Stories",
         "gameName": "GTA",
         "cta": "Mehr GTA-Wissen »",
         "domain": "palmbandits.com"
       },
-      "imagePath": "automation/pinterest/out/fact-lcs-handheld.png",
+      "imagePath": "automation/pinterest/out/fact-vcs-phil-collins.png",
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
@@ -2525,23 +2621,23 @@
       "createdAt": "2026-12-19T10:41:06.134Z"
     },
     {
-      "id": "fact-vcs-99-luftballons",
+      "id": "fact-vcs-vic-vance",
       "type": "fact",
       "board": "fakten",
-      "title": "GTA Fakt: 99 Luftballons in Vice City",
-      "description": "In Vice City Stories sind 99 rote Ballons versteckt. Eine Anspielung auf Nenas Hit „99 Luftballons“ von 1984, der schon im Soundtrack von Vice City lief. Quelle: Wikipedia (en): Grand Theft Auto: Vice City Stories. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-vcs-99-luftballons",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"99 Luftballons in Vice City\" in großer Schrift, darunter der Fakt und die Quelle.",
+      "title": "GTA Fakt: Victor Vance: der Bruder von Lance",
+      "description": "Vice City Stories spielt 1984, zwei Jahre vor Vice City. Held Victor Vance ist der Bruder von Lance Vance, den Fans aus Vice City kennen. Quelle: Wikipedia (en): Grand Theft Auto: Vice City Stories. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
+      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-vcs-vic-vance",
+      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Victor Vance: der Bruder von Lance\" in großer Schrift, darunter der Fakt und die Quelle.",
       "design": {
         "type": "fact",
-        "headline": "99 Luftballons in Vice City",
-        "text": "In Vice City Stories sind 99 rote Ballons versteckt. Eine Anspielung auf Nenas Hit „99 Luftballons“ von 1984, der schon im Soundtrack von Vice City lief.",
+        "headline": "Victor Vance: der Bruder von Lance",
+        "text": "Vice City Stories spielt 1984, zwei Jahre vor Vice City. Held Victor Vance ist der Bruder von Lance Vance, den Fans aus Vice City kennen.",
         "source": "Wikipedia (en): Grand Theft Auto: Vice City Stories",
         "gameName": "GTA",
         "cta": "Mehr GTA-Wissen »",
         "domain": "palmbandits.com"
       },
-      "imagePath": "automation/pinterest/out/fact-vcs-99-luftballons.png",
+      "imagePath": "automation/pinterest/out/fact-vcs-vic-vance.png",
       "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
@@ -2571,74 +2667,6 @@
       },
       "imagePath": "automation/pinterest/out/guide-gta-6-missionsliste-kapitel-wie-viele-missionen.png",
       "createdAt": "2026-12-18T21:52:37.013Z"
-    },
-    {
-      "id": "fact-vcs-phil-collins",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA Fakt: Phil Collins spielt in GTA mit",
-      "description": "In Vice City Stories tritt Phil Collins als er selbst auf. Held Vic Vance muss ihn vor Auftragskillern beschützen, auch während seines Konzerts in Vice City. Quelle: Wikipedia (en): Grand Theft Auto: Vice City Stories. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-vcs-phil-collins",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Phil Collins spielt in GTA mit\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "Phil Collins spielt in GTA mit",
-        "text": "In Vice City Stories tritt Phil Collins als er selbst auf. Held Vic Vance muss ihn vor Auftragskillern beschützen, auch während seines Konzerts in Vice City.",
-        "source": "Wikipedia (en): Grand Theft Auto: Vice City Stories",
-        "gameName": "GTA",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-vcs-phil-collins.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
-    },
-    {
-      "id": "tips-gta-6-missionsliste-kapitel-wie-viele-missionen",
-      "type": "tips",
-      "board": "tipps",
-      "title": "GTA 6 Missionsliste: 6 Fakten auf einen Blick",
-      "description": "6 Fakten für GTA 6 kompakt zusammengefasst: Wie viele Missionen hat GTA 6?, Warum nennen manche Seiten 93, 100 oder 109 Missionen?, Welche fünf Kapitel hat GTA 6? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
-      "link": "https://palmbandits.com/guides/gta-6-missionsliste-kapitel-wie-viele-missionen/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-missionsliste-kapitel-wie-viele-missionen",
-      "altText": "Liste mit 6 Fakten für GTA 6: Wie viele Missionen hat GTA 6?, Warum nennen manche Seiten 93, 100 oder 109 Missionen?, Welche fünf Kapitel hat GTA 6?, Wo liegen die Points of No Return?, Tipps vor einem Kapitelfinale, Was noch unklar ist.",
-      "design": {
-        "type": "tips",
-        "headline": "GTA 6 Missionsliste",
-        "bullets": [
-          "Wie viele Missionen hat GTA 6?",
-          "Warum nennen manche Seiten 93, 100 oder 109 Missionen?",
-          "Welche fünf Kapitel hat GTA 6?",
-          "Wo liegen die Points of No Return?",
-          "Tipps vor einem Kapitelfinale",
-          "Was noch unklar ist"
-        ],
-        "count": 6,
-        "word": "FAKTEN",
-        "gameName": "GTA 6",
-        "cta": "Alle Details im Guide »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/tips-gta-6-missionsliste-kapitel-wie-viele-missionen.png",
-      "createdAt": "2026-12-18T21:52:37.013Z"
-    },
-    {
-      "id": "fact-vcs-vic-vance",
-      "type": "fact",
-      "board": "fakten",
-      "title": "GTA Fakt: Victor Vance: der Bruder von Lance",
-      "description": "Vice City Stories spielt 1984, zwei Jahre vor Vice City. Held Victor Vance ist der Bruder von Lance Vance, den Fans aus Vice City kennen. Quelle: Wikipedia (en): Grand Theft Auto: Vice City Stories. Mehr GTA-Wissen, Guides und News findest du auf Palm Bandits. #gta #gtafacts #gaming",
-      "link": "https://palmbandits.com/spiele/?utm_source=pinterest&utm_medium=social&utm_campaign=fact&utm_content=fact-vcs-vic-vance",
-      "altText": "Pin-Grafik mit einem GTA-Fakt zu GTA: \"Victor Vance: der Bruder von Lance\" in großer Schrift, darunter der Fakt und die Quelle.",
-      "design": {
-        "type": "fact",
-        "headline": "Victor Vance: der Bruder von Lance",
-        "text": "Vice City Stories spielt 1984, zwei Jahre vor Vice City. Held Victor Vance ist der Bruder von Lance Vance, den Fans aus Vice City kennen.",
-        "source": "Wikipedia (en): Grand Theft Auto: Vice City Stories",
-        "gameName": "GTA",
-        "cta": "Mehr GTA-Wissen »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/fact-vcs-vic-vance.png",
-      "createdAt": "2026-11-18T02:52:14.196Z"
     },
     {
       "id": "guide-gta-6-versteckte-steuerung-geheime-funktionen",
@@ -2725,6 +2753,34 @@
       "createdAt": "2026-12-16T15:55:20.244Z"
     },
     {
+      "id": "tips-gta-6-missionsliste-kapitel-wie-viele-missionen",
+      "type": "tips",
+      "board": "tipps",
+      "title": "GTA 6 Missionsliste: 6 Fakten auf einen Blick",
+      "description": "6 Fakten für GTA 6 kompakt zusammengefasst: Wie viele Missionen hat GTA 6?, Warum nennen manche Seiten 93, 100 oder 109 Missionen?, Welche fünf Kapitel hat GTA 6? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
+      "link": "https://palmbandits.com/guides/gta-6-missionsliste-kapitel-wie-viele-missionen/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-missionsliste-kapitel-wie-viele-missionen",
+      "altText": "Liste mit 6 Fakten für GTA 6: Wie viele Missionen hat GTA 6?, Warum nennen manche Seiten 93, 100 oder 109 Missionen?, Welche fünf Kapitel hat GTA 6?, Wo liegen die Points of No Return?, Tipps vor einem Kapitelfinale, Was noch unklar ist.",
+      "design": {
+        "type": "tips",
+        "headline": "GTA 6 Missionsliste",
+        "bullets": [
+          "Wie viele Missionen hat GTA 6?",
+          "Warum nennen manche Seiten 93, 100 oder 109 Missionen?",
+          "Welche fünf Kapitel hat GTA 6?",
+          "Wo liegen die Points of No Return?",
+          "Tipps vor einem Kapitelfinale",
+          "Was noch unklar ist"
+        ],
+        "count": 6,
+        "word": "FAKTEN",
+        "gameName": "GTA 6",
+        "cta": "Alle Details im Guide »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/tips-gta-6-missionsliste-kapitel-wie-viele-missionen.png",
+      "createdAt": "2026-12-18T21:52:37.013Z"
+    },
+    {
       "id": "guide-gta-6-trophaeen-platin-guide",
       "type": "guide",
       "board": "tipps",
@@ -2751,34 +2807,6 @@
       },
       "imagePath": "automation/pinterest/out/guide-gta-6-trophaeen-platin-guide.png",
       "createdAt": "2026-12-16T02:54:44.770Z"
-    },
-    {
-      "id": "tips-gta-6-versteckte-steuerung-geheime-funktionen",
-      "type": "tips",
-      "board": "tipps",
-      "title": "GTA 6 versteckte Steuerung: 6 Tipps auf einen Blick",
-      "description": "6 Tipps für GTA 6 kompakt zusammengefasst: Welche versteckten Steuerungen sind in GTA 6 am nützlichsten?, Wie lässt du den Motor laufen, wenn du aussteigst?, Wie versteckst du dich im Auto vor der Polizei? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
-      "link": "https://palmbandits.com/guides/gta-6-versteckte-steuerung-geheime-funktionen/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-versteckte-steuerung-geheime-funktionen",
-      "altText": "Liste mit 6 Tipps für GTA 6: Welche versteckten Steuerungen sind in GTA 6 am nützlichsten?, Wie lässt du den Motor laufen, wenn du aussteigst?, Wie versteckst du dich im Auto vor der Polizei?, Wie drehst du ein Fahrzeug um oder schiebst es?, Wie funktioniert die Schnellnavigation?, Wie nutzt du Auto-Drive?.",
-      "design": {
-        "type": "tips",
-        "headline": "GTA 6 versteckte Steuerung",
-        "bullets": [
-          "Welche versteckten Steuerungen sind in GTA 6 am nützlichsten?",
-          "Wie lässt du den Motor laufen, wenn du aussteigst?",
-          "Wie versteckst du dich im Auto vor der Polizei?",
-          "Wie drehst du ein Fahrzeug um oder schiebst es?",
-          "Wie funktioniert die Schnellnavigation?",
-          "Wie nutzt du Auto-Drive?"
-        ],
-        "count": 6,
-        "word": "TIPPS",
-        "gameName": "GTA 6",
-        "cta": "Alle Details im Guide »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/tips-gta-6-versteckte-steuerung-geheime-funktionen.png",
-      "createdAt": "2026-12-18T11:11:38.568Z"
     },
     {
       "id": "guide-gta-6-spielzeit-wie-lang-ist-die-story",
@@ -2837,6 +2865,34 @@
       "createdAt": "2026-11-21T03:09:24.373Z"
     },
     {
+      "id": "tips-gta-6-versteckte-steuerung-geheime-funktionen",
+      "type": "tips",
+      "board": "tipps",
+      "title": "GTA 6 versteckte Steuerung: 6 Tipps auf einen Blick",
+      "description": "6 Tipps für GTA 6 kompakt zusammengefasst: Welche versteckten Steuerungen sind in GTA 6 am nützlichsten?, Wie lässt du den Motor laufen, wenn du aussteigst?, Wie versteckst du dich im Auto vor der Polizei? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
+      "link": "https://palmbandits.com/guides/gta-6-versteckte-steuerung-geheime-funktionen/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-versteckte-steuerung-geheime-funktionen",
+      "altText": "Liste mit 6 Tipps für GTA 6: Welche versteckten Steuerungen sind in GTA 6 am nützlichsten?, Wie lässt du den Motor laufen, wenn du aussteigst?, Wie versteckst du dich im Auto vor der Polizei?, Wie drehst du ein Fahrzeug um oder schiebst es?, Wie funktioniert die Schnellnavigation?, Wie nutzt du Auto-Drive?.",
+      "design": {
+        "type": "tips",
+        "headline": "GTA 6 versteckte Steuerung",
+        "bullets": [
+          "Welche versteckten Steuerungen sind in GTA 6 am nützlichsten?",
+          "Wie lässt du den Motor laufen, wenn du aussteigst?",
+          "Wie versteckst du dich im Auto vor der Polizei?",
+          "Wie drehst du ein Fahrzeug um oder schiebst es?",
+          "Wie funktioniert die Schnellnavigation?",
+          "Wie nutzt du Auto-Drive?"
+        ],
+        "count": 6,
+        "word": "TIPPS",
+        "gameName": "GTA 6",
+        "cta": "Alle Details im Guide »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/tips-gta-6-versteckte-steuerung-geheime-funktionen.png",
+      "createdAt": "2026-12-18T11:11:38.568Z"
+    },
+    {
       "id": "guide-gta-6-fahrzeuge-autos-boote-flugzeuge",
       "type": "guide",
       "board": "guides",
@@ -2863,34 +2919,6 @@
       },
       "imagePath": "automation/pinterest/out/guide-gta-6-fahrzeuge-autos-boote-flugzeuge.png",
       "createdAt": "2026-11-18T21:51:34.150Z"
-    },
-    {
-      "id": "tips-gta-6-missionen-wiederholen-checkpoint-neustart",
-      "type": "tips",
-      "board": "tipps",
-      "title": "GTA 6 Missionen wiederholen: 6 Tipps auf einen Blick",
-      "description": "6 Tipps für GTA 6 kompakt zusammengefasst: Kann man in GTA 6 Missionen wiederholen?, Wie wiederholst du einen Checkpoint oder startest neu?, Wie spielst du eine abgeschlossene Mission nach? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
-      "link": "https://palmbandits.com/guides/gta-6-missionen-wiederholen-checkpoint-neustart/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-missionen-wiederholen-checkpoint-neustart",
-      "altText": "Liste mit 6 Tipps für GTA 6: Kann man in GTA 6 Missionen wiederholen?, Wie wiederholst du einen Checkpoint oder startest neu?, Wie spielst du eine abgeschlossene Mission nach?, Warum gibt es in GTA 6 kein Mission-Replay?, Was kannst du stattdessen wiederholen?, Tipps und typische Fehler.",
-      "design": {
-        "type": "tips",
-        "headline": "GTA 6 Missionen wiederholen",
-        "bullets": [
-          "Kann man in GTA 6 Missionen wiederholen?",
-          "Wie wiederholst du einen Checkpoint oder startest neu?",
-          "Wie spielst du eine abgeschlossene Mission nach?",
-          "Warum gibt es in GTA 6 kein Mission-Replay?",
-          "Was kannst du stattdessen wiederholen?",
-          "Tipps und typische Fehler"
-        ],
-        "count": 6,
-        "word": "TIPPS",
-        "gameName": "GTA 6",
-        "cta": "Alle Details im Guide »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/tips-gta-6-missionen-wiederholen-checkpoint-neustart.png",
-      "createdAt": "2026-12-17T21:58:35.394Z"
     },
     {
       "id": "guide-gta-6-radiosender-musik-soundtrack",
@@ -3005,6 +3033,34 @@
       "createdAt": "2026-11-18T21:51:34.150Z"
     },
     {
+      "id": "tips-gta-6-missionen-wiederholen-checkpoint-neustart",
+      "type": "tips",
+      "board": "tipps",
+      "title": "GTA 6 Missionen wiederholen: 6 Tipps auf einen Blick",
+      "description": "6 Tipps für GTA 6 kompakt zusammengefasst: Kann man in GTA 6 Missionen wiederholen?, Wie wiederholst du einen Checkpoint oder startest neu?, Wie spielst du eine abgeschlossene Mission nach? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
+      "link": "https://palmbandits.com/guides/gta-6-missionen-wiederholen-checkpoint-neustart/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-missionen-wiederholen-checkpoint-neustart",
+      "altText": "Liste mit 6 Tipps für GTA 6: Kann man in GTA 6 Missionen wiederholen?, Wie wiederholst du einen Checkpoint oder startest neu?, Wie spielst du eine abgeschlossene Mission nach?, Warum gibt es in GTA 6 kein Mission-Replay?, Was kannst du stattdessen wiederholen?, Tipps und typische Fehler.",
+      "design": {
+        "type": "tips",
+        "headline": "GTA 6 Missionen wiederholen",
+        "bullets": [
+          "Kann man in GTA 6 Missionen wiederholen?",
+          "Wie wiederholst du einen Checkpoint oder startest neu?",
+          "Wie spielst du eine abgeschlossene Mission nach?",
+          "Warum gibt es in GTA 6 kein Mission-Replay?",
+          "Was kannst du stattdessen wiederholen?",
+          "Tipps und typische Fehler"
+        ],
+        "count": 6,
+        "word": "TIPPS",
+        "gameName": "GTA 6",
+        "cta": "Alle Details im Guide »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/tips-gta-6-missionen-wiederholen-checkpoint-neustart.png",
+      "createdAt": "2026-12-17T21:58:35.394Z"
+    },
+    {
       "id": "guide-gta-6-speicherplatz-download-groesse",
       "type": "guide",
       "board": "tipps",
@@ -3031,34 +3087,6 @@
       },
       "imagePath": "automation/pinterest/out/guide-gta-6-speicherplatz-download-groesse.png",
       "createdAt": "2026-11-18T21:51:34.150Z"
-    },
-    {
-      "id": "tips-gta-6-speichern-spielstand-autosave",
-      "type": "tips",
-      "board": "tipps",
-      "title": "GTA 6 speichern: 6 Tipps auf einen Blick",
-      "description": "6 Tipps für GTA 6 kompakt zusammengefasst: Wie speicherst du in GTA 6?, Wie viele Speicherplätze gibt es?, Wie funktioniert der Autosave in GTA 6? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
-      "link": "https://palmbandits.com/guides/gta-6-speichern-spielstand-autosave/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-speichern-spielstand-autosave",
-      "altText": "Liste mit 6 Tipps für GTA 6: Wie speicherst du in GTA 6?, Wie viele Speicherplätze gibt es?, Wie funktioniert der Autosave in GTA 6?, Warum ist Save Game ausgegraut?, Kann man Missionen wiederholen oder nach einem Scheitern neu versuchen?, Wie vermeidest du Fortschrittsverlust?.",
-      "design": {
-        "type": "tips",
-        "headline": "GTA 6 speichern",
-        "bullets": [
-          "Wie speicherst du in GTA 6?",
-          "Wie viele Speicherplätze gibt es?",
-          "Wie funktioniert der Autosave in GTA 6?",
-          "Warum ist Save Game ausgegraut?",
-          "Kann man Missionen wiederholen oder nach einem Scheitern neu versuchen?",
-          "Wie vermeidest du Fortschrittsverlust?"
-        ],
-        "count": 6,
-        "word": "TIPPS",
-        "gameName": "GTA 6",
-        "cta": "Alle Details im Guide »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/tips-gta-6-speichern-spielstand-autosave.png",
-      "createdAt": "2026-12-16T15:55:20.244Z"
     },
     {
       "id": "guide-gta-6-erste-stunden-tipps-spielsysteme",
@@ -3117,6 +3145,34 @@
       "createdAt": "2026-11-18T13:52:12.014Z"
     },
     {
+      "id": "tips-gta-6-speichern-spielstand-autosave",
+      "type": "tips",
+      "board": "tipps",
+      "title": "GTA 6 speichern: 6 Tipps auf einen Blick",
+      "description": "6 Tipps für GTA 6 kompakt zusammengefasst: Wie speicherst du in GTA 6?, Wie viele Speicherplätze gibt es?, Wie funktioniert der Autosave in GTA 6? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
+      "link": "https://palmbandits.com/guides/gta-6-speichern-spielstand-autosave/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-speichern-spielstand-autosave",
+      "altText": "Liste mit 6 Tipps für GTA 6: Wie speicherst du in GTA 6?, Wie viele Speicherplätze gibt es?, Wie funktioniert der Autosave in GTA 6?, Warum ist Save Game ausgegraut?, Kann man Missionen wiederholen oder nach einem Scheitern neu versuchen?, Wie vermeidest du Fortschrittsverlust?.",
+      "design": {
+        "type": "tips",
+        "headline": "GTA 6 speichern",
+        "bullets": [
+          "Wie speicherst du in GTA 6?",
+          "Wie viele Speicherplätze gibt es?",
+          "Wie funktioniert der Autosave in GTA 6?",
+          "Warum ist Save Game ausgegraut?",
+          "Kann man Missionen wiederholen oder nach einem Scheitern neu versuchen?",
+          "Wie vermeidest du Fortschrittsverlust?"
+        ],
+        "count": 6,
+        "word": "TIPPS",
+        "gameName": "GTA 6",
+        "cta": "Alle Details im Guide »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/tips-gta-6-speichern-spielstand-autosave.png",
+      "createdAt": "2026-12-16T15:55:20.244Z"
+    },
+    {
       "id": "guide-gta-6-jason-lucia-figuren-guide",
       "type": "guide",
       "board": "guides",
@@ -3143,34 +3199,6 @@
       },
       "imagePath": "automation/pinterest/out/guide-gta-6-jason-lucia-figuren-guide.png",
       "createdAt": "2026-11-18T13:52:12.014Z"
-    },
-    {
-      "id": "tips-gta-6-trophaeen-platin-guide",
-      "type": "tips",
-      "board": "tipps",
-      "title": "GTA 6 Trophäen: 6 Tipps auf einen Blick",
-      "description": "6 Tipps für GTA 6 kompakt zusammengefasst: Wie viele Trophäen hat GTA 6?, Was brauchst du für das GTA-6-Platin?, Wie lange dauert das GTA-6-Platin? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
-      "link": "https://palmbandits.com/guides/gta-6-trophaeen-platin-guide/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-trophaeen-platin-guide",
-      "altText": "Liste mit 6 Tipps für GTA 6: Wie viele Trophäen hat GTA 6?, Was brauchst du für das GTA-6-Platin?, Wie lange dauert das GTA-6-Platin?, Ist eine GTA-6-Trophäe verpassbar?, Tipps gegen Trophäen-Ärger, Und die Xbox-Erfolge?.",
-      "design": {
-        "type": "tips",
-        "headline": "GTA 6 Trophäen",
-        "bullets": [
-          "Wie viele Trophäen hat GTA 6?",
-          "Was brauchst du für das GTA-6-Platin?",
-          "Wie lange dauert das GTA-6-Platin?",
-          "Ist eine GTA-6-Trophäe verpassbar?",
-          "Tipps gegen Trophäen-Ärger",
-          "Und die Xbox-Erfolge?"
-        ],
-        "count": 6,
-        "word": "TIPPS",
-        "gameName": "GTA 6",
-        "cta": "Alle Details im Guide »",
-        "domain": "palmbandits.com"
-      },
-      "imagePath": "automation/pinterest/out/tips-gta-6-trophaeen-platin-guide.png",
-      "createdAt": "2026-12-16T02:54:44.770Z"
     },
     {
       "id": "guide-gta-6-map-leonida-vice-city-regionen",
@@ -3281,6 +3309,34 @@
       },
       "imagePath": "automation/pinterest/out/guide-gta-5-geheime-orte-easter-eggs.png",
       "createdAt": "2026-11-17T01:56:41.986Z"
+    },
+    {
+      "id": "tips-gta-6-trophaeen-platin-guide",
+      "type": "tips",
+      "board": "tipps",
+      "title": "GTA 6 Trophäen: 6 Tipps auf einen Blick",
+      "description": "6 Tipps für GTA 6 kompakt zusammengefasst: Wie viele Trophäen hat GTA 6?, Was brauchst du für das GTA-6-Platin?, Wie lange dauert das GTA-6-Platin? und mehr. Alle Details stehen im Guide auf Palm Bandits. #gta6 #gtatipps #gaming",
+      "link": "https://palmbandits.com/guides/gta-6-trophaeen-platin-guide/?utm_source=pinterest&utm_medium=social&utm_campaign=tips&utm_content=tips-gta-6-trophaeen-platin-guide",
+      "altText": "Liste mit 6 Tipps für GTA 6: Wie viele Trophäen hat GTA 6?, Was brauchst du für das GTA-6-Platin?, Wie lange dauert das GTA-6-Platin?, Ist eine GTA-6-Trophäe verpassbar?, Tipps gegen Trophäen-Ärger, Und die Xbox-Erfolge?.",
+      "design": {
+        "type": "tips",
+        "headline": "GTA 6 Trophäen",
+        "bullets": [
+          "Wie viele Trophäen hat GTA 6?",
+          "Was brauchst du für das GTA-6-Platin?",
+          "Wie lange dauert das GTA-6-Platin?",
+          "Ist eine GTA-6-Trophäe verpassbar?",
+          "Tipps gegen Trophäen-Ärger",
+          "Und die Xbox-Erfolge?"
+        ],
+        "count": 6,
+        "word": "TIPPS",
+        "gameName": "GTA 6",
+        "cta": "Alle Details im Guide »",
+        "domain": "palmbandits.com"
+      },
+      "imagePath": "automation/pinterest/out/tips-gta-6-trophaeen-platin-guide.png",
+      "createdAt": "2026-12-16T02:54:44.770Z"
     },
     {
       "id": "tips-gta-6-spielzeit-wie-lang-ist-die-story",
