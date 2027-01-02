@@ -638,6 +638,50 @@
       "spiel": "gta-6",
       "status": "offen",
       "hinzugefuegt": "2026-12-31"
+    },
+    {
+      "keywordEn": "how to skip time in GTA 6",
+      "keywordDe": "GTA 6 Zeit überspringen",
+      "frage": "How do you skip time and sleep in GTA 6?",
+      "warum": "Häufige Anfängerfrage, viele Fan-Guides, GameSpot/KeenGamer/Cultured Vultures ranken",
+      "konkurrenz": [
+        "https://www.keengamer.com/articles/guides/how-to-skip-time-and-sleep-in-gta-6-day-length-and-best-time-for-crimes/",
+        "https://culturedvultures.com/gta-6-how-to-skip-time/"
+      ],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "status": "erledigt",
+      "hinzugefuegt": "2027-01-02",
+      "slugEn": "gta-6-how-to-skip-time-sleep-day-length",
+      "slugDe": "gta-6-zeit-ueberspringen-schlafen-tageslaenge",
+      "datum": "2027-01-02"
+    },
+    {
+      "keywordEn": "GTA 6 safehouses list and unlock",
+      "keywordDe": "GTA 6 Verstecke Liste freischalten",
+      "frage": "Can you buy a house in GTA 6 and where are the 5 safehouses?",
+      "warum": "Häufige Frage; VGC, Beebom, Insider Gaming ranken; Überschneidung mit Garagen-Guide beachten, Kapitelangaben widersprüchlich",
+      "konkurrenz": [
+        "https://beebom.com/gta-6-safehouse-locations/",
+        "https://insider-gaming.com/safehouses-gta-6/"
+      ],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2027-01-02"
+    },
+    {
+      "keywordEn": "GTA 6 ATM locations bank account BuckMe",
+      "keywordDe": "GTA 6 Geldautomaten Bankkonto",
+      "frage": "Where are ATMs in GTA 6 and when do you get a bank account?",
+      "warum": "Beebom ATM-Guide, Anfängerfrage nach Bankkonto",
+      "konkurrenz": [
+        "https://beebom.com/gta-6-atm-locations/"
+      ],
+      "kategorie": "tipps",
+      "spiel": "gta-6",
+      "status": "offen",
+      "hinzugefuegt": "2027-01-02"
     }
   ]
 }
